@@ -1,0 +1,96 @@
+{
+  "route": "Tbilisi–Kazbegi",
+  "languages": [
+    "en",
+    "ka",
+    "ru"
+  ],
+  "status": "planned; coordinates and historical verification pending",
+  "sections": [
+    {
+      "area": "Tbilisi",
+      "topics": [
+        "Welcome to Georgia",
+        "Origins of Tbilisi",
+        "Mtkvari river",
+        "Georgian alphabet",
+        "Georgian hospitality"
+      ]
+    },
+    {
+      "area": "Mtskheta",
+      "topics": [
+        "Ancient capital",
+        "Kingdom of Kartli",
+        "Saint Nino",
+        "Svetitskhoveli",
+        "Jvari monastery",
+        "Samtavro",
+        "Two rivers",
+        "UNESCO heritage"
+      ]
+    },
+    {
+      "area": "Zhinvali and Ananuri",
+      "topics": [
+        "Aragvi valley",
+        "Zhinvali reservoir",
+        "Ananuri fortress",
+        "Dukes of Aragvi",
+        "Fortress architecture",
+        "Church carvings"
+      ]
+    },
+    {
+      "area": "Pasanauri",
+      "topics": [
+        "Black and White Aragvi",
+        "Khinkali",
+        "Mountain villages",
+        "Traditional houses",
+        "Mountain hospitality"
+      ]
+    },
+    {
+      "area": "Gudauri",
+      "topics": [
+        "Georgian Military Highway",
+        "Mountain transport",
+        "Gudauri",
+        "Winter sports",
+        "Alpine landscape",
+        "Panorama monument",
+        "Soviet era context"
+      ]
+    },
+    {
+      "area": "Jvari Pass and Kobi",
+      "topics": [
+        "Cross Pass",
+        "Watersheds",
+        "Mountain weather",
+        "Travertine",
+        "Kobi village",
+        "Terek river",
+        "Caucasus wildlife"
+      ]
+    },
+    {
+      "area": "Stepantsminda and Gergeti",
+      "topics": [
+        "Stepantsminda",
+        "Mount Kazbek",
+        "Alexander Kazbegi",
+        "Gergeti Trinity Church",
+        "Medieval architecture",
+        "Prometheus legend",
+        "Mountain traditions",
+        "Darial Gorge",
+        "Borderland history",
+        "Georgian polyphony",
+        "Local cuisine",
+        "Farewell"
+      ]
+    }
+  ]
+}
