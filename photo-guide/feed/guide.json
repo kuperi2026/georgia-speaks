@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
@@ -48,5 +48,71 @@
     }
   ],
   "partners": [],
-  "regions": []
+  "regions": [
+    {
+      "index": 0,
+      "title": "Route plan: Old Tbilisi on foot",
+      "en": "Start on the Metekhi side of the river, then cross toward Abanotubani. Continue to the Narikala district and the Botanical Garden if its entrance and paths are open. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths."
+    },
+    {
+      "index": 3,
+      "title": "Route plan: Mtskheta and the mountain road",
+      "en": "At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows."
+    },
+    {
+      "index": 8,
+      "title": "Route plan: Three outings in Kakheti",
+      "en": "Start with Telavi and Alaverdi on one outing. Walk the old streets of Sighnaghi separately, then keep a different day for Lagodekhi and check with the park which trails are open. These are planning cards, not GPS tours.\n\nAt this stop: In the centre of the city there is an old plane tree with an enormous trunk. Its bark breaks into patches of grey and cream. Nearby the walls of a royal residence recall the years when kings ruled this part of eastern Georgia."
+    },
+    {
+      "index": 12,
+      "title": "Route plan: Gori and the rock-cut city",
+      "en": "Pair Gori with a visit to Uplistsikhe. Keep the Ateni Valley as a separate branch so you have time for the church and landscape. This is not an active GPS route.\n\nAt this stop: The fortress stands on a rocky hill with streets wrapped around its base. The town gave its name to a very different chapter of history as the birthplace of Joseph Stalin. A visit to the museum raises a question. Whose experiences are missing from the display?"
+    },
+    {
+      "index": 15,
+      "title": "Route plan: Bolnisi and Dmanisi",
+      "en": "Pair Bolnisi Sioni and the Dmanisi Museum-Reserve for a heritage outing. Keep Tsalka Canyon and Algeti as separate nature visits; confirm access before setting out.\n\nAt this stop: Some of the earliest surviving examples of Georgian writing in Georgia come from this basilica. Imagine tracing a single letter with your eyes. Each curve had to be planned before the chisel touched the stone. The script looks quite different from modern street signs."
+    },
+    {
+      "index": 19,
+      "title": "Route plan: From the Borjomi valley to Vardzia",
+      "en": "Plan Borjomi, Akhaltsikhe Castle and Vardzia as a sequence, allowing enough time at each stop. Make Lake Paravani a separate highland outing and check seasonal access before departure.\n\nAt this stop: Look for the shape of this valley on a bottle of mineral water. Long before the name travelled abroad on labels, people came here to drink from the springs. The park grew around a simple ritual, walking up to a source with a cup."
+    },
+    {
+      "index": 23,
+      "title": "Route plan: Kutaisi, Gelati and the caves",
+      "en": "Start with Kutaisi and Gelati. Choose Sataplia or the Tskaltubo area and Prometheus Cave for a nature outing; keep Okatse as a separate option. Check site hours and access.\n\nAt this stop: At the White Bridge, listen for the river rushing over pale rocks. The river runs through the middle of city life. Follow it with your eyes from the balconies over the banks to the bridges where people cross on their way to the market."
+    },
+    {
+      "index": 28,
+      "title": "Route plan: Shaori, Nikortsminda and Ambrolauri",
+      "en": "Group the reservoir, the cathedral and Ambrolauri together. Treat Tsageri and Lentekhi as independent outings rather than quick detours; check mountain-road conditions.\n\nAt this stop: The water here is a reservoir. Along the shore, wooded slopes curve around small inlets. On a still morning the reflected trees appear to extend far below the surface. One ripple is enough to make the whole second forest disappear."
+    },
+    {
+      "index": 33,
+      "title": "Route plan: Two separate trips: Samegrelo and Svaneti",
+      "en": "For Samegrelo, plan Zugdidi, Nokalakevi and Martvili. Plan Mestia and Ushguli as a separate mountain trip and confirm seasonal roads before travelling.\n\nAt this stop: Imagine arriving at the home of the princes of Samegrelo. Beyond the formal rooms of the palace there was a garden filled with plants brought from distant places. The collection continued outside, with living trees in place of objects in glass cases."
+    },
+    {
+      "index": 38,
+      "title": "Route plan: From Ozurgeti to the coast",
+      "en": "Pair Ozurgeti and Shemokmedi; finish at Ureki if it suits your pace. Bakhmaro is a separate mountain outing, subject to seasonal road conditions.\n\nAt this stop: Think of a cup of Georgian tea. Before the leaves reached a pot they grew on the humid hills of western Georgia. Around this town the history of tea is also a history of people picking, sorting and drying a very delicate crop."
+    },
+    {
+      "index": 42,
+      "title": "Route plan: Old Batumi, Gonio and the green hills",
+      "en": "Walk through Old Batumi, then visit Gonio separately. Plan Mtirala and Makhuntseti as individual nature outings and check weather, paths and access first.\n\nAt this stop: A few streets back from the sea, look up at the balconies and the varied shapes of the windows. The port brought merchants and builders from many places. The city grew around the movement of goods, people and ideas across the Black Sea."
+    },
+    {
+      "index": 9,
+      "title": "Alaverdi: a landmark among vines",
+      "en": "Look from the flat fields of the Alazani Valley up to Alaverdi’s cathedral. In the same landscape, think of a different shape hidden underground: a qvevri is a clay vessel sunk into the earth with its neck left accessible. The craft and wine-making method are passed down through families and communities, and UNESCO inscribed the tradition in 2013. For younger explorers: can you sketch both shapes from memory?"
+    },
+    {
+      "index": 10,
+      "title": "Sighnaghi: read the skyline from the wall",
+      "en": "Start by picking a tower you can see from town. Follow the visible line of the old wall with your eyes, then turn toward the open Alazani Valley. In a photo, the towers and the rooftops can look almost level, but a walk along the ridge makes the slope clearer. For younger explorers: would you put the lookout towers on the ridge or on the valley floor?"
+    }
+  ]
 }
