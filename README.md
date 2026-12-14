@@ -1,4 +1,18 @@
-# Georgia Speaks · Tbilisi–Kazbegi Android pilot
+# Georgia Speaks · თბილისი–ყაზბეგი
+
+**[ჩამოტვირთე GS Photos 0.6.1 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Photos-0.6.1.apk)**
+
+აპში ნახავ 11 ფოტოამბავს, 59 მონიშნულ ადგილს და ოფლაინ რუკას. ხმის გარეშე მუშაობს. GPS-ზე დარჩენილი დრო და მანძილი საორიენტაციოა. მძღოლმა ეკრანი მხოლოდ გაჩერებისას გამოიყენოს.
+
+ეს საცდელი ვერსიაა. მისი ხატულაა **GS Photos**. Android 6 ან უფრო ახალი ვერსიაა საჭირო. ძველი Georgia Speaks შეგიძლია ტელეფონში დატოვო. თუ Messenger-ში ჩამოტვირთვა არ დაიწყო, ბმული Chrome-ში გახსენი.
+
+Package `ge.georgiaspeaks.photos` · version code 7 · test signature. APK SHA-256
+
+`30a37cdbddaf58ac1d0f8f997d982836832e240519bba8e4e1451ce38942b445`
+
+---
+
+## Previous Android audio pilot · 0.3
 
 **[ჩამოტვირთე Android APK 0.3](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Android-Pilot-0.3.apk)** · **[პროექტის ცვლილებები](CHANGELOG.md)** · **[თბილისი–ყაზბეგის სრული გეგმა](routes/tbilisi-kazbegi/README.md)**
 
