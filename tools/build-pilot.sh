@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Build with the stock Android SDK and Java, without downloading Gradle dependencies.
+# Optional: set PILOT_KEYSTORE to a test-only keystore with alias "pilot" and password "android".
+set -euo pipefail
+cd "$(dirname "$0")/.."
+A="${ANDROID_HOME:?Set ANDROID_HOME}/platforms/android-35/android.jar"
+B="$ANDROID_HOME/build-tools/35.0.0"
+OUT="${1:-$PWD/Georgia-Speaks-Android-Pilot-0.2.apk}"
+case "$OUT" in /*) ;; *) OUT="$PWD/$OUT";; esac
+W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
+export W
+mkdir -p "$W/classes" "$W/dex"
+python3 - <<'PY'
+import os
+from pathlib import Path
+source=Path('app/src/main/AndroidManifest.xml').read_text()
+source=source.replace('<manifest ', '<manifest package="ge.georgiaspeaks.pilot" ',1)
+for name in ('MainActivity','DriveService'):
+    source=source.replace('android:name=".'+name+'"','android:name="ge.georgiaspeaks.preview.'+name+'"')
+(Path(os.environ['W'])/'AndroidManifest.xml').write_text(source)
+PY
+find app/src/main/java -name '*.java' -print0 | xargs -0 javac --release 8 -cp "$A" -d "$W/classes"
+jar cf "$W/classes.jar" -C "$W/classes" .
+"$B/d8" --min-api 23 --lib "$A" --output "$W/dex" "$W/classes.jar"
+"$B/aapt2" compile --dir app/src/main/res -o "$W/compiled.zip"
+"$B/aapt2" link -I "$A" --manifest "$W/AndroidManifest.xml" --min-sdk-version 23 --target-sdk-version 34 --version-code 2 --version-name 0.2-pilot -0 mp3 -A preview -o "$W/base.apk" "$W/compiled.zip"
+python3 - <<'PY'
+from pathlib import Path
+from zipfile import ZipFile,ZIP_DEFLATED
+import os
+d=Path(os.environ['W'])
+with ZipFile(d/'base.apk','a',compression=ZIP_DEFLATED) as z:
+    for p in sorted((d/'dex').glob('*.dex')):
+        z.write(p,p.name)
+PY
+"$B/zipalign" -f 4 "$W/base.apk" "$W/aligned.apk"
+KS="${PILOT_KEYSTORE:-$HOME/.android/georgia-speaks-pilot-test.keystore}"
+if [ ! -f "$KS" ]; then
+  mkdir -p "$(dirname "$KS")"
+  keytool -genkeypair -keystore "$KS" -storepass android -keypass android -alias pilot -dname 'CN=Georgia Speaks pilot only' -keyalg RSA -keysize 2048 -validity 10950
+fi
+"$B/apksigner" sign --ks "$KS" --ks-pass pass:android --key-pass pass:android --out "$OUT" "$W/aligned.apk"
+"$B/apksigner" verify --verbose "$OUT"
