@@ -1,15 +1,31 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
-    "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e"
+    "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
+    "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841"
   ],
   "stories": [
     {
       "id": "mtskheta",
-      "photo": "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
-      "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg · resized"
+      "photo": "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
+      "credit": "Jelger Groeneveld · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta_at_confluence_of_Aragvi_and_Mtkvari_rivers.jpg · resized",
+      "brief": {
+        "ka": "ორი მდინარე, ერთი ძველი დედაქალაქი. დაიწყე ჯვრიდან და ქალაქში ქვის დეტალებს დააკვირდი.",
+        "en": "Two rivers, one former capital. Start with the view from Jvari, then look for details in the stone below.",
+        "ru": "Две реки и древняя столица. Начните с вида от Джвари, а в городе присмотритесь к каменной резьбе."
+      },
+      "story": {
+        "ka": "ჯვრის მონასტრის ეზოდან დააკვირდი, როგორ ერთდება არაგვი და მტკვარი. მათ შორის გაშლილი ქალაქი მცხეთაა, საქართველოს ძველი დედაქალაქი. წყლის ფერი სეზონთან ერთად იცვლება: მდინარეები ამოიცანი იმის მიხედვით, საიდან მოდიან და არა მხოლოდ ფერით.\n\nშუა ქალაქში სვეტიცხოვლის მაღალი გუმბათი ჩანს. ტაძართან მისვლისას ცოტა ხნით შეჩერდი და ფასადზე მოჩუქურთმებული სარკმლები მოძებნე. სამთავროში კი ყურადღება სხვა რამეზე გადაიტანე: დააკვირდი, როგორ თანაარსებობს ერთ ეზოში სხვადასხვა ზომისა და დროის ნაგებობები.\n\nჯვარი, სვეტიცხოველი და სამთავრო ერთადაა შეტანილი იუნესკოს მსოფლიო მემკვიდრეობის სიაში. შეგიძლია სამივე ადგილი ერთი ამბის სამ თავად დაინახო: ჯერ ქალაქი ზემოდან, მერე მისი მთავარი ტაძარი და ბოლოს მონასტრის ეზო.",
+        "en": "From the grounds of Jvari Monastery, trace the two valleys until the Aragvi joins the Mtkvari. The town below is Mtskheta, a former capital of Georgia. The water does not always look the same colour, so trace the courses of the rivers rather than relying on their colour.\n\nDown in town, the tall dome of Svetitskhoveli is easy to spot. When you reach the cathedral, look for the carving around a window before you enter. In the courtyard at Samtavro, try a different sort of looking: notice how buildings from different periods and at different scales sit together.\n\nJvari, Svetitskhoveli and Samtavro are parts of the same UNESCO World Heritage site. Think of them as three chapters: the view across the valley, a cathedral at the heart of town, and a quieter monastery courtyard.",
+        "ru": "У монастыря Джвари проследите взглядом две долины до места, где Арагви впадает в Мтквари (Куру). Внизу лежит Мцхета, бывшая столица Грузии. Цвет воды меняется, поэтому различайте реки по долинам, из которых они выходят.\n\nВ городе легко узнать высокий купол Светицховели. Подойдя к собору, отыщите резьбу вокруг одного из окон. А во дворе Самтавро понаблюдайте за тем, как рядом стоят постройки разных эпох и размеров.\n\nДжвари, Светицховели и Самтавро входят в один объект Всемирного наследия ЮНЕСКО. Представьте их как три главы: вид на долину, собор в центре города и монастырский двор."
+      },
+      "question": {
+        "ka": "რომელი ორი მდინარე ერთდება მცხეთასთან?",
+        "en": "Which two rivers meet at Mtskheta?",
+        "ru": "Какие реки сливаются у Мцхеты?"
+      }
     }
   ],
   "places": [
@@ -22,6 +38,13 @@
       "index": 8,
       "photo": "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
       "credit": "Kober · CC0 · https://commons.wikimedia.org/wiki/File:Samtavro_Monastery_main_church._View_from_southeast.jpg · resized"
+    },
+    {
+      "index": 5,
+      "photo": "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
+      "credit": "Jelger Groeneveld · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta_at_confluence_of_Aragvi_and_Mtkvari_rivers.jpg · resized",
+      "descriptionKa": "მონასტრის ეზოდან გამოჩნდება მცხეთა და ორი მდინარის შესართავი. ხედის სანახავად გაჩერდი და გაიარე ფეხით; ეს არ არის მთავარ გზაზე მდებარე გაჩერება.",
+      "descriptionEn": "See Mtskheta and the meeting of the Aragvi and Mtkvari from the monastery grounds. This viewpoint is a detour off the main highway."
     }
   ],
   "partners": [],
