@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
@@ -43,8 +43,8 @@
       "index": 5,
       "photo": "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
       "credit": "Jelger Groeneveld · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta_at_confluence_of_Aragvi_and_Mtkvari_rivers.jpg · resized",
-      "descriptionKa": "მონასტრის ეზოდან გამოჩნდება მცხეთა და ორი მდინარის შესართავი. ხედის სანახავად გაჩერდი და გაიარე ფეხით; ეს არ არის მთავარ გზაზე მდებარე გაჩერება.",
-      "descriptionEn": "See Mtskheta and the meeting of the Aragvi and Mtkvari from the monastery grounds. This viewpoint is a detour off the main highway."
+      "descriptionKa": "ჯვრის მონასტერი · არჩევითი გადახვევა. ზემოდან ჩანს ძველი დედაქალაქი მცხეთა და მტკვრისა და არაგვის შესართავი. მონასტრის სახელწოდება ჯვარს ნიშნავს. ქართული საეკლესიო გადმოცემით, აქ ჯერ ხის ჯვარი იდგა. დღეს ქვის ტაძარი სვეტიცხოველსა და სამთავროსთან ერთად იუნესკოს მსოფლიო მემკვიდრეობის ნაწილია. ფოტოზე სცადე ორივე მდინარის მიმართულების ამოცნობა. მონასტერი მთავარ გზაზე არ დგას; მისი მისვლის დრო ამ ვერსიაში არ ითვლება.",
+      "descriptionEn": "Jvari Monastery · optional detour. Look down over Georgia’s former capital, Mtskheta, and trace the Aragvi and Mtkvari to their meeting point. Jvari means cross. Georgian religious tradition remembers a wooden cross on the hill before the stone church. Today the monastery, Svetitskhoveli and Samtavro form one UNESCO World Heritage site. Try following both rivers in the photo. This detour is not on the main highway; this app version does not estimate arrival time for it."
     }
   ],
   "partners": [],
