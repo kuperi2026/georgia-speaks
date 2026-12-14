@@ -73,11 +73,14 @@ public class DriveService extends Service implements LocationListener {
   if(active || playing || paused)getSystemService(NotificationManager.class).notify(47,note());
  }
  static double lat,lon;
+ static float accuracy=90;
  static long fixAt;
  @Override public void onLocationChanged(Location x){
-  if(!active||simulation||x.getAccuracy()>90)return;
+  if(!active||simulation||!x.hasAccuracy()||Float.isNaN(x.getAccuracy())||x.getAccuracy()>90)return;
   if(SystemClock.elapsedRealtimeNanos()-x.getElapsedRealtimeNanos()>15000000000L)return;
-  lat=x.getLatitude();lon=x.getLongitude();fixAt=SystemClock.elapsedRealtime();
+  long receivedAt=x.getElapsedRealtimeNanos()/1000000L;
+  if(receivedAt<=fixAt)return;
+  lat=x.getLatitude();lon=x.getLongitude();accuracy=x.getAccuracy();fixAt=receivedAt;
   // Stay on the selected established pilot sequence. A later nearby stop must not
   // jump the pointer across a hairpin, a branch, or a story still in progress.
   if(gate.next>=stops.length()){emit();return;}

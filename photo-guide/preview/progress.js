@@ -38,9 +38,29 @@ function remaining(m){
  const eta=j===10?0:mins[next]*left/(marks[next]-marks[j]);
  return {j,next,left,eta,end:Math.max(0,finish-m),endTime:eta+mins.slice(next+1).reduce((a,b)=>a+b,0)}
 }
-let roadM=null,displayM=null,motion=0,travelAt=0;
-function clearRoad(){
- cancelAnimationFrame(motion);roadM=displayM=null;travelAt=0
+// Use route metres, not compass bearing (the highway doubles back at hairpins).
+// Hold the current direction through noise or a short GPS gap. Only a sequence
+// of fresh, accurate fixes with real net travel can change it.
+function roadDirection(state,m,t,accuracy){
+ const reversing=state?.reversing??false;
+ if(!Number.isFinite(accuracy)||accuracy<0||accuracy>35)return state;
+ const baseline={reversing,anchor:m,extreme:m,samples:0,at:t,accuracy};
+ if(state?.anchor==null||t-state.at>20000)return baseline;
+ if(t<=state.at)return state;
+ const sign=reversing?1:-1;
+ const sinceAnchor=sign*(m-state.anchor);
+ if(sinceAnchor<=0)return baseline;
+ if(Math.round(sign*(m-state.extreme))<5)return {...state,at:t};
+ const samples=state.samples+1;
+ if(samples>=3&&Math.round(sinceAnchor)>=Math.max(45,state.accuracy+accuracy)){
+  return {...baseline,reversing:!reversing}
+ }
+ return {...state,extreme:m,samples,at:t}
+}
+let roadM=null,displayM=null,motion=0,travelAt=0,direction=null;
+function clearRoad(keepDirection=false){
+ cancelAnimationFrame(motion);roadM=displayM=null;travelAt=0;
+ direction=keepDirection&&direction?.reversing?{reversing:true}:null
 }
 function meter(n){
  return n>=1000?(n/1000).toFixed(2)+tr(' კმ',' km',' км'):Math.round(n)+tr(' მ',' m',' м')
@@ -52,6 +72,11 @@ function driveInfo(){
   panel.textContent=box.textContent=loc?tr('მარშრუტის გარეთ · მანძილი უცნობია','Off route · distance unavailable','Вне маршрута · расстояние неизвестно'):tr('ველოდებით GPS სიგნალს','Waiting for GPS','Поиск GPS');
   return
  }
+ if(live&&direction?.reversing){
+  panel.hidden=false;
+  panel.textContent=box.textContent=tr('მარშრუტის საპირისპირო მიმართულებით მოძრაობ','Traveling opposite the selected route','Вы движетесь в обратном направлении');
+  return
+ }
  const m=live?displayM:marks[index],r=remaining(m);
  const dest=r.j===10?tr('გერგეტი · ბოლო გაჩერება','Gergeti · Final stop','Гергети · Конечная остановка'):S[r.next].name[lang]+' · '+meter(r.left)+' · ≈ '+min(r.eta);
  const label=live?tr('GPS · შემდეგი გაჩერება','GPS · Next stop','GPS · Следующая остановка'):tr('გეგმით · შემდეგი გაჩერება','Planned · Next stop','По плану · Далее');
@@ -59,10 +84,11 @@ function driveInfo(){
  if(r.j<10)text+='<small>'+tr('გერგეტამდე','To Gergeti','До Гергети')+' · '+meter(r.end)+' · ≈ '+min(r.endTime)+'</small>';
  box.innerHTML=text;panel.hidden=!live;if(live)panel.innerHTML=text
 }
-function moveRoad(raw){
+function moveRoad(raw,accuracy,fixTime){
  const now=performance.now(),delay=travelAt?(now-travelAt)/1000:30;
  let target=project(raw,roadM,delay);
- if(target===null){clearRoad();if(follow)center=raw;return}
+ if(target===null){clearRoad(true);if(follow)center=raw;return}
+ direction=roadDirection(direction,target,fixTime,accuracy);
  if(roadM!==null&&delay<20&&target<roadM&&target>roadM-12)target=roadM;
  if(roadM!==null&&Math.abs(target-roadM)<3)target=roadM;
  let start=displayM;roadM=target;travelAt=now;cancelAnimationFrame(motion);
@@ -70,7 +96,7 @@ function moveRoad(raw){
  function paint(m){
   displayM=m;if(follow)center=atRoad(m);
   const chapter=chapterAt(m);
-  if(index!==chapter&&el('stopPane').hidden){show(chapter,false);if(follow)choose(anchors[chapter],false)}
+  if(!direction?.reversing&&index!==chapter&&el('stopPane').hidden){show(chapter,false);if(follow)choose(anchors[chapter],false)}
   driveInfo()
  }
  if(start===null||delay>8||Math.abs(target-start)>200||Math.abs(target-start)<2){paint(target);return}

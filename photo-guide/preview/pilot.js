@@ -32,11 +32,15 @@ function gpsText(){
  el('gps').setAttribute('aria-pressed',String(live));el('followMe').hidden=!live;
  put('status',live?(loc?tr('GPS ჩართულია · დრო სავარაუდოა','GPS on · Times are estimates','GPS включён · Время примерное'):tr('ველოდებით მდებარეობას','Getting your location…','Определяем местоположение…')):tr('GPS გამორთულია · რუკა მაინც მუშაობს','GPS off · You can still browse','GPS выключен · Карта доступна'));
 }
-function updateFix(x,y){loc=[x,y];stamp=Date.now();moveRoad(loc);gpsText();info();list();draw()}
-window.nativeState=(n,on,p,ps,status,x,y,valid)=>{
- live=on;if(!on||!valid){loc=null;clearRoad()}
-
- if(valid&&on)updateFix(x,y);else{gpsText();info();list();draw()}
+let lastNativeFix=0;
+function updateFix(x,y,accuracy,fixTime){loc=[x,y];stamp=Date.now();moveRoad(loc,accuracy,fixTime);gpsText();info();list();draw()}
+window.nativeState=(n,on,p,ps,status,x,y,valid,accuracy,fixTime)=>{
+ live=on;if(!on||!valid){loc=null;clearRoad(on);if(!on)lastNativeFix=0}
+ if(valid&&on){
+  if(fixTime!==undefined&&fixTime<=lastNativeFix)return;
+  if(fixTime!==undefined)lastNativeFix=fixTime;
+  updateFix(x,y,accuracy,fixTime??performance.now())
+ }else{gpsText();info();list();draw()}
  if(['precision','service-error','gps-off'].includes(status))put('status',tr('გადაამოწმე GPS და მდებარეობის ნებართვა','Check location permissions and GPS','Проверьте разрешения GPS'))
 };
 function toggleGPS(){
@@ -45,11 +49,11 @@ function toggleGPS(){
  if(live){navigator.geolocation.clearWatch(tracking);tracking=-1;live=false;loc=null;clearRoad();gpsText();info();list();draw();return}
  live=follow=true;gpsText();tracking=navigator.geolocation.watchPosition(p=>{
  if(!live||p.coords.accuracy>90||Date.now()-p.timestamp>15000)return;
- updateFix(p.coords.latitude,p.coords.longitude);
+ updateFix(p.coords.latitude,p.coords.longitude,p.coords.accuracy,p.timestamp);
 
  },()=>{if(live)toggleGPS();put('status',tr('GPS მიუწვდომელია','GPS unavailable','GPS недоступен'))},{enableHighAccuracy:true,maximumAge:0})
 }
-setInterval(()=>{if(loc&&Date.now()-stamp>20000){loc=null;clearRoad();gpsText();info();list();draw()}},5000)
+setInterval(()=>{if(loc&&Date.now()-stamp>20000){loc=null;clearRoad(live);gpsText();info();list();draw()}},5000)
 const canvas=el('canvas'),ctx=canvas.getContext('2d');
 const bounded=roads.map(([k,path])=>{
  let lo=90,hi=-90,west=180,east=-180;

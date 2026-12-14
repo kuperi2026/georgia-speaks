@@ -50,7 +50,7 @@ public class MainActivity extends Activity {
  @Override protected void onStop(){refreshHandler.removeCallbacks(poll);unregisterReceiver(receiver);super.onStop();}
  @Override protected void onDestroy(){view.removeJavascriptInterface("TourAndroid");view.destroy();super.onDestroy();}
  private void update(){
-  if(view!=null)view.evaluateJavascript("window.nativeState&&window.nativeState("+DriveService.index+","+DriveService.active+","+DriveService.playing+","+DriveService.paused+","+org.json.JSONObject.quote(DriveService.status)+","+DriveService.lat+","+DriveService.lon+","+(DriveService.fixAt>0 && SystemClock.elapsedRealtime()-DriveService.fixAt<15000)+")",null);
+  if(view!=null)view.evaluateJavascript("window.nativeState&&window.nativeState("+DriveService.index+","+DriveService.active+","+DriveService.playing+","+DriveService.paused+","+org.json.JSONObject.quote(DriveService.status)+","+DriveService.lat+","+DriveService.lon+","+(DriveService.fixAt>0 && SystemClock.elapsedRealtime()-DriveService.fixAt<15000)+","+DriveService.accuracy+","+DriveService.fixAt+")",null);
  }
  private void send(String mode,int index){
   Intent intent=new Intent(this,DriveService.class).setAction(mode).putExtra("index",index).putExtra("lang",language);

@@ -49,4 +49,28 @@ with sync_playwright() as pw:
         page.locator("#gps").click()
         assert page.evaluate("clears") == 1
         page.close()
+    page=open_guide(browser)
+    page.locator("#language").select_option("en")
+    page.evaluate("""window.replayFix=(offset,t,accuracy=10)=>{
+      const [x,y]=atRoad(marks[5]-2000+offset);
+      window.nativeState(-1,true,false,false,'tracking',x,y,true,accuracy,t);
+    }""")
+    page.evaluate("replayFix(0,1000);replayFix(25,2000);replayFix(50,3000);replayFix(75,4000);replayFix(100,5000)")
+    expect(page.locator("#roadLive")).to_contain_text("To Gergeti")
+    page.evaluate("replayFix(75,6000);replayFix(50,7000);replayFix(25,7000)")
+    expect(page.locator("#roadLive")).to_contain_text("To Gergeti")
+    page.evaluate("replayFix(25,8000)")
+    expect(page.locator("#roadLive")).to_have_text("Traveling opposite the selected route")
+    assert page.evaluate("loc!==null && displayM!==null")
+    page.locator("#goList").click()
+    expect(page.locator("#stopPane")).to_be_visible()
+    page.locator("#goMap").click()
+    expect(page.locator("#roadLive")).not_to_contain_text("min")
+    page.locator("#language").select_option("ka")
+    expect(page.locator("#roadLive")).to_contain_text("საპირისპირო")
+    page.locator("#language").select_option("en")
+    page.evaluate("replayFix(50,9000);replayFix(75,10000);replayFix(100,11000)")
+    expect(page.locator("#roadLive")).to_contain_text("To Gergeti")
+    page.close()
+    print("PASS: Android bridge replay suppresses ETA after a U-turn, preserves the map and browsing, recovers on northbound travel.")
     print("PASS: 320/390/1280 layouts, tabs, search and Jvari map pin, no automatic GPS, browsing without stopping GPS, distance and off-route state.")
