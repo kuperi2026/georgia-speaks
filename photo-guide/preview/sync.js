@@ -49,6 +49,7 @@
   if(window.renderCatalog)window.renderCatalog();
   window.scrollTo(0,where)
  }
+ if(window.BUNDLED_GUIDE)apply(window.BUNDLED_GUIDE);
  window.syncGuide=()=>{try{let payload=window.TourAndroid?.guideData?.();if(payload)apply(JSON.parse(payload))}catch{}};
  window.syncGuide()
 })();

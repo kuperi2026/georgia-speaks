@@ -46,7 +46,7 @@ function meter(n){
  return n>=1000?(n/1000).toFixed(2)+tr(' კმ',' km',' км'):Math.round(n)+tr(' მ',' m',' м')
 }
 function driveInfo(){
- const box=el('nextInfo'),panel=el('roadLive');
+ const box=el('nextInfo'),panel=el('roadLive');box.hidden=live;
  if(live&&(!loc||displayM===null)){
   panel.hidden=false;
   panel.textContent=box.textContent=loc?tr('მარშრუტის გარეთ · მანძილი უცნობია','Off route · distance unavailable','Вне маршрута · расстояние неизвестно'):tr('ველოდებით GPS სიგნალს','Waiting for GPS','Поиск GPS');
@@ -70,7 +70,7 @@ function moveRoad(raw){
  function paint(m){
   displayM=m;if(follow)center=atRoad(m);
   const chapter=chapterAt(m);
-  if(index!==chapter){show(chapter,false);if(follow)choose(anchors[chapter],false)}
+  if(index!==chapter&&el('stopPane').hidden){show(chapter,false);if(follow)choose(anchors[chapter],false)}
   driveInfo()
  }
  if(start===null||delay>8||Math.abs(target-start)>200||Math.abs(target-start)<2){paint(target);return}

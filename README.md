@@ -1,4 +1,11 @@
-# Georgia Speaks · თბილისი–ყაზბეგი
+# Georgia Speaks · ახალი Android ფოტოგიდი
+
+**[ჩამოტვირთე ახალი Georgia Speaks APK](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Guide.apk)** · [რა მუშაობს და როგორ ავაწყოთ](photo-guide/GUIDE-ANDROID.md)
+
+მწვანე ხატულა · უხმო საცდელი ფოტოგიდი · ცალკე აპი. ძველი ლურჯი GS Photos-ის წაშლა არ გჭირდება.
+ქვემოთ არის ძველი აპის დოკუმენტაცია.
+
+---
 
 **[ჩამოტვირთე GS Photos 0.7.1 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks.apk)**
 

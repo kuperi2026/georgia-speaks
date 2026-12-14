@@ -20,13 +20,18 @@ function info(){driveInfo()}
 function show(n,scroll=false){
  index=n;let s=S[n];el('cover').src=photo(n);el('cover').alt=s.name[lang];put('number',(n+1)+' / 11 · '+km(marks[n]/1000)+(n===4?' · 1870s':''));put('place',s.name[lang]);
  put('summary',s.brief[lang]);put('question',s.question[lang]);put('storyText',s.story[lang]);el('full').open=false;
- el('extra').hidden=!s.feedImage&&s.photos.length===1;el('extra').src=s.feedImage||photo(s.photos[1]??n);put('photoCredit',s.credit||'');
+ el('extra').hidden=!s.feedImage&&s.photos.length===1;el('extra').src=s.feedImage||photo(s.photos[1]??n);el('extra').alt=s.name[lang];put('photoCredit',s.credit||'');
  el('prev').disabled=n===0;el('next').disabled=n===10;info();
  el('browse').replaceChildren();S.forEach((x,j)=>{const b=document.createElement('button'),im=new Image();im.src=photo(j);im.alt='';b.append(im,(j+1)+' · '+x.name[lang]);b.className=n===j?'sel':'';b.onclick=()=>jump(j);el('browse').append(b)});
- if(scroll)el('photos').scrollIntoView({block:'start'})
+ if(scroll){window.openGuideView?.('stops');el('photos').scrollIntoView({block:'start'})}
 }
-function jump(j){if(live)toggleGPS();show(j,true);choose(anchors[j],true)}
-function gpsText(){put('gps',live?tr('GPS-ის გათიშვა','Stop GPS','Отключить GPS'):tr('GPS-ის ჩართვა','Start GPS','Включить GPS'));put('status',live?(loc?tr('GPS ჩართულია','GPS active','GPS активен'):tr('ველოდებით მდებარეობას','Locating…','Поиск GPS…')):tr('საორიენტაციო რუკა · მძღოლმა წაიკითხოს მხოლოდ გაჩერებისას.','Overview only · Drivers should read while parked.','Обзорная карта · Читайте на стоянке.'))}
+function jump(j){show(j,true);if(!live)choose(anchors[j],false)}
+function showPinOnMap(j){window.openGuideView?.('map');choose(j,true);el('pin').scrollIntoView({block:'nearest'});}
+function gpsText(){
+ put('gps',live?tr('GPS-ის გათიშვა','Stop GPS','Отключить GPS'):tr('GPS-ის ჩართვა','Start GPS','Включить GPS'));
+ el('gps').setAttribute('aria-pressed',String(live));el('followMe').hidden=!live;
+ put('status',live?(loc?tr('GPS ჩართულია · დრო სავარაუდოა','GPS on · Times are estimates','GPS включён · Время примерное'):tr('ველოდებით მდებარეობას','Getting your location…','Определяем местоположение…')):tr('GPS გამორთულია · რუკა მაინც მუშაობს','GPS off · You can still browse','GPS выключен · Карта доступна'));
+}
 function updateFix(x,y){loc=[x,y];stamp=Date.now();moveRoad(loc);gpsText();info();list();draw()}
 window.nativeState=(n,on,p,ps,status,x,y,valid)=>{
  live=on;if(!on||!valid){loc=null;clearRoad()}
@@ -35,7 +40,7 @@ window.nativeState=(n,on,p,ps,status,x,y,valid)=>{
  if(['precision','service-error','gps-off'].includes(status))put('status',tr('გადაამოწმე GPS და მდებარეობის ნებართვა','Check location permissions and GPS','Проверьте разрешения GPS'))
 };
 function toggleGPS(){
- if(window.TourAndroid){follow=true;tracking=-1;window.TourAndroid.command(live?'stop':'start',index,lang);return}
+ if(typeof window.TourAndroid?.command==='function'){follow=true;tracking=-1;window.TourAndroid.command(live?'stop':'start',index,lang);return}
  if(!navigator.geolocation){put('status','GPS unavailable');return}
  if(live){navigator.geolocation.clearWatch(tracking);tracking=-1;live=false;loc=null;clearRoad();gpsText();info();list();draw();return}
  live=follow=true;gpsText();tracking=navigator.geolocation.watchPosition(p=>{
@@ -66,44 +71,57 @@ function draw(){
  let [x,y]=xy(p.xy);if(x<0||x>w||y<0||y>h)continue;
  markers.push({x,y,p});let sel=p.j===chosen;
  dot(x,y,sel?9:zoom>5?6:4,p.ad?'#aa491b':sel?'#0f332b':'#28735d');
- if(sel||p.ad||[0,21,30,39].includes(p.j)&&zoom<4){
- let str=(p.ad?ad()+' · ':'')+title(p).split(',')[0].slice(0,25);ctx.font='bold 12px sans-serif';let mw=ctx.measureText(str).width;let at=Math.max(4,Math.min(w-mw-6,x+9)),top=Math.max(16,y-9);
- ctx.fillStyle='#fffef6ee';ctx.fillRect(at-3,top-13,mw+6,18);ctx.fillStyle=p.ad?'#97380b':'#143d32';ctx.fillText(str,at,top)}
+ const anchor=anchors.indexOf(p.j);
+ if(sel||p.ad||[0,3,5,9].includes(anchor)&&zoom<4){
+  let full=(p.ad?ad()+' · ':'')+(anchor>=0?S[anchor].name[lang]:title(p)).split(',')[0];
+  ctx.font='bold 12px sans-serif';
+  const cap=Math.max(50,Math.min(175,w*.54));
+  let str=full;
+  while(str.length>1&&ctx.measureText(str).width>cap)str=str.slice(0,-1);
+  if(str!==full)str=str.slice(0,-1)+'…';
+  const mw=ctx.measureText(str).width,limit=w-(y>h*.72?56:5);
+  const at=Math.max(6,Math.min(limit-mw-6,x+10)),top=Math.max(17,y-10);
+  ctx.fillStyle='#fffef6ee';ctx.fillRect(at-4,top-13,mw+8,19);ctx.fillStyle=p.ad?'#97380b':'#143d32';ctx.fillText(str,at,top)
+ }
+
  }
  if(loc)dot(...xy(displayM===null?loc:atRoad(displayM)),8,'#235bd3')
 }
 function choose(j,focus){
  chosen=j;let p=items[j],panel=el('pin');panel.replaceChildren();
- let b=document.createElement('b');b.textContent=(p.ad?ad()+' · ':'')+title(p);if(p.ad)b.className='ad';panel.append(b,document.createElement('br'),type(p)+' · ≈ '+p.xy.join(', '));
- if(p.description)panel.append(document.createElement('br'),p.ad||lang==='ka'?p.description:p.en);
- if(p.feedImage){let im=new Image();im.src=p.feedImage;im.alt=title(p);im.style.width='100%';let credit=document.createElement('small');credit.className='legal';credit.textContent=p.credit;panel.append(im,credit)}
- let n=anchors.indexOf(j);if(n>=0){let button=document.createElement('button');button.className='plain';button.textContent=tr('ფოტო და ისტორია','Photo & story','Фото и история');button.onclick=()=>jump(n);panel.append(document.createElement('br'),button)}
+ let typeLabel=document.createElement('small');typeLabel.className='meta-tag';typeLabel.textContent=type(p);
+ let heading=document.createElement('h3');heading.textContent=title(p);if(p.ad)heading.className='ad';panel.append(typeLabel,heading);
+ const desc=p.ad||lang==='ka'?p.description:p.en;
+ if(desc){const text=document.createElement('p');text.textContent=desc;panel.append(text)}
+ const n=anchors.indexOf(j);
+ if(p.feedImage||n>=0){let im=new Image();im.src=p.feedImage||photo(n);im.alt=title(p);panel.append(im);if(p.credit){let credit=document.createElement('small');credit.className='legal';credit.textContent=p.credit;panel.append(credit)}}
+ if(n>=0){let button=document.createElement('button');button.className='plain';button.textContent=tr('ფოტო და ისტორია','Photo & story','Фото и история');button.onclick=()=>jump(n);panel.append(button)}
  if(focus){follow=false;center=p.xy;zoom=Math.max(zoom,23)}
  draw()
 }
 function list(){
  let search=el('query').value.toLowerCase().trim();el('places').replaceChildren();
  let a=items.filter(p=>[p.name,p.mapName,type(p)].join(' ').toLowerCase().includes(search));if(loc)a.sort((a,b)=>gap(loc,a.xy)-gap(loc,b.xy));
- for(let p of a){let b=document.createElement('button');b.className='poi'+(p.ad?' ad':'');b.textContent=(p.ad?ad()+' · ':p.j+1+'. ')+title(p);let sub=document.createElement('span');sub.textContent=type(p)+(loc?' · '+km(gap(loc,p.xy))+tr(' პირდაპირ',' direct',' по прямой'):'');b.append(sub);b.onclick=()=>{choose(p.j,true);el('canvas').scrollIntoView({block:'center'})};el('places').append(b)}
+ for(let p of a){let b=document.createElement('button');b.className='poi'+(p.ad?' ad':'');b.textContent=(p.ad?ad()+' · ':p.j+1+'. ')+title(p);let sub=document.createElement('span');sub.textContent=type(p)+(loc?' · '+km(gap(loc,p.xy))+tr(' პირდაპირ',' direct',' по прямой'):'');b.append(sub);b.onclick=()=>showPinOnMap(p.j);el('places').append(b)}
  if(loc){let near=items.filter(p=>!p.ad).sort((a,b)=>gap(loc,a.xy)-gap(loc,b.xy))[0];put('nearby',tr('ახლოს · ','Nearby · ','Рядом · ')+title(near)+' · '+km(gap(loc,near.xy))+tr(' პირდაპირ',' direct',' по прямой'))}else put('nearby','');
  if(!a.length)put('places',tr('ვერ მოიძებნა','No matches','Нет результатов'))
 }
 let drag=null;
 canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY,center];canvas.setPointerCapture(e.pointerId)};
 canvas.onpointermove=e=>{if(!drag)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.hypot(dx,dy)>5){follow=false;center=[drag[2][0]+dy/f,drag[2][1]-dx/(.742*f)];draw()}};
-canvas.onpointerup=e=>{if(!drag)return;let click=Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6;drag=null;if(!click)return;let rect=canvas.getBoundingClientRect(),dist=m=>Math.hypot(e.clientX-rect.left-m.x,e.clientY-rect.top-m.y);let m=markers.slice().sort((a,b)=>dist(a)-dist(b))[0];if(m&&dist(m)<20)choose(m.p.j,true)};
+canvas.onpointerup=e=>{if(!drag)return;let click=Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6;drag=null;if(!click)return;let rect=canvas.getBoundingClientRect(),dist=m=>Math.hypot(e.clientX-rect.left-m.x,e.clientY-rect.top-m.y);let m=markers.slice().sort((a,b)=>dist(a)-dist(b))[0];if(m&&dist(m)<20){choose(m.p.j,false);el('pin').scrollIntoView({block:'nearest'})}};
 canvas.onpointercancel=()=>drag=null;
 el('plus').onclick=()=>{zoom=Math.min(600,zoom*2);draw()};el('minus').onclick=()=>{zoom=Math.max(1,zoom/2);draw()};el('all').onclick=()=>{center=[42.215,44.642];follow=false;zoom=1;draw()};
 el('prev').onclick=()=>jump(index-1);el('next').onclick=()=>jump(index+1);el('gps').onclick=toggleGPS;
-el('followMe').onclick=()=>{follow=true;if(loc){center=displayM===null?loc:atRoad(displayM);zoom=90;draw()}else if(!live)toggleGPS()};
-el('goMap').onclick=()=>{if(loc){follow=true;center=loc;zoom=80;draw()}el('mapbox').scrollIntoView()};
-el('goList').onclick=()=>el('kazbegi-catalog').scrollIntoView();el('query').oninput=list;
+el('followMe').onclick=()=>{follow=true;if(loc){center=displayM===null?loc:atRoad(displayM);zoom=90;draw()}};
+el('query').oninput=list;
 function render(){
  document.documentElement.lang=lang;el('language').value=lang;
- put('tag',tr('გამარჯობა!','Gamarjoba!','Гамарджоба!'));put('title',tr('თბილისი — ყაზბეგი','Tbilisi to Kazbegi','Тбилиси — Казбеги'));
- put('subtitle',tr('11 ფოტოამბავი · 59 ადგილი','11 photo stories · 59 places','11 фотоисторий · 59 мест')+' · ≈ '+km(finish/1000));
- put('prev',tr('წინა','Previous','Назад'));put('next',tr('შემდეგი','Next','Далее'));put('goMap',tr('რუკა და GPS','Map & GPS','Карта и GPS'));put('goList',tr('59 ადგილი','59 places','59 мест'));put('mapTitle',tr('გზაზე და მის გარშემო','Along the road','Вдоль дороги'));put('all',tr('მთელი გზა','Full route','Весь путь'));
- for(const id of ['goList','subtitle'])put(id,el(id).textContent.replace('59',String(items.filter(p=>!p.ad).length)));
+ put('tag',tr('უხმო ფოტოგიდი','Silent photo guide','Фотогид без звука'));put('title',tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги'));
+ put('routeBadge',tr('საცდელი მარშრუტი','Pilot route','Пилотный маршрут'));
+ put('subtitle',tr('11 ფოტოამბავი','11 photo stories','11 фотоисторий')+' · '+items.filter(p=>!p.ad).length+tr(' ადგილი',' places',' мест')+' · ≈ '+km(finish/1000));
+ put('prev',tr('წინა ამბავი','Previous story','Предыдущая история'));put('next',tr('შემდეგი ამბავი','Next story','Следующая история'));put('goMap',tr('რუკა','Map','Карта'));put('goList',tr('გაჩერებები','Stops','Остановки'));put('mapTitle',tr('მარშრუტის რუკა','Route map','Карта маршрута'));put('all',tr('მთელი გზა','Full route','Весь маршрут'));
+ put('followMe',tr('ჩემი მდებარეობა','My location','Моё местоположение'));put('storyOpen',tr('ისტორიის წაკითხვა','Read the story','Читать историю'));put('quizTitle',tr('შეკითხვა','Question','Вопрос'));put('searchLabel',tr('ადგილის ძიება','Search for a place','Поиск места'));
  el('query').placeholder=tr('მოძებნე ადგილი','Find a place','Поиск места');show(index);gpsText();choose(chosen,false);list()
 }
 el('language').onchange=e=>{lang=e.target.value;try{localStorage.setItem('gs-language',lang)}catch{}render()};window.addEventListener('resize',draw);render();
