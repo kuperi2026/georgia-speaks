@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "photos": [
+    "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
+    "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e"
+  ],
+  "stories": [
+    {
+      "id": "mtskheta",
+      "photo": "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg · resized"
+    }
+  ],
+  "places": [
+    {
+      "index": 7,
+      "photo": "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg · resized"
+    },
+    {
+      "index": 8,
+      "photo": "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
+      "credit": "Kober · CC0 · https://commons.wikimedia.org/wiki/File:Samtavro_Monastery_main_church._View_from_southeast.jpg · resized"
+    }
+  ],
+  "partners": [],
+  "regions": []
+}

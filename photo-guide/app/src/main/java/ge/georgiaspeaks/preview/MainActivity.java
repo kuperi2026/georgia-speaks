@@ -9,6 +9,23 @@ import android.webkit.*;
 
 public class MainActivity extends Activity {
  private WebView view;
+ private final Handler refreshHandler=new Handler(Looper.getMainLooper());
+ private boolean fetching=false;
+ private final Runnable poll=new Runnable(){
+  public void run(){
+   refreshHandler.removeCallbacks(this);
+   refreshHandler.postDelayed(this,300000);
+   if(fetching)return;
+   fetching=true;
+   new Thread(()->{
+    boolean changed=GuideFeed.refresh(getApplicationContext());
+    runOnUiThread(()->{
+     fetching=false;
+     if(changed&&!isDestroyed()&&view!=null)view.evaluateJavascript("window.syncGuide&&window.syncGuide()",null);
+    });
+   },"GuideFeed").start();
+  }
+ };
  private String language="en";
  private int requestedAnchor=0;
  private final BroadcastReceiver receiver=new BroadcastReceiver(){public void onReceive(Context c,Intent i){update();}};
@@ -26,11 +43,11 @@ public class MainActivity extends Activity {
   setContentView(view);view.loadUrl("file:///android_asset/index.html");
  }
  @Override protected void onStart(){
-  super.onStart();IntentFilter f=new IntentFilter(DriveService.EVENT);
+  super.onStart();refreshHandler.post(poll);IntentFilter f=new IntentFilter(DriveService.EVENT);
   if(Build.VERSION.SDK_INT>=33)registerReceiver(receiver,f,Context.RECEIVER_NOT_EXPORTED);else registerReceiver(receiver,f);
   update();
  }
- @Override protected void onStop(){unregisterReceiver(receiver);super.onStop();}
+ @Override protected void onStop(){refreshHandler.removeCallbacks(poll);unregisterReceiver(receiver);super.onStop();}
  @Override protected void onDestroy(){view.removeJavascriptInterface("TourAndroid");view.destroy();super.onDestroy();}
  private void update(){
   if(view!=null)view.evaluateJavascript("window.nativeState&&window.nativeState("+DriveService.index+","+DriveService.active+","+DriveService.playing+","+DriveService.paused+","+org.json.JSONObject.quote(DriveService.status)+","+DriveService.lat+","+DriveService.lon+","+(DriveService.fixAt>0 && SystemClock.elapsedRealtime()-DriveService.fixAt<15000)+")",null);
@@ -42,6 +59,7 @@ public class MainActivity extends Activity {
   }else if(Build.VERSION.SDK_INT>=26)startForegroundService(intent);else startService(intent);
  }
  final class Bridge {
+  @JavascriptInterface public String guideData(){return GuideFeed.current(getApplicationContext());}
   @JavascriptInterface public void openMap(String href){
    runOnUiThread(()->{
     android.net.Uri uri=android.net.Uri.parse(href);

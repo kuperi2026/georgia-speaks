@@ -28,7 +28,7 @@ function info(){
 function show(n,scroll=false){
  index=n;let s=S[n];el('cover').src=photo(n);el('cover').alt=s.name[lang];put('number',(n+1)+' / 11 · '+km(s.km)+(n===4?' · 1870s':''));put('place',s.name[lang]);
  put('summary',s.brief[lang]);put('question',s.question[lang]);put('storyText',s.story[lang]);el('full').open=false;
- el('extra').hidden=s.photos.length===1;if(s.photos.length>1)el('extra').src=photo(s.photos[1]);
+ el('extra').hidden=!s.feedImage&&s.photos.length===1;el('extra').src=s.feedImage||photo(s.photos[1]??n);put('photoCredit',s.credit||'');
  el('prev').disabled=n===0;el('next').disabled=n===10;info();
  el('browse').replaceChildren();S.forEach((x,j)=>{const b=document.createElement('button'),im=new Image();im.src=photo(j);im.alt='';b.append(im,(j+1)+' · '+x.name[lang]);b.className=n===j?'sel':'';b.onclick=()=>jump(j);el('browse').append(b)});
  if(scroll)el('photos').scrollIntoView({block:'start'})
@@ -79,6 +79,7 @@ function choose(j,focus){
  chosen=j;let p=items[j],panel=el('pin');panel.replaceChildren();
  let b=document.createElement('b');b.textContent=(p.ad?ad()+' · ':'')+title(p);if(p.ad)b.className='ad';panel.append(b,document.createElement('br'),type(p)+' · ≈ '+p.xy.join(', '));
  if(p.description)panel.append(document.createElement('br'),p.ad||lang==='ka'?p.description:p.en);
+ if(p.feedImage){let im=new Image();im.src=p.feedImage;im.alt=title(p);im.style.width='100%';let credit=document.createElement('small');credit.className='legal';credit.textContent=p.credit;panel.append(im,credit)}
  let n=anchors.indexOf(j);if(n>=0){let button=document.createElement('button');button.className='plain';button.textContent=tr('ფოტო და ისტორია','Photo & story','Фото и история');button.onclick=()=>jump(n);panel.append(document.createElement('br'),button)}
  if(focus){follow=false;center=p.xy;zoom=Math.max(zoom,23)}
  draw()
@@ -104,6 +105,7 @@ function render(){
  put('tag',tr('გამარჯობა!','Gamarjoba!','Гамарджоба!'));put('title',tr('თბილისი — ყაზბეგი','Tbilisi to Kazbegi','Тбилиси — Казбеги'));
  put('subtitle',tr('11 ფოტოამბავი · 59 ადგილი','11 photo stories · 59 places','11 фотоисторий · 59 мест')+' · ≈ '+km(160));
  put('prev',tr('წინა','Previous','Назад'));put('next',tr('შემდეგი','Next','Далее'));put('goMap',tr('რუკა და GPS','Map & GPS','Карта и GPS'));put('goList',tr('59 ადგილი','59 places','59 мест'));put('mapTitle',tr('გზაზე და მის გარშემო','Along the road','Вдоль дороги'));put('all',tr('მთელი გზა','Full route','Весь путь'));
+ for(const id of ['goList','subtitle'])put(id,el(id).textContent.replace('59',String(items.filter(p=>!p.ad).length)));
  el('query').placeholder=tr('მოძებნე ადგილი','Find a place','Поиск места');show(index);gpsText();choose(chosen,false);list()
 }
 el('language').onchange=e=>{lang=e.target.value;try{localStorage.setItem('gs-language',lang)}catch{}render()};window.addEventListener('resize',draw);render();

@@ -1,16 +1,16 @@
 # Georgia Speaks · თბილისი–ყაზბეგი
 
-**[ჩამოტვირთე GS Photos 0.6.1 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Photos-0.6.1.apk)**
+**[ჩამოტვირთე GS Photos 0.7.0 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks.apk)**
 
-აპში ნახავ 11 ფოტოამბავს, 59 მონიშნულ ადგილს და ოფლაინ რუკას. ხმის გარეშე მუშაობს. GPS-ზე დარჩენილი დრო და მანძილი საორიენტაციოა. მძღოლმა ეკრანი მხოლოდ გაჩერებისას გამოიყენოს.
+გახსენი გადმოწერილი APK და დააყენე. თუ უკვე გაქვს GS Photos 0.6.1, აირჩიე „განახლება“. თუ მხოლოდ ძველი Georgia Speaks გაქვს, ახალი აპი ცალკე ლურჯი ხატულით გამოჩნდება. Messenger-იდან ბმული შეგიძლია Chrome-ში გახსნა. ანგარიშში შესვლა საჭირო არ არის.
 
-ეს საცდელი ვერსიაა. მისი ხატულაა **GS Photos**. Android 6 ან უფრო ახალი ვერსიაა საჭირო. ძველი Georgia Speaks შეგიძლია ტელეფონში დატოვო. თუ Messenger-ში ჩამოტვირთვა არ დაიწყო, ბმული Chrome-ში გახსენი.
+მასალა ავტომატურად ახლდება აპის გახსნისას და ყოველ 5 წუთში, სანამ აპი ეკრანზეა. ინტერნეტის გარეშე ბოლო შენახული ვერსია დარჩება. Android-ის პროგრამული განახლება ცალკე დაყენებას მოითხოვს. გზის დრო და მანძილი საორიენტაციოა. მძღოლმა წაიკითხოს მხოლოდ გაჩერებისას.
 
-[GS Photos 0.6.1 · საწყისი კოდი და ფოტოები](photo-guide/README.md)
+[საწყისი კოდი და გამოქვეყნების ინსტრუქცია](photo-guide/README.md) · [მასალის განახლებები](photo-guide/feed/guide.json)
 
-Package `ge.georgiaspeaks.photos` · version code 7 · test signature. APK SHA-256
+Android 6+ · ge.georgiaspeaks.photos · version code 8 · test signature · APK SHA-256
 
-`30a37cdbddaf58ac1d0f8f997d982836832e240519bba8e4e1451ce38942b445`
+`1ad310bb80bb957b0d59caffa4066bcd967b90b19409d9e421541f1f7c2ba3ef`
 
 ---
 

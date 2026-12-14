@@ -29,14 +29,14 @@ function render(){
  t1.textContent=i.drive;t2.textContent=i.nation;
  const wasOpen=new Set([...page.querySelectorAll('.catalog details[open]')].map(x=>x.id));
  kaz.replaceChildren();national.replaceChildren();
- add(kaz,'h2',i.route);add(kaz,'p',i.routeNote,'small');
+ add(kaz,'h2',i.route);add(kaz,'p',i.routeNote.replace('59',String(items.filter(p=>!p.ad).length)),'small');
  for(const group of window.KAZBEGI_CATALOG){
   const box=add(kaz,'details');box.id='kaz-'+group.id;box.open=wasOpen.has(box.id);
   add(box,'summary',group.name[lang]);
   const list=add(box,'ul',null,'catalog-list');
   for(const place of group.places){
    const li=add(list,'li');
-   const key=items.findIndex(r=>r.name===place.name);
+   const key=KAZBEGI_CATALOG.flatMap(g=>g.places).indexOf(place);
    const pin=add(li,'button',lang==='ka'?'რუკაზე':lang==='ru'?'На карте':'Show on map','plain');
    pin.onclick=()=>{choose(key,true);el('canvas').scrollIntoView({block:'center'})};
    maplink(li,lang==='ka'?place.name:place.mapName,place.url);
@@ -52,11 +52,11 @@ function render(){
   for(const place of group.places){
    const li=add(list,'li'),url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.query);
    maplink(li,place.name[lang],url);
-   const story=REG[reg++];if(story){const d=add(li,'details');add(d,'summary',story.title+' · EN');add(d,'p',story.story.en);}
+   const story=REG[reg++];if(story){const d=add(li,'details');add(d,'summary',story.title+' · EN');add(d,'p',story.story.en);if(story.feedImage){const im=add(d,'img');im.src=story.feedImage;im.style.width='100%';add(d,'small',story.credit,'legal')}}
   }
  }
 }
 E('language').addEventListener('change',render);
-choose(false);render();
+window.renderCatalog=render;choose(false);render();
 })();
 
