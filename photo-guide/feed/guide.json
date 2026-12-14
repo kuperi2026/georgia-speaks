@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
-    "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841"
+    "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
+    "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583"
   ],
   "stories": [
     {
@@ -32,7 +33,9 @@
     {
       "index": 7,
       "photo": "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
-      "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg · resized"
+      "credit": "2014 · Vyacheslav Argenberg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg · resized",
+      "descriptionKa": "სვეტიცხოველი ფართო ხედით · 2014. ფოტოზე მოძებნე მაღალი გუმბათი და ქვემოთ, კედელზე, თაღები. დღევანდელი ტაძარი XI საუკუნეში აიგო უფრო ძველი ეკლესიების ადგილას. ძველი ფოტოს სანახავად გახსენი „აღმოაჩინე საქართველო → მცხეთა-მთიანეთი → სვეტიცხოვლის ამბავი“. 1900 წელს გამოქვეყნებულ ფოტო­ზე კედლის ჩუქურთმები ახლოდან ჩანს. რომელი კადრი გამოგადგება ტაძრის მთლიანი ფორმის დასანახად?",
+      "descriptionEn": "Svetitskhoveli from the courtyard · 2014. Look for the high dome and the arches below it. The surviving cathedral was built in the eleventh century on the site of earlier churches. For the archival view, open Explore Georgia → Mtskheta–Mtianeti → the Svetitskhoveli story. The photograph published in 1900 takes you close to the carved stonework. Which image best shows the shape of the whole building?"
     },
     {
       "index": 8,
@@ -56,8 +59,10 @@
     },
     {
       "index": 3,
-      "title": "Route plan: Mtskheta and the mountain road",
-      "en": "At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows."
+      "title": "Svetitskhoveli in two views · Mtskheta route plan",
+      "en": "Archive view: In this photograph, published in 1900, look for the fan-shaped carving above the tall opening. Then find the 2014 wide view on the Svetitskhoveli map pin. Which picture would you use to sketch the roof and dome? Which helps you see what the stonecarver did? The first shows a detail; the second shows how the building fits together. These are different viewpoints, not an aligned before-and-after. Today’s cathedral dates to the eleventh century and stands on the site of earlier churches.\n\nMtskheta route plan: At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows.",
+      "photo": "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583",
+      "credit": "Dimitri Ermakov · published in A. Natroev, 1900 · Public Domain Mark 1.0 · https://creativecommons.org/publicdomain/mark/1.0/ · https://commons.wikimedia.org/wiki/File:Ermakov._Church_of_Mtskheta.jpg"
     },
     {
       "index": 8,

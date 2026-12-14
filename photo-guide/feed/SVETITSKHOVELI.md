@@ -1,0 +1,7 @@
+# Svetitskhoveli: two views of the cathedral
+       
+- **Published in 1900.** [Dimitri Ermakov's photograph of the southwest wall](https://commons.wikimedia.org/wiki/File:Ermakov._Church_of_Mtskheta.jpg), published in A. Natroev's book about Svetitskhoveli. Exposure date not verified. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/); the Commons JPEG is used unchanged. The carved fan shape above the tall opening is prominent in this close view.
+- **Taken on June 27, 2014.** [Vyacheslav Argenberg’s wider photograph from the courtyard](https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli_Cathedral,_Georgia.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resized as previously credited in the guide. It shows the dome, roof and the larger structure. The pictures depict the same cathedral, but were not taken from the same viewpoint.
+- **History.** The surviving cathedral was built in the eleventh century on the site of earlier churches. Source: [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/708).
+
+In the installed Android app, the modern view is on the Svetitskhoveli map pin; the archival view is in **Explore Georgia → Mtskheta–Mtianeti → Svetitskhoveli in two views**. The installed renderer supports one photograph per card. This data update keeps both views available without replacing the first-launch APK or the existing Mtskheta river photograph.
