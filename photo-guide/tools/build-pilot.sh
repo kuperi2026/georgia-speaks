@@ -9,12 +9,24 @@ OUT="${1:-$PWD/Georgia-Speaks-Photos-0.7.1.apk}"
 case "$OUT" in /*) ;; *) OUT="$PWD/$OUT";; esac
 W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
 export W
+APP_ID=ge.georgiaspeaks.photos
+VERSION_CODE=9
+VERSION_NAME=0.7.1
+if [ "${DESIGN_PREVIEW:-0}" = 1 ]; then
+  APP_ID=ge.georgiaspeaks.photos.designpreview
+  VERSION_CODE=1
+  VERSION_NAME=0.8-design-preview
+  : "${PILOT_KEYSTORE:?Set a separate design-preview test keystore}"
+fi
+export APP_ID
 mkdir -p "$W/classes" "$W/dex"
 python3 - <<'PY'
 import os
 from pathlib import Path
 source=Path('app/src/main/AndroidManifest.xml').read_text()
-source=source.replace('<manifest ', '<manifest package="ge.georgiaspeaks.photos" ',1)
+source=source.replace('<manifest ', '<manifest package="' + os.environ['APP_ID'] + '" ',1)
+if os.environ['APP_ID'].endswith('.designpreview'):
+    source=source.replace('android:label="GS Photos"','android:label="GS Photos Preview"')
 for name in ('MainActivity','DriveService'):
     source=source.replace('android:name=".'+name+'"','android:name="ge.georgiaspeaks.preview.'+name+'"')
 (Path(os.environ['W'])/'AndroidManifest.xml').write_text(source)
@@ -23,7 +35,7 @@ find app/src/main/java -name '*.java' -print0 | xargs -0 javac --release 8 -cp "
 jar cf "$W/classes.jar" -C "$W/classes" .
 "$B/d8" --min-api 23 --lib "$A" --output "$W/dex" "$W/classes.jar"
 "$B/aapt2" compile --dir app/src/main/res -o "$W/compiled.zip"
-"$B/aapt2" link -I "$A" --manifest "$W/AndroidManifest.xml" --min-sdk-version 23 --target-sdk-version 34 --version-code 9 --version-name 0.7.1 -0 mp3 -A preview -o "$W/base.apk" "$W/compiled.zip"
+"$B/aapt2" link -I "$A" --manifest "$W/AndroidManifest.xml" --min-sdk-version 23 --target-sdk-version 34 --version-code "$VERSION_CODE" --version-name "$VERSION_NAME" -0 mp3 -A preview -o "$W/base.apk" "$W/compiled.zip"
 python3 - <<'PY'
 from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
