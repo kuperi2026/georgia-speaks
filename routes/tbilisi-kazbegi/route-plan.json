@@ -1,0 +1,747 @@
+{
+  "schema_version": 1,
+  "route_id": "tbilisi-kazbegi",
+  "name": "თბილისი–ყაზბეგი",
+  "status": "editorial_plan_not_deployed_to_apk",
+  "updated_at": "2026-12-14",
+  "backbone": "S3 upper corridor via Gudauri and Jvari Pass",
+  "default_direction": "northbound",
+  "map_links_are_search_not_verified_pins": true,
+  "counts": {
+    "total": 59,
+    "manual": 1,
+    "city": 3,
+    "drive": 10,
+    "branch": 24,
+    "visit": 10,
+    "hike": 11
+  },
+  "navigation_legs": [
+    {
+      "title": "თბილისი → მცხეთა",
+      "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Freedom%20Square%2C%20Tbilisi%2C%20Georgia&destination=Svetitskhoveli%20Cathedral%2C%20Mtskheta%2C%20Georgia",
+      "note": "ჯვრის მონასტერი ცალკე მისასვლელია; ამ ბმულში ავტომატურად არ შედის."
+    },
+    {
+      "title": "მცხეთა → ფასანაური",
+      "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Svetitskhoveli%20Cathedral%2C%20Mtskheta%2C%20Georgia&destination=Pasanauri%2C%20Georgia&waypoints=Zhinvali%20village%2C%20Georgia%7CAnanuri%20Fortress%2C%20Georgia",
+      "note": "ჟინვალი → ანანური → ფასანაური; ბაზალეთი, დუშეთი და ჩარგალი ცალკე არჩევითია."
+    },
+    {
+      "title": "ფასანაური → კობი",
+      "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Pasanauri%2C%20Georgia&destination=Kobi%2C%20Kazbegi%2C%20Georgia&waypoints=Kvemo%20Mleta%2C%20Georgia%7CGudauri%2C%20Georgia%7CJvari%20Pass%2C%20Georgia",
+      "note": "სამხედრო გზის ზედა დერეფანი. ოფიციალური შეზღუდვები გზის სერვისის შეთავაზებას ყოველთვის გადაწონის."
+    },
+    {
+      "title": "კობი → სტეფანწმინდა",
+      "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Kobi%2C%20Kazbegi%2C%20Georgia&destination=Stepantsminda%2C%20Georgia",
+      "note": "სიონი და სნოს გადასახვევი ამ მონაკვეთის მიმართულებაზეა; თრუსო, ჯუთა და დარიალი არ არის საჭირო დანიშნულებამდე მისასვლელად."
+    },
+    {
+      "title": "სტეფანწმინდა → გერგეტის სამება",
+      "url": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Stepantsminda%2C%20Georgia&destination=Gergeti%20Trinity%20Church%2C%20Georgia",
+      "note": "მისასვლელი მხოლოდ თუ ღიაა; სხვაგვარად არჩევითი საფეხმავლო მონაკვეთი შესაბამის პირობებში."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tbilisi",
+      "title": "თბილისი — გამგზავრებამდე",
+      "places": [
+        {
+          "id": "tbilisi-launch",
+          "title": "ძველი თბილისი — ტურის დასაწყისი",
+          "map_query": "Old Tbilisi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Old%20Tbilisi%2C%20Georgia",
+          "mode": "manual",
+          "description": "მისასალმებელი ისტორია ჩართე ხელით, მანქანის დაძვრამდე; ცენტრის გავლა ტრასისთვის არ არის აუცილებელი.",
+          "source_url": "https://georgia.travel/popular-trips/a-short-tour-through-old-tbilisi",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "metekhi",
+          "title": "მეტეხის ეკლესია და ხედი",
+          "map_query": "Metekhi Church, Tbilisi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Metekhi%20Church%2C%20Tbilisi%2C%20Georgia",
+          "mode": "city",
+          "description": "მტკვარი და ქალაქის ძველი ნაპირები.",
+          "source_url": "https://georgia.travel/metekhi-church",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "abanotubani",
+          "title": "აბანოთუბანი",
+          "map_query": "Abanotubani, Tbilisi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Abanotubani%2C%20Tbilisi%2C%20Georgia",
+          "mode": "city",
+          "description": "გოგირდის წყაროები და თბილისის სახელის ამბავი; დაარსების ამბავი თქვი როგორც გადმოცემა.",
+          "source_url": "https://georgia.travel/abanotubani-in-tbilisi",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "narikala",
+          "title": "ნარიყალას უბანი და ქართლის დედა",
+          "map_query": "Mother of Georgia, Tbilisi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Mother%20of%20Georgia%2C%20Tbilisi%2C%20Georgia",
+          "mode": "city",
+          "description": "ქალაქის პანორამა; ციხისა და საბაგიროს წვდომა გადაამოწმე, შესვლა არ დაჰპირდე.",
+          "source_url": "https://georgia.travel/kartlis-deda",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "mtskheta",
+      "title": "თბილისიდან მცხეთამდე — პირველი ისტორიული კვანძი",
+      "places": [
+        {
+          "id": "mtskheta-approach",
+          "title": "მცხეთასთან მიახლოება — მტკვარი და არაგვი",
+          "map_query": "Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Mtskheta%2C%20Georgia",
+          "mode": "drive",
+          "description": "პირველი ავტომატური ამბავი S3-ზე; გზიდან არ ჩათვალო, რომ მგზავრი მონასტერთან გაჩერდა.",
+          "source_url": "https://whc.unesco.org/en/list/708",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "jvari-mtskheta",
+          "title": "ჯვრის მონასტერი",
+          "map_query": "Jvari Monastery, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jvari%20Monastery%2C%20Mtskheta%2C%20Georgia",
+          "mode": "branch",
+          "description": "მოკლე ცალკე გადახვევა მონასტრის მისასვლელით; ადგილზე შესართავის ხედი. არ აგერიოს ჯვრის უღელტეხილში.",
+          "source_url": "https://whc.unesco.org/en/list/708",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "armazi-bagineti",
+          "title": "არმაზციხე (ბაგინეთი)",
+          "map_query": "Armaztsikhe Bagineti, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Armaztsikhe%20Bagineti%2C%20Mtskheta%2C%20Georgia",
+          "mode": "branch",
+          "description": "მცხეთის სამხრეთით არქეოლოგიური ადგილი; არმაზის სხვა ციხისგან ცალკე ობიექტია.",
+          "source_url": "https://georgia.travel/armaztsike",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "svetitskhoveli",
+          "title": "სვეტიცხოველი",
+          "map_query": "Svetitskhoveli Cathedral, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Svetitskhoveli%20Cathedral%2C%20Mtskheta%2C%20Georgia",
+          "mode": "visit",
+          "description": "ქალაქის ფეხით მოსანახულებელი მთავარი გაჩერება; ამბავი ჩართე ადგილზე.",
+          "source_url": "https://whc.unesco.org/en/list/708",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "samtavro",
+          "title": "სამთავროს მონასტერი",
+          "map_query": "Samtavro Monastery, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Samtavro%20Monastery%2C%20Mtskheta%2C%20Georgia",
+          "mode": "visit",
+          "description": "სვეტიცხოვლიდან ქალაქის ცალკე გაჩერება; ტაძრის რელიგიური წესების პატივისცემა.",
+          "source_url": "https://whc.unesco.org/en/list/708",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "samtavro-arch",
+          "title": "სამთავროს სამაროვანი",
+          "map_query": "Samtavro Archaeological Field, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Samtavro%20Archaeological%20Field%2C%20Mtskheta%2C%20Georgia",
+          "mode": "branch",
+          "description": "მონასტრისგან განსხვავებული არქეოლოგიური თემა; ადგილობრივი დაშვება გადაამოწმე.",
+          "source_url": "https://georgia.travel/great-mtskheta-state-archaeological-museum-reserve",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "bebris",
+          "title": "ბებრისციხე",
+          "map_query": "Bebris Tsikhe Fortress, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bebris%20Tsikhe%20Fortress%2C%20Mtskheta%2C%20Georgia",
+          "mode": "branch",
+          "description": "მცხეთის ჩრდილოეთი კიდე; ნანგრევებზე უსაფრთხო მისასვლელი გადაამოწმე.",
+          "source_url": "https://georgia.travel/bebris-tsikhe-fortress",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "shio",
+          "title": "შიომღვიმე",
+          "map_query": "Shio Mghvime Monastery, Mtskheta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Shio%20Mghvime%20Monastery%2C%20Mtskheta%2C%20Georgia",
+          "mode": "branch",
+          "description": "მცხეთიდან დასავლეთის ცალკე გასვლა; ძირითად ჩრდილოეთის გზაში არ ჩაითვალოს.",
+          "source_url": "https://georgia.travel/shio-mghvime-monastery",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "zhinvali",
+      "title": "მცხეთა — ნატახტარი — ჟინვალი — ანანური",
+      "places": [
+        {
+          "id": "saguramo",
+          "title": "საგურამო — ილია ჭავჭავაძის სახლ-მუზეუმი",
+          "map_query": "Ilia Chavchavadze State Museum, Saguramo, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Ilia%20Chavchavadze%20State%20Museum%2C%20Saguramo%2C%20Georgia",
+          "mode": "branch",
+          "description": "აღმოსავლეთის კულტურული განშტოება; მუზეუმის საათები ცალკე გადაამოწმე.",
+          "source_url": "https://georgia.travel/ilia-chavchavadze-museum",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "zedazeni",
+          "title": "ზედაზნის მონასტერი",
+          "map_query": "Zedazeni Monastery, Saguramo, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Zedazeni%20Monastery%2C%20Saguramo%2C%20Georgia",
+          "mode": "branch",
+          "description": "საგურამოს მთის განშტოება; მისასვლელი და ამინდი გადაამოწმე.",
+          "source_url": "https://georgia.travel/zedazeni-monastery",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "tsilkani",
+          "title": "წილკნის ღვთისმშობლის ტაძარი",
+          "map_query": "Tsilkani Cathedral, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Tsilkani%20Cathedral%2C%20Georgia",
+          "mode": "branch",
+          "description": "ნატახტართან ახლო დამატებითი ისტორიული მარყუჟი; არ ჩართო S3-ზე.",
+          "source_url": "https://georgia.travel/cities-towns/mtskheta",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "dzalisi",
+          "title": "ძალისის ნაქალაქარი",
+          "map_query": "Dzalisi Archaeological Site, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dzalisi%20Archaeological%20Site%2C%20Georgia",
+          "mode": "branch",
+          "description": "ცალკე არქეოლოგიური გასვლა; თემად რომაული მოგზაურისთვის მოზაიკები და აბანოები.",
+          "source_url": "https://georgia.travel/dzalisi-archaeological-site",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "bazaleti",
+          "title": "ბაზალეთის ტბა",
+          "map_query": "Bazaleti Lake, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bazaleti%20Lake%2C%20Georgia",
+          "mode": "branch",
+          "description": "დუშეთის მარყუჟის ბუნების გაჩერება; ტბისა და აკვნის თქმულება გამიჯნე ფაქტებისგან.",
+          "source_url": "https://georgia.travel/bazaleti-lake",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "dusheti",
+          "title": "დუშეთის ძველი ქალაქი",
+          "map_query": "Dusheti, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dusheti%2C%20Georgia",
+          "mode": "branch",
+          "description": "დუშეთის მარყუჟის ქალაქის გაჩერება; სურვილის შემთხვევაში ბაზალეთთან გააერთიანე.",
+          "source_url": "https://georgia.travel/cities-towns/dusheti",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "bodorna",
+          "title": "ბოდორნის კლდის სვეტები",
+          "map_query": "Bodorna Rock Columns Natural Monument, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bodorna%20Rock%20Columns%20Natural%20Monument%2C%20Georgia",
+          "mode": "branch",
+          "description": "ჟინვალის სექტორში დამატებითი ბუნების ადგილი; უსაფრთხო საჯარო მისასვლელი ადგილზე დასადასტურებელია.",
+          "source_url": "https://old.apa.gov.ge/ge/protected-areas/Naturalmonument/bodornis-kldis-sveti",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "zhinvali-drive",
+          "title": "ჟინვალის წყალსაცავი",
+          "map_query": "Zhinvali Reservoir, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Zhinvali%20Reservoir%2C%20Georgia",
+          "mode": "drive",
+          "description": "ტრასიდან მოსაყოლი ამბავი კაშხალზე და არაგვის ხეობის შეცვლაზე; გაჩერებას არ სთხოვს.",
+          "source_url": "https://georgia.travel/9-beautiful-places-on-the-caucasus-range-of-eastern-georgia",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "zhinvali-view",
+          "title": "ჟინვალის პანორამა",
+          "map_query": "Zhinvali Reservoir Viewpoint, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Zhinvali%20Reservoir%20Viewpoint%2C%20Georgia",
+          "mode": "visit",
+          "description": "გაჩერება მხოლოდ ღია და უსაფრთხო მოსახვევ ჯიბეში; აპში ზუსტი პარკირების პინი ჯერ არ დაამტკიცო.",
+          "source_url": "https://georgia.travel/9-beautiful-places-on-the-caucasus-range-of-eastern-georgia",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "ananuri",
+          "title": "ანანურის ციხე-კომპლექსი",
+          "map_query": "Ananuri Fortress, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Ananuri%20Fortress%2C%20Georgia",
+          "mode": "visit",
+          "description": "გალავანი, კოშკები და ეკლესიები ერთ ვიზიტად; ტრასიდან ცალკე გასაჩერებელი ისტორია.",
+          "source_url": "https://georgia.travel/ananuri-fortified-castle-ensemble",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "chargali",
+          "title": "ჩარგალი — ვაჟა-ფშაველას სახლ-მუზეუმი",
+          "map_query": "Vazha-Pshavela House Museum, Chargali, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Vazha-Pshavela%20House%20Museum%2C%20Chargali%2C%20Georgia",
+          "mode": "branch",
+          "description": "ჟინვალის კვანძიდან ფშავის მიმართულებით დამოუკიდებელი გასვლა; ძირითადი გზის დროს არ დაამატო.",
+          "source_url": "https://georgia.travel/vazha-pshavela-and-chargali",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "gudauri",
+      "title": "ანანური — ფასანაური — მლეთა — გუდაური — კობი",
+      "places": [
+        {
+          "id": "pasanauri-drive",
+          "title": "ფასანაური — შავი და თეთრი არაგვი",
+          "map_query": "Pasanauri, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Pasanauri%2C%20Georgia",
+          "mode": "drive",
+          "description": "მდინარეების შეხვედრის სიუჟეტი; ორი ფერი გარანტირებული არ არის.",
+          "source_url": "https://georgia.travel/resorts/pasanauri",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "pasanauri-stop",
+          "title": "ფასანაურის გაჩერება — ხინკლის ამბავი",
+          "map_query": "Pasanauri center, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Pasanauri%20center%2C%20Georgia",
+          "mode": "visit",
+          "description": "საკვების კულტურა ბრენდების ან რეკლამის გარეშე; გაჩერდი მხოლოდ დაბაში.",
+          "source_url": "https://georgia.travel/resorts/pasanauri",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "kvesheti",
+          "title": "ქვეშეთი — ძველი გზის და ახალი პროექტის კვანძი",
+          "map_query": "Kvesheti, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kvesheti%2C%20Georgia",
+          "mode": "drive",
+          "description": "ზედა ტრასის არჩევანი; ახალი დერეფანი ავტომატურად არ ჩათვალო ღიად.",
+          "source_url": "https://old.georoad.ge/?act=pages&func=menu&lang=eng&pid=1536737215",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "khada",
+          "title": "ხადის ხეობა და წკერეს მიმართულება",
+          "map_query": "Khada Gorge, Tskere, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Khada%20Gorge%2C%20Tskere%2C%20Georgia",
+          "mode": "branch",
+          "description": "ცალკე ხეობა, არა სატრანზიტო შემოვლითი გზა; მშენებლობა და მისასვლელი გადაამოწმე.",
+          "source_url": "https://kveshetikobiroad.ge/en/about-the-project/",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "arakveti",
+          "title": "არაქვეთი — თეთრი არაგვის მონაკვეთი",
+          "map_query": "Arakveti, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Arakveti%2C%20Georgia",
+          "mode": "drive",
+          "description": "ხეობის ხმა გზაზე; ისტორიის გამშვები პინი დასაზუსტებელია.",
+          "source_url": "https://old.georoad.ge/?act=pages&func=menu&lang=eng&pid=1536737215",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "mleta",
+          "title": "ქვემო მლეთა — სერპანტინის დასაწყისი",
+          "map_query": "Kvemo Mleta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kvemo%20Mleta%2C%20Georgia",
+          "mode": "drive",
+          "description": "აუდიო წინასწარ, თუ უსაფრთხოა; არ სთხოვო გაჩერება სერპანტინზე.",
+          "source_url": "https://old.georoad.ge/?act=pages&func=menu&lang=eng&pid=1536737215",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "lomisa",
+          "title": "ლომისას სალოცავი",
+          "map_query": "Lomisa Church, Mleta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lomisa%20Church%2C%20Mleta%2C%20Georgia",
+          "mode": "hike",
+          "description": "ქვემო მლეთიდან ცალკე აღმართიანი ლაშქრობა; ზამთარში სამანქანო გაჩერებას არ გაუტოლო.",
+          "source_url": "https://georgia.travel/mleta-village-lomisa-church",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gudauri",
+          "title": "გუდაურის კურორტი",
+          "map_query": "Gudauri, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gudauri%2C%20Georgia",
+          "mode": "visit",
+          "description": "გაჩერება კურორტის საჯარო პარკირებაზე; სეზონური საბაგიროები დადასტურდეს ცალკე.",
+          "source_url": "https://georgia.travel/resorts/gudauri",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gudauri-panorama",
+          "title": "გუდაურის პანორამა — მოზაიკის მონუმენტი",
+          "map_query": "Russia Georgia Friendship Monument, Gudauri, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Russia%20Georgia%20Friendship%20Monument%2C%20Gudauri%2C%20Georgia",
+          "mode": "visit",
+          "description": "ადგილზე ხედი და საბჭოთა ეპოქის კონტექსტი; პარკირება მხოლოდ ნებადართულ ადგილას.",
+          "source_url": "https://georgia.travel/paragliding-in-gudauri-mt-bidara",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "jvari-pass",
+          "title": "ჯვრის უღელტეხილი — წყალგამყოფი",
+          "map_query": "Jvari Pass Cross Pass, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jvari%20Pass%20Cross%20Pass%2C%20Georgia",
+          "mode": "drive",
+          "description": "მხოლოდ გზის ხმა; არ შესთავაზო გაჩერება ან გვირაბიდან გადახვევა შეზღუდვისას.",
+          "source_url": "https://georgia.travel/the-most-beautiful-road-passes-of-georgia",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "bidara",
+          "title": "ბიდარას ტრავერტინი",
+          "map_query": "Jvari Pass Travertine Natural Monument, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jvari%20Pass%20Travertine%20Natural%20Monument%2C%20Georgia",
+          "mode": "drive",
+          "description": "ბუნების ძეგლის ამბავი დაშვების წინ; ადგილზე გაჩერება მხოლოდ დადასტურებული უსაფრთხო წვდომით.",
+          "source_url": "https://georgia.travel/jvari-pass-travertine-national-monument",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "kobi",
+          "title": "კობი — თერგის ხეობის კვანძი",
+          "map_query": "Kobi, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kobi%2C%20Kazbegi%2C%20Georgia",
+          "mode": "drive",
+          "description": "გადაადგილება სტეფანწმინდისკენ; კობის საბაგირო და თრუსო მხოლოდ არჩევითი ბარათებია.",
+          "source_url": "https://georgia.travel/resorts/gudauri",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "kazbegi",
+      "title": "კობი — სიონი — სნოს გადასახვევი — სტეფანწმინდა — გერგეტი",
+      "places": [
+        {
+          "id": "sioni-khevi",
+          "title": "სიონის ბაზილიკა და კოშკი (ხევი)",
+          "map_query": "Khevi Sioni Basilica, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Khevi%20Sioni%20Basilica%2C%20Kazbegi%2C%20Georgia",
+          "mode": "visit",
+          "description": "მცირე არჩევითი გაჩერება; არ აგერიოს ივრის სიონსა და წყალსაცავში.",
+          "source_url": "https://georgia.travel/khevi-sioni-basilica",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "sakhizari",
+          "title": "სახიზარის კლდე",
+          "map_query": "Sakhizari Rock Natural Monument, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sakhizari%20Rock%20Natural%20Monument%2C%20Kazbegi%2C%20Georgia",
+          "mode": "hike",
+          "description": "სიონიდან ცალკე საფეხმავლო გასვლა, არა ტრასის გაჩერება.",
+          "source_url": "https://apa.gov.ge/En/ProtectedAreas/ProtectedAreaDetails?areaId=111",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "arsha-waterfall",
+          "title": "არშის ჩანჩქერი",
+          "map_query": "Arsha Waterfall, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Arsha%20Waterfall%2C%20Kazbegi%2C%20Georgia",
+          "mode": "hike",
+          "description": "არშიდან ცალკე საფეხმავლო გასვლა; მთავარ გზაზე ავტომატურად არ ჩაირთოს.",
+          "source_url": "https://georgia.travel/arsha-waterfall",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "sno-junction",
+          "title": "სნოს ხეობის გადასახვევი",
+          "map_query": "Achkhoti, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Achkhoti%2C%20Kazbegi%2C%20Georgia",
+          "mode": "drive",
+          "description": "სნო და ჯუთა არჩევითია; გადასახვევის GPS პინი საველედ გადაამოწმე.",
+          "source_url": "https://georgia.travel/juta-chiukhi",
+          "trigger_status": "requires_s3_centerline_and_field_test",
+          "gps_trigger": null
+        },
+        {
+          "id": "stepantsminda",
+          "title": "სტეფანწმინდა — ყაზბეგის დაბა",
+          "map_query": "Stepantsminda, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Stepantsminda%2C%20Georgia",
+          "mode": "visit",
+          "description": "ძირითადი გზის დასასრული და ვიზიტორთა დაგეგმვის ბაზა; ყაზბეგის მთისგან და მუნიციპალიტეტისგან გამიჯნე.",
+          "source_url": "https://georgia.travel/cities-towns/stepantsminda",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "kazbegi-museum",
+          "title": "ალექსანდრე ყაზბეგის მემორიალური მუზეუმი",
+          "map_query": "Stepantsminda Historical Museum, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Stepantsminda%20Historical%20Museum%2C%20Georgia",
+          "mode": "visit",
+          "description": "დაბის კულტურული გაჩერება; სამუშაო საათები არ დაჰპირდე წინასწარ.",
+          "source_url": "https://georgia.travel/cities-towns/stepantsminda",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gergeti-village",
+          "title": "გერგეტის სოფელი",
+          "map_query": "Gergeti, Stepantsminda, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gergeti%2C%20Stepantsminda%2C%20Georgia",
+          "mode": "branch",
+          "description": "თერგის მეორე მხარეს; აქედან ეკლესიამდე ცალკე აღმართია.",
+          "source_url": "https://georgia.travel/cities-towns/stepantsminda",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gergeti-church",
+          "title": "გერგეტის სამება და მყინვარწვერის ხედი",
+          "map_query": "Gergeti Trinity Church, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gergeti%20Trinity%20Church%2C%20Georgia",
+          "mode": "branch",
+          "description": "ცალკე მისასვლელი, ფეხით ან მოქმედი გზით; მყინვარწვერის ხილვადობა ამინდზეა დამოკიდებული.",
+          "source_url": "https://georgia.travel/cities-towns/stepantsminda",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gergeti-glacier",
+          "title": "გერგეტის მყინვარის მიმართულება",
+          "map_query": "Gergeti Glacier Trek, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gergeti%20Glacier%20Trek%2C%20Georgia",
+          "mode": "hike",
+          "description": "ცალკე გრძელი მაღალმთიანი ბილიკი; სამებასთან მოკლე ვიზიტად არ ჩაითვალოს.",
+          "source_url": "https://georgia.travel/trekking-in-georgia",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "truso",
+      "title": "ცალკე გასვლა — კობიდან თრუსოს ხეობა",
+      "places": [
+        {
+          "id": "okrokana",
+          "title": "ქვემო ოქროყანა — თრუსოს საფეხმავლო დასაწყისი",
+          "map_query": "Kvemo Okrokana, Truso, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kvemo%20Okrokana%2C%20Truso%2C%20Georgia",
+          "mode": "branch",
+          "description": "კობიდან ცალკე მისასვლელი; საშუალო მანქანის გამავლობა და დაშვება წინასწარ გაარკვიე.",
+          "source_url": "https://nationalparks.ge/en/site/lagodekhinp/recommendInner/6",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "truso-travertine",
+          "title": "თრუსოს ტრავერტინები",
+          "map_query": "Truso Travertines Natural Monument, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Truso%20Travertines%20Natural%20Monument%2C%20Georgia",
+          "mode": "hike",
+          "description": "ხეობის მინერალური დალექვის ამბავი; ბიდარას ტრავერტინისგან განსხვავებული ადგილია.",
+          "source_url": "https://nationalparks.ge/en/site/kazbeginp/toSeeInner/15",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "abano-lake",
+          "title": "აბანოს მინერალური ტბა",
+          "map_query": "Abano Mineral Lake, Truso, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Abano%20Mineral%20Lake%2C%20Truso%2C%20Georgia",
+          "mode": "hike",
+          "description": "ცალკე ბუნების ძეგლი; მარშრუტი ბილიკით, არა სამანქანო გაჩერება.",
+          "source_url": "https://georgia.travel/truso-valley",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "keterisi",
+          "title": "ქეთერისი — სოფელი და მონასტერი",
+          "map_query": "Keterisi, Truso, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Keterisi%2C%20Truso%2C%20Georgia",
+          "mode": "hike",
+          "description": "თრუსოს კულტურული პეიზაჟი; კონკრეტულ შენობაში შესვლას არ დაჰპირდე.",
+          "source_url": "https://georgia.travel/truso-valley",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "keterisi-spring",
+          "title": "ქეთერისის მინერალური ვოკლუზი",
+          "map_query": "Keterisi Mineral Vaucluse, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Keterisi%20Mineral%20Vaucluse%2C%20Georgia",
+          "mode": "hike",
+          "description": "მინერალური წყლის ბუნების ძეგლი; დალევა ან ბანაობა არ შესთავაზო.",
+          "source_url": "https://georgia.travel/ketrisi-mineral-vaucluse",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "zakagori",
+          "title": "ზაქაგორის ციხე-კომპლექსი",
+          "map_query": "Zakagori Fortress, Truso, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Zakagori%20Fortress%2C%20Truso%2C%20Georgia",
+          "mode": "hike",
+          "description": "თრუსოს დღის გასვლის ბოლო დაგეგმილი ობიექტი; სასაზღვრო წესები და ნებართვა გადაამოწმე და შეზღუდულ სივრცეში არ შეხვიდე.",
+          "source_url": "https://georgia.travel/truso-valley",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "sno-juta",
+      "title": "ცალკე გასვლა — სნო და ჯუთა",
+      "places": [
+        {
+          "id": "sno-stone",
+          "title": "სნოს ქვის სკულპტურები",
+          "map_query": "Sno Stone Heads, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sno%20Stone%20Heads%2C%20Georgia",
+          "mode": "branch",
+          "description": "თანამედროვე ქართველი ხელოვანის ნამუშევრები; არ აურიო ძველ ციხეში.",
+          "source_url": "https://georgia.travel/sno-church",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "sno-fort",
+          "title": "სნოს ციხე",
+          "map_query": "Sno Fortress, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sno%20Fortress%2C%20Georgia",
+          "mode": "branch",
+          "description": "ციხის დანიშნულება და ხეობის კონტროლი; კოშკში შესვლა არ ივარაუდო.",
+          "source_url": "https://georgia.travel/sno-fortress",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "sno-church",
+          "title": "სნოს ეკლესია",
+          "map_query": "Sno Church, Kazbegi, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sno%20Church%2C%20Kazbegi%2C%20Georgia",
+          "mode": "branch",
+          "description": "ცალკე, მოკლე კულტურული გაჩერება სოფელში.",
+          "source_url": "https://georgia.travel/sno-church",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "juta",
+          "title": "ჯუთა — სოფელი და ბილიკის დასაწყისი",
+          "map_query": "Juta Village, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Juta%20Village%2C%20Georgia",
+          "mode": "branch",
+          "description": "სნოს შემდეგ ცალკე მაღალმთიანი გასვლა; სეზონური მისასვლელი გადაამოწმე.",
+          "source_url": "https://georgia.travel/juta-chiukhi",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "chaukhi",
+          "title": "ჭაუხის მასივის ხედები",
+          "map_query": "Chaukhi Massif, Juta, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Chaukhi%20Massif%2C%20Juta%2C%20Georgia",
+          "mode": "hike",
+          "description": "ჯუთიდან ფეხით; მასივის ხედები, გადასასვლელი და მწვერვალზე ასვლა ერთმანეთისგან გამიჯნე.",
+          "source_url": "https://georgia.travel/juta-chiukhi",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    },
+    {
+      "id": "dariali",
+      "title": "ცალკე გასვლა — სტეფანწმინდიდან დარიალი",
+      "places": [
+        {
+          "id": "dar-gorge",
+          "title": "დარიალის ხეობა — თერგი",
+          "map_query": "Dariali Gorge, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dariali%20Gorge%2C%20Georgia",
+          "mode": "branch",
+          "description": "ჩრდილოეთის დამატებითი გასვლა, საქართველოს მხარეს; საზღვრის გადაკვეთა ტურის ნაწილი არ არის.",
+          "source_url": "https://nationalparks.ge/en/site/kazbeginp/toSeeInner/88",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "gveleti",
+          "title": "გველეთის ჩანჩქერი",
+          "map_query": "Gveleti Waterfall, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gveleti%20Waterfall%2C%20Georgia",
+          "mode": "hike",
+          "description": "მანქანიდან ფეხით გასვლა; ბილიკის პირობები წინასწარ შემოწმდეს.",
+          "source_url": "https://georgia.travel/gveleti-waterfall",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "dar-fort",
+          "title": "დარიალის ციხე",
+          "map_query": "Dariali Fortress, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dariali%20Fortress%2C%20Georgia",
+          "mode": "branch",
+          "description": "ისტორიული ხეობის ხედის მონიშვნა; ნანგრევებზე უსაფრთხო დაშვება არ ივარაუდო.",
+          "source_url": "https://nationalparks.ge/en/site/kazbeginp/toSeeInner/89",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        },
+        {
+          "id": "dar-monastery",
+          "title": "დარიალის მონასტერი",
+          "map_query": "Dariali Monastery, Georgia",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dariali%20Monastery%2C%20Georgia",
+          "mode": "branch",
+          "description": "საქართველოს მხარეს ცალკე ვიზიტი, მხოლოდ ღია და დასაშვები მისასვლელით.",
+          "source_url": "https://georgia.travel/dariali-monastery",
+          "trigger_status": "manual_only",
+          "gps_trigger": null
+        }
+      ]
+    }
+  ],
+  "official_road_status_url": "https://georoad.gov.ge/ka/restriction",
+  "route_alignment_version": "s3-scenic-v1"
+}

@@ -1,6 +1,6 @@
 # Georgia Speaks · Tbilisi–Kazbegi Android pilot
 
-**[ჩამოტვირთე Android APK 0.2](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Android-Pilot-0.2.apk)** · **[პროექტის ცვლილებები](CHANGELOG.md)**
+**[ჩამოტვირთე Android APK 0.2](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks-Android-Pilot-0.2.apk)** · **[პროექტის ცვლილებები](CHANGELOG.md)** · **[თბილისი–ყაზბეგის სრული გეგმა](routes/tbilisi-kazbegi/README.md)**
 
 Android-ზე გადმოწერე და გახსენი APK. საცდელად აირჩიე **Try virtual drive**, შემდეგ **Next stop**. Android-ის დაყენებასა და ინგლისური აუდიოს მოსმენას ChatGPT ანგარიში არ სჭირდება.
 
