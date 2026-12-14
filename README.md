@@ -22,3 +22,8 @@ Alternative dependency-free SDK build: `tools/build-pilot.sh` with JDK, Python 3
 
 ## Verification completed
 The APK certificate and archive were verified with Android SDK tools. The 0.2 audio files decoded; see 0.3 changelog and beta checklist for the current build. A 390 px Chromium smoke test verified route rendering, Tbilisi and Mtskheta playback, pause, all three UI languages and GPS gating in browser mode. The Java GPS rule passed a Mtskheta northbound fixture plus reverse, jitter, poor accuracy and single-fix cases. No real phone or on-road validation was performed.
+
+## New development tracks
+
+- [Next.js + Capacitor architecture](next-architecture/README.md), four-language local demo, offline audio, PostGIS/RLS migration and tests. Does not replace the 0.3 APK.
+- [Mtskheta English voice and photography preview](episodes/mtskheta-english/README.md), 2:40 with three real photographs.

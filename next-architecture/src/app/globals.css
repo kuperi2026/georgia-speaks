@@ -1,0 +1,6 @@
+@import "tailwindcss";
+:root {color-scheme:light; background:#f7f6ef; color:#17332a;}
+body {margin:0; font-family:system-ui,sans-serif;}
+button:not(:disabled), summary {cursor:pointer;}
+:focus-visible {outline:3px solid #bd6537;outline-offset:4px;}
+::selection {background:#c0dec9;color:#132d23;}

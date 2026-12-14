@@ -1,0 +1,5 @@
+# Media credits
+
+- Demo cover: **Mtskheta at confluence of Aragvi and Mtkvari rivers**, Jelger Groeneveld. [Source](https://commons.wikimedia.org/wiki/File:Mtskheta_at_confluence_of_Aragvi_and_Mtkvari_rivers.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Image resized; the UI may crop it to fit.
+- Mtskheta English editorial narration: original Georgia Speaks script, synthesized with [Piper LibriTTS-R](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/libritts_r/medium/MODEL_CARD). [LibriTTS-R training corpus](https://www.openslr.org/141/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Other English demo clips use Flite. Georgian, Russian and French recordings use eSpeak NG. All voices are provisional synthetic narration, not a human guide.
+- For the Mtskheta narrative: [UNESCO](https://whc.unesco.org/en/list/708), [Georgia Travel](https://georgia.travel/historical-monuments-of-mtskheta) and [Jvari Monastery](https://georgia.travel/jvari-monastery).
