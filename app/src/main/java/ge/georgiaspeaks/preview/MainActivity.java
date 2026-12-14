@@ -10,6 +10,7 @@ import android.webkit.*;
 public class MainActivity extends Activity {
  private WebView view;
  private String language="en";
+ private int requestedAnchor=0;
  private final BroadcastReceiver receiver=new BroadcastReceiver(){public void onReceive(Context c,Intent i){update();}};
  @Override public void onCreate(Bundle state){
   super.onCreate(state);view=new WebView(this);
@@ -41,12 +42,20 @@ public class MainActivity extends Activity {
   }else if(Build.VERSION.SDK_INT>=26)startForegroundService(intent);else startService(intent);
  }
  final class Bridge {
+  @JavascriptInterface public void openMap(String href){
+   runOnUiThread(()->{
+    android.net.Uri uri=android.net.Uri.parse(href);
+    if(!"https".equals(uri.getScheme()) || !"www.google.com".equals(uri.getHost()) || !"/maps/search/".equals(uri.getPath()) || !"1".equals(uri.getQueryParameter("api")))return;
+    try {startActivity(new Intent(Intent.ACTION_VIEW,uri));} catch(ActivityNotFoundException ignored) {}
+   });
+  }
   @JavascriptInterface public void command(String mode,int index,String lang){
    runOnUiThread(()->{
     if(!java.util.Arrays.asList("en","ka","ru").contains(lang))return;
     if(!java.util.Arrays.asList("start","stop","play","pause","resume","sim").contains(mode))return;
     language=lang;
     if("start".equals(mode) && checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION)!=PackageManager.PERMISSION_GRANTED){
+     requestedAnchor=index;
      requestPermissions(new String[]{Manifest.permission.ACCESS_FINE_LOCATION,Manifest.permission.ACCESS_COARSE_LOCATION},12);
     }else send(mode,index);
    });
@@ -54,7 +63,7 @@ public class MainActivity extends Activity {
  }
  @Override public void onRequestPermissionsResult(int r,String[] permissions,int[] results){
   super.onRequestPermissionsResult(r,permissions,results);
-  if(r==12 && checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION)==PackageManager.PERMISSION_GRANTED)send("start",-1);
+  if(r==12 && checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION)==PackageManager.PERMISSION_GRANTED)send("start",requestedAnchor);
   else if(r==12)view.evaluateJavascript("window.nativeState&&window.nativeState(-1,false,false,false,'precision')",null);
  }
 }
