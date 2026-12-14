@@ -17,6 +17,14 @@ if [ "${DESIGN_PREVIEW:-0}" = 1 ]; then
   VERSION_CODE=1
   VERSION_NAME=0.8-design-preview
   : "${PILOT_KEYSTORE:?Set a separate design-preview test keystore}"
+elif [ "${IN_PLACE_CANDIDATE:-0}" = 1 ]; then
+  VERSION_CODE=10
+  VERSION_NAME=0.8.0-beta1
+  : "${1:?Provide an output filename ending in .unsigned.apk}"
+  case "$OUT" in *.unsigned.apk) ;; *) echo 'Use a .unsigned.apk output filename' >&2; exit 2;; esac
+fi
+if [ "${DESIGN_PREVIEW:-0}" = 1 ] && [ "${IN_PLACE_CANDIDATE:-0}" = 1 ]; then
+  echo 'Choose either design preview or in-place candidate, not both.' >&2; exit 2
 fi
 export APP_ID
 mkdir -p "$W/classes" "$W/dex"
@@ -46,6 +54,11 @@ with ZipFile(d/'base.apk','a',compression=ZIP_DEFLATED) as z:
         z.write(p,p.name)
 PY
 "$B/zipalign" -f 4 "$W/base.apk" "$W/aligned.apk"
+if [ "${IN_PLACE_CANDIDATE:-0}" = 1 ]; then
+  install -m 0644 "$W/aligned.apk" "$OUT"
+  printf '%s\n' 'Unsigned candidate only. Sign with the original GS Photos signing key before installing.'
+  exit 0
+fi
 KS="${PILOT_KEYSTORE:-$HOME/.android/georgia-speaks-photos-test.keystore}"
 if [ ! -f "$KS" ]; then
   mkdir -p "$(dirname "$KS")"
