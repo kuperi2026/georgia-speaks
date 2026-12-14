@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android { namespace 'ge.georgiaspeaks.preview'; compileSdk 35
+defaultConfig { applicationId 'ge.georgiaspeaks.preview'; minSdk 23; targetSdk 34; versionCode 1; versionName '0.1' }
+sourceSets { main { assets.srcDirs = ['../preview'] } }
+}
