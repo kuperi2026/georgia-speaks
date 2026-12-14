@@ -16,8 +16,12 @@ modes=$((${NEW_GUIDE:-0}+${DESIGN_PREVIEW:-0}+${IN_PLACE_CANDIDATE:-0}))
 if [ "$modes" -gt 1 ]; then echo 'Choose one build mode.' >&2; exit 2; fi
 if [ "${NEW_GUIDE:-0}" = 1 ]; then
   APP_ID=ge.georgiaspeaks.guide
-  VERSION_CODE=1
-  VERSION_NAME=1.0-beta1
+  VERSION_CODE="${GUIDE_VERSION_CODE:?Set the next guide version code}"
+  VERSION_NAME="${GUIDE_VERSION_NAME:?Set the next guide version name}"
+  : "${GUIDE_PREVIOUS_APK:?Set the absolute path to the current published green APK}"
+  [[ "$GUIDE_PREVIOUS_APK" = /* ]] && [ -s "$GUIDE_PREVIOUS_APK" ] || { echo 'Missing published green APK' >&2; exit 2; }
+  [[ "$VERSION_CODE" =~ ^[1-9][0-9]{0,9}$ ]] || { echo 'Invalid guide version code' >&2; exit 2; }
+  [ ! -e "$OUT" ] || { echo 'Refusing to overwrite an existing APK' >&2; exit 2; }
   : "${GUIDE_KEYSTORE:?Set the persistent new-guide signing keystore}"
   : "${GUIDE_PASSWORD_FILE:?Set a private password file}"
   test -r "$GUIDE_KEYSTORE" && test -r "$GUIDE_PASSWORD_FILE"
@@ -82,8 +86,9 @@ if [ "${IN_PLACE_CANDIDATE:-0}" = 1 ]; then
   exit 0
 fi
 if [ "${NEW_GUIDE:-0}" = 1 ]; then
-  "$B/apksigner" sign --ks "$GUIDE_KEYSTORE" --ks-key-alias guide --ks-pass "file:$GUIDE_PASSWORD_FILE" --out "$OUT" "$W/aligned.apk"
-  "$B/apksigner" verify --verbose "$OUT"
+  "$B/apksigner" sign --ks "$GUIDE_KEYSTORE" --ks-key-alias guide --ks-pass "file:$GUIDE_PASSWORD_FILE" --out "$W/guide-candidate.apk" "$W/aligned.apk"
+  bash tools/verify-guide-update.sh "$GUIDE_PREVIOUS_APK" "$W/guide-candidate.apk"
+  install -m 0644 "$W/guide-candidate.apk" "$OUT"
   exit 0
 fi
 KS="${PILOT_KEYSTORE:-$HOME/.android/georgia-speaks-photos-test.keystore}"

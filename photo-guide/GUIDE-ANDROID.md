@@ -19,10 +19,12 @@
 From `photo-guide`, with JDK 17 or newer and Android SDK 35/build-tools 35.0.0:
 
 ```sh
-NEW_GUIDE=1 bash tools/build-pilot.sh /tmp/Georgia-Speaks-Guide.apk
+GUIDE_PREVIOUS_APK=/absolute/path/to/current-published-Georgia-Speaks-Guide.apk \
+GUIDE_VERSION_CODE=2 GUIDE_VERSION_NAME=1.0-beta2 NEW_GUIDE=1 \
+bash tools/build-pilot.sh /tmp/Georgia-Speaks-Guide-candidate.apk
 ```
 
-Set `GUIDE_KEYSTORE` and `GUIDE_PASSWORD_FILE` to the release workspace's private files before building. The pinned signing alias is `guide`. The new application ID is `ge.georgiaspeaks.guide`. Do not publish either signing file. Future binary releases must use the same signer and a higher version code. The separate preview and old GS Photos release are not interchangeable.
+Set `GUIDE_KEYSTORE` and `GUIDE_PASSWORD_FILE` to the release workspace's private files before building. The pinned signing alias is `guide`. The new application ID is `ge.georgiaspeaks.guide`. Do not publish either signing file. Future binary releases must use the same signer and a higher version code. The separate preview and old GS Photos release are not interchangeable. Use the exact current public APK for the comparison, and increment the example version if code 2 has already shipped. The build checks the package name, pinned signing certificate and higher version code before writing the output. Check the candidate on a physical Android device with the current green APK still installed: it must offer an **Update** and keep data. Do not change the public download until this test passes. The [December 15 beta checklist](nationwide/BETA-DEC-15.md) has the sharing text and device checks.
 
 `node tests/road.cjs` exercises road matching and progress. `python tests/redesign-smoke.py` (with Python Playwright and Chromium) covers map/stop/country tabs, choosing the right pin, optional GPS and the off-route state at three screen widths. The build packages the checked feed manifest and validates the hashes of its images. See [the nationwide plan](nationwide/PLAN.md) for the seven-language roadmap.
 
