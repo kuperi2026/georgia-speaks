@@ -1,16 +1,18 @@
 # Georgia Speaks · თბილისი–ყაზბეგი
 
-**[ჩამოტვირთე GS Photos 0.7.0 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks.apk)**
+**[ჩამოტვირთე GS Photos 0.7.1 Android-ისთვის](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks.apk)**
 
-გახსენი გადმოწერილი APK და დააყენე. თუ უკვე გაქვს GS Photos 0.6.1, აირჩიე „განახლება“. თუ მხოლოდ ძველი Georgia Speaks გაქვს, ახალი აპი ცალკე ლურჯი ხატულით გამოჩნდება. Messenger-იდან ბმული შეგიძლია Chrome-ში გახსნა. ანგარიშში შესვლა საჭირო არ არის.
+გახსენი გადმოწერილი APK და დააყენე. თუ უკვე გაქვს GS Photos 0.6.1 ან 0.7.0, აირჩიე „განახლება“. თუ მხოლოდ ძველი Georgia Speaks გაქვს, ახალი აპი ცალკე ლურჯი ხატულით გამოჩნდება. Messenger-იდან ბმული შეგიძლია Chrome-ში გახსნა. ანგარიშში შესვლა საჭირო არ არის.
+
+ლურჯი ხაზი გიჩვენებს დარჩენილ გზას, ნაცრისფერი კი გავლილს. მანძილი ითვლება მონიშნული მარშრუტის გასწვრივ.
 
 მასალა ავტომატურად ახლდება აპის გახსნისას და ყოველ 5 წუთში, სანამ აპი ეკრანზეა. ინტერნეტის გარეშე ბოლო შენახული ვერსია დარჩება. Android-ის პროგრამული განახლება ცალკე დაყენებას მოითხოვს. გზის დრო და მანძილი საორიენტაციოა. მძღოლმა წაიკითხოს მხოლოდ გაჩერებისას.
 
 [საწყისი კოდი და გამოქვეყნების ინსტრუქცია](photo-guide/README.md) · [მასალის განახლებები](photo-guide/feed/guide.json)
 
-Android 6+ · ge.georgiaspeaks.photos · version code 8 · test signature · APK SHA-256
+Android 6+ · ge.georgiaspeaks.photos · version code 9 · test signature · APK SHA-256
 
-`1ad310bb80bb957b0d59caffa4066bcd967b90b19409d9e421541f1f7c2ba3ef`
+`e3250cfd60266accf4388ad252f89a2fb9befd6a2db22db3231bab29954e6411`
 
 ---
 

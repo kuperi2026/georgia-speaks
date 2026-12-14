@@ -57,7 +57,7 @@ public class DriveService extends Service implements LocationListener {
    index=-1;fixAt=0;if(simulation){stopSelf();return START_NOT_STICKY;}
    else try {
     if(!gps.isProviderEnabled(LocationManager.GPS_PROVIDER)){status="gps-off";active=false;emit();stopSelf();return START_NOT_STICKY;}
-    status="locating";gps.requestLocationUpdates(LocationManager.GPS_PROVIDER,2500,8,this);
+    status="locating";gps.requestLocationUpdates(LocationManager.GPS_PROVIDER,1000,0,this);
    }catch(SecurityException e){status="precision";active=false;emit();stopSelf();return START_NOT_STICKY;}
   }
   emit();return START_NOT_STICKY;

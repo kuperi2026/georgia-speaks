@@ -1,4 +1,4 @@
-# Georgia Speaks · GS Photos 0.7.0
+# Georgia Speaks · GS Photos 0.7.1
 
 [ჩამოტვირთე Android APK](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/main/downloads/Georgia-Speaks.apk)
 
@@ -6,7 +6,7 @@
 
 ## Build
 
-Use Android SDK 35, JDK 17 and Gradle 8.9 in the photo-guide directory. Run `gradle :app:assembleDebug` or `bash tools/build-pilot.sh` for the SDK-only test build. Use a private test keystore outside the repository. A local build with a different signing key cannot replace the distributed APK in place. No private signing keys are distributed. Package ID is ge.georgiaspeaks.photos, version code 8. Open preview/index.html for the browser interface. Android location behavior and trigger boundaries require a road test.
+Use Android SDK 35, JDK 17 and Gradle 8.9 in the photo-guide directory. Run `gradle :app:assembleDebug` or `bash tools/build-pilot.sh` for the SDK-only test build. Use a private test keystore outside the repository. A local build with a different signing key cannot replace the distributed APK in place. No private signing keys are distributed. Package ID is ge.georgiaspeaks.photos, version code 9. Open preview/index.html for the browser interface. Android location behavior and trigger boundaries require a road test.
 
 ## მასალის ავტომატური განახლება
 
@@ -25,4 +25,4 @@ Edit photo-guide/feed/guide.json on main. The feed is a cumulative snapshot of a
 
 ## Coverage and license
 
-59 reference pins including detours and hiking destinations, 11 sequential photo triggers. Approximate GPS gap is straight-line. Remaining drive time and distance use estimated leg lengths scaled by radial progress, without road matching, traffic, or closures. This is not navigation. Verify pins and trigger radii in the field, especially trail references. The road and river layer is an extract from OpenStreetMap contributors via Geofabrik, ODbL 1.0 https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/. The derived map database is provided in preview/geo.js under ODbL. Wikimedia Commons image credits and license URLs are in the app. Primary route text is Georgian and English. Russian retains shorter summaries. Regional stories are English.
+59 reference pins including detours and hiking destinations, 11 sequential photo triggers. The blue line is a fixed northbound route including bends, from Old Tbilisi via the S1 and S3 to Gergeti. Remaining distance is measured along this route from the projected GPS position, including a continuity check between fixes. Markers for roadside chapters refer to the nearest road position, not the door of the landmark. The app hides estimates when the route cannot be matched. Time uses planned leg durations, excluding traffic, closures and stops. Nearby places still use straight-line distances. Run node tests/road.cjs from photo-guide to exercise the route. This is not navigation. Verify pins and trigger radii in the field, especially trail references. The road and river layer is an extract from OpenStreetMap contributors via Geofabrik, ODbL 1.0 https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/. The derived map database is provided in preview/geo.js and preview/highway.js under ODbL. Wikimedia Commons image credits and license URLs are in the app. Primary route text is Georgian and English. Russian retains shorter summaries. Regional stories are English.

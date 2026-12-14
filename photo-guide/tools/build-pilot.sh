@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 A="${ANDROID_HOME:?Set ANDROID_HOME}/platforms/android-35/android.jar"
 B="$ANDROID_HOME/build-tools/35.0.0"
-OUT="${1:-$PWD/Georgia-Speaks-Photos-0.7.0.apk}"
+OUT="${1:-$PWD/Georgia-Speaks-Photos-0.7.1.apk}"
 case "$OUT" in /*) ;; *) OUT="$PWD/$OUT";; esac
 W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
 export W
@@ -23,7 +23,7 @@ find app/src/main/java -name '*.java' -print0 | xargs -0 javac --release 8 -cp "
 jar cf "$W/classes.jar" -C "$W/classes" .
 "$B/d8" --min-api 23 --lib "$A" --output "$W/dex" "$W/classes.jar"
 "$B/aapt2" compile --dir app/src/main/res -o "$W/compiled.zip"
-"$B/aapt2" link -I "$A" --manifest "$W/AndroidManifest.xml" --min-sdk-version 23 --target-sdk-version 34 --version-code 8 --version-name 0.7.0 -0 mp3 -A preview -o "$W/base.apk" "$W/compiled.zip"
+"$B/aapt2" link -I "$A" --manifest "$W/AndroidManifest.xml" --min-sdk-version 23 --target-sdk-version 34 --version-code 9 --version-name 0.7.1 -0 mp3 -A preview -o "$W/base.apk" "$W/compiled.zip"
 python3 - <<'PY'
 from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED

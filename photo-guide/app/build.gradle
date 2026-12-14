@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' version '8.7.3' }
 android { namespace 'ge.georgiaspeaks.preview'; compileSdk 35
-defaultConfig { applicationId 'ge.georgiaspeaks.photos'; minSdk 23; targetSdk 34; versionCode 8; versionName '0.7.0' }
+defaultConfig { applicationId 'ge.georgiaspeaks.photos'; minSdk 23; targetSdk 34; versionCode 9; versionName '0.7.1' }
 sourceSets { main { assets.srcDirs = ['../preview'] } }
 }
 
