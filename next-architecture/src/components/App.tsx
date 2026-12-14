@@ -3,7 +3,7 @@
 import {type FormEvent,useEffect,useRef,useState} from 'react'
 import {Capacitor} from '@capacitor/core'
 import {LANGUAGES,type Language,type Route,type StoryPoint,listRoutes,listStories,readTourEntitlement,getAuthorizedAudio,supabase} from '@/lib/supabase'
-import {deleteOfflineAccount,type AudioJob} from '@/lib/geofencing'
+import {deleteOfflineAccount,publicAudioRevision,type AudioJob} from '@/lib/geofencing'
 import {demoRoute,demoStories} from '@/lib/demo'
 import TourPlayer from '@/components/TourPlayer'
 
@@ -135,7 +135,7 @@ export function App(){
   <div className="mt-7 grid grid-cols-2 gap-3">{LANGUAGES.map(l=><button type="button" key={l} lang={l} className={control} onClick={()=>selectLanguage(l)}>{languageNames[l]}</button>)}</div></main>
 
  const access=!!(guide?.entitled&&guide.userId===uid&&guide.leaseUntil>now)
- const jobs:AudioJob[]=guide?.points.flatMap(p=>{const url=p[`audio_url_${lang}`];return p.is_free_preview&&url?[{id:p.id,url}]:[]})??[]
+ const jobs:AudioJob[]=guide?.points.flatMap(p=>{const url=p[`audio_url_${lang}`];return p.is_free_preview&&url?[{id:p.id,url,revision:publicAudioRevision(url)}]:[]})??[]
  const scope=guide?(access&&uid?'user:'+uid:'guest')+':'+guide.route.id+':'+lang+':v1':''
  return <div className="min-h-screen">
   <header className="bg-emerald-950 text-white">

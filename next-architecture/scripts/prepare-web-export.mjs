@@ -15,8 +15,11 @@ const paths=['/index.html',...await files(join(root,'_next','static'))];
 const html=await readFile(join(root,'index.html'));
 const ver=createHash('sha256').update(JSON.stringify(paths)).update(html).digest('hex').slice(0,12);
 const script=`const shell='gs-static-${ver}', assets=${JSON.stringify(paths)};
-self.addEventListener('install',event=>event.waitUntil(caches.open(shell).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting())));
+self.addEventListener('install',event=>event.waitUntil(caches.open(shell).then(cache=>cache.addAll(assets.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('gs-static-')&&k!==shell).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('message',event=>{
+ if(event.data==='gs-shell-version' && event.ports[0])event.ports[0].postMessage(shell);
+});
 self.addEventListener('fetch',event=>{
  const req=event.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==self.location.origin)return;

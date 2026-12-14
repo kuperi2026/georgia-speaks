@@ -1,4 +1,6 @@
 import type { Language, Route, StoryPoint } from './supabase'
+import revisions from './demo-media.json'
+const mediaRevisions: Readonly<Record<string,string>> = revisions
 
 const id='demo-tbilisi-kazbegi'
 export const demoRoute:Route={
@@ -15,7 +17,11 @@ const demos=[
 ] as const
 export const demoStories:StoryPoint[]=demos.map(([key,title,latitude,longitude],i)=>{
  const free=i<3
- const url=(lang:Language)=>free?`/demo/${key}/${lang}.mp3`:null
+ const url=(lang:Language)=>{
+  if (!free) return null
+  const path=`/demo/${key}/${lang}.mp3`
+  return `${path}?v=${mediaRevisions[path]}`
+ }
  return {id:key,route_id:id,title,latitude,longitude,sort_order:i+1,
   trigger_radius_meters:400,is_free_preview:free,audio_url_en:url('en'),audio_url_ru:url('ru'),audio_url_fr:url('fr'),audio_url_ka:url('ka')}
 })

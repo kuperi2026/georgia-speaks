@@ -3,7 +3,17 @@ import { LocalNotifications } from '@capacitor/local-notifications'
 import type { BackgroundGeolocationPlugin } from '@capacitor-community/background-geolocation'
 
 export type Coordinates = { latitude: number; longitude: number; accuracy?: number }
-export type AudioJob = { id: string; url: string }
+export type AudioJob = { id: string; url: string; revision?: string }
+export function publicAudioRevision(url:string):string|undefined {
+  try {
+    const version = new URL(url,'https://offline.georgia-speaks.invalid').searchParams.get('v')
+    return version && /^[a-f0-9]{16,64}$/.test(version) ? version : undefined
+  } catch { return undefined }
+}
+export function audioCacheId(id:string, revision?:string):string {
+  // NUL separates editions from legacy keys. DB UUIDs and demo IDs never contain NUL.
+  return revision ? id+'\0'+revision : id
+}
 type GeoError = Error & { code?: string }
 const native = registerPlugin<BackgroundGeolocationPlugin>('BackgroundGeolocation')
 const DB = 'georgia-speaks-offline-v1'
@@ -199,11 +209,11 @@ export async function downloadTourAudio(
       while(next<unique.length){
         abort.signal.throwIfAborted()
         const j=unique[next++]
-        if(!(await getOfflineAudio(scope,j.id))){
+        if(!(await getOfflineAudio(scope,audioCacheId(j.id,j.revision)))){
           if(!j.url)throw new Error('A required recording is no longer cached.');
           const media=await fetchTrack(j.url,abort.signal)
           abort.signal.throwIfAborted()
-          await save(scope,j.id,media)
+          await save(scope,audioCacheId(j.id,j.revision),media)
         }
         abort.signal.throwIfAborted()
         onProgress?.(++complete,unique.length)

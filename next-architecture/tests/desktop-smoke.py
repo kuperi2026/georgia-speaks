@@ -22,7 +22,7 @@ with sync_playwright() as pw:
         simulate = page.get_by_role("button", name="Simulate next stop")
         simulate.wait_for()
         if not offline:
-            assert len([url for url in requests if url.endswith("/en.mp3")]) == 3
+            assert len([url for url in requests if url.split("?")[0].endswith("/en.mp3")]) == 3
             continue
         for _ in range(3):
             simulate.click()
@@ -31,7 +31,7 @@ with sync_playwright() as pw:
             page.evaluate("document.querySelector('audio').dispatchEvent(new Event('ended'))")
         simulate.click()
         expect(page.get_by_role("dialog")).to_be_visible()
-        assert not any("/ananuri/" in url and url.endswith(".mp3") for url in requests)
+        assert not any("/ananuri/" in url and url.split("?")[0].endswith(".mp3") for url in requests)
     assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     assert not errors, errors
     print("PASS: preload, offline reload, 3 previews, paid modal without a paid-file request, and mobile layout")

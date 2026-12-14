@@ -69,3 +69,18 @@ npm run build
 Staging release gates: anonymous/expired/revoked accounts cannot request paid bytes, logged-in entitlement grants the correct locale and route only, all three previews load offline, no fourth file is requested without authorization, cold offline reload uses previously saved route data, denied GPS is recoverable, app background/locked screen and Bluetooth work on both physical platforms, driving in both directions is tested, and all source/cover licenses are recorded.
 
 Primary implementation references: [Next.js static export](https://nextjs.org/docs/app/guides/static-exports), [Capacitor background geolocation plugin](https://github.com/capacitor-community/background-geolocation), [Supabase Storage access control](https://supabase.com/docs/guides/storage/security/access-control), [Supabase PostGIS](https://supabase.com/docs/guides/database/extensions/postgis). Media notes are in [MEDIA-CREDITS.md](MEDIA-CREDITS.md).
+
+### Replacing demo recordings
+Replace the MP3 under `public/demo` and rebuild the app. The build generates
+`src/lib/demo-media.json` from the actual bytes; include the updated manifest
+when committing the change. Each preview's revision is part of its download
+URL and offline cache key, not its story ID. Returning users download only the
+changed version the next time they start that tour while online. An already
+downloaded older build can still play its original recordings offline; open
+the updated build online and start the tour before leaving coverage.
+
+For Supabase free previews, publish the new MP3 at a new immutable path and
+include its lowercase hex content hash as the `v` URL query parameter (16–64
+characters). Signed paid tracks do not yet use content revisions: signed
+tokens expire and are not content identities. Release a new cache namespace
+for a paid content replacement until there is a durable paid-track manifest.

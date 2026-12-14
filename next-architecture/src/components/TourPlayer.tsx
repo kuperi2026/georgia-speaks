@@ -5,6 +5,7 @@ import {
   distanceMeters,
   downloadTourAudio,
   getOfflineAudio,
+  audioCacheId,
   watchPosition,
   type AudioJob,
   type Coordinates,
@@ -209,7 +210,7 @@ export default function TourPlayer(props: Props) {
     const epoch = generation.current;
     busy.current = true;
     try {
-      const clip = await getOfflineAudio(state.cacheScope, id);
+      const clip = await getOfflineAudio(state.cacheScope,audioCacheId(id,state.audio.find(job=>job.id===id)?.revision));
       if (epoch !== generation.current) return;
       if (phaseRef.current !== "running") {
         pending.current.unshift(id);
@@ -304,15 +305,15 @@ export default function TourPlayer(props: Props) {
     setProgress({ done: 0, total: playable.length });
     move("downloading");
     try {
-      const cached = await Promise.all(playable.map(p=>getOfflineAudio(state.cacheScope,p.id)));
-      signal.throwIfAborted();
       const byId = new Map(state.audio.map(x=>[x.id,x]));
+      const cached = await Promise.all(playable.map(p=>getOfflineAudio(state.cacheScope,audioCacheId(p.id,byId.get(p.id)?.revision))));
+      signal.throwIfAborted();
       if (cached.some(x=>!x)&&refreshAudio&&navigator.onLine) {
         const fresh=await refreshAudio();
-        for(const job of fresh)byId.set(job.id,job);
+        for(const job of fresh)byId.set(job.id,{...job,revision:byId.get(job.id)?.revision});
       }
       signal.throwIfAborted();
-      const jobs=playable.map((p,i)=>cached[i]?{id:p.id,url:""}:byId.get(p.id));
+      const jobs=playable.map((p,i)=>cached[i]?{id:p.id,url:"",revision:byId.get(p.id)?.revision}:byId.get(p.id));
       if (jobs.some(x=>!x)) throw new Error("Unpublished track");
       await downloadTourAudio(state.cacheScope, jobs as AudioJob[], signal, (done, total) => {
         if (epoch === generation.current) setProgress({ done, total });
