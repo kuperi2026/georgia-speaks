@@ -6,6 +6,8 @@
 
 ეს საცდელი ვერსიაა. მისი ხატულაა **GS Photos**. Android 6 ან უფრო ახალი ვერსიაა საჭირო. ძველი Georgia Speaks შეგიძლია ტელეფონში დატოვო. თუ Messenger-ში ჩამოტვირთვა არ დაიწყო, ბმული Chrome-ში გახსენი.
 
+[GS Photos 0.6.1 · საწყისი კოდი და ფოტოები](photo-guide/README.md)
+
 Package `ge.georgiaspeaks.photos` · version code 7 · test signature. APK SHA-256
 
 `30a37cdbddaf58ac1d0f8f997d982836832e240519bba8e4e1451ce38942b445`
