@@ -23,6 +23,16 @@ with sync_playwright() as pw:
         expect(page.locator("#mapPane")).to_be_visible()
         expect(page.locator("#canvas")).to_be_in_viewport()
         assert page.evaluate("watches") == 0
+        page.context.set_offline(True)
+        page.locator("#mapHelp").click()
+        expect(page.locator(".map-credits")).to_contain_text("https://www.openstreetmap.org/copyright")
+        expect(page.locator(".map-credits")).to_contain_text("https://opendatacommons.org/licenses/odbl/1-0/")
+        assert page.locator(".map-credits code").count() == 5
+        assert page.evaluate("document.documentElement.scrollWidth === innerWidth && watches === 0")
+        page.locator("#language").select_option("en")
+        expect(page.locator("#mapDataTitle")).to_have_text("Map data and license")
+        page.locator("#mapHelp").click()
+        page.context.set_offline(False)
         page.locator("#language").select_option("en")
         expect(page.locator("#status")).to_contain_text("GPS off")
         page.locator("#goList").click()

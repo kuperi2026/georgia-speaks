@@ -14,6 +14,12 @@
 
 ეს საცდელი ფოტოგიდია, არა ავტომობილის ნავიგაცია. დრო არ ასახავს საცობს ან დროებით დაკეტილ გზას. რეალურ გზაზე Android GPS-ის შემოწმება ჯერ საჭიროა. მძღოლმა გრძელი ტექსტი მხოლოდ გაჩერებისას წაიკითხოს.
 
+## რუკის მონაცემები და ლიცენზია
+
+© [OpenStreetMap-ის მონაწილეები](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). საქართველოს მონაცემები აღებულია [Geofabrik-ის ამონაწერიდან](https://download.geofabrik.de/europe/georgia/). გამოქვეყნებულ მწვანე APK-ში გამოყენებული მონაცემები: [ფონის ხაზები და ადგილები](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/5ff82629e5c97d5630d2d980bbd385127fa43e09/photo-guide/preview/geo.js) და [თბილისი–ყაზბეგის გზის გეომეტრია](https://raw.githubusercontent.com/kuperi2026/georgia-speaks/5ff82629e5c97d5630d2d980bbd385127fa43e09/photo-guide/preview/highway.js). ფოტოებისა და ტექსტის წყაროები ცალკეა მითითებული.
+
+When changing the bundled geometry, update both pinned source URLs in this document and the in-app map credits to an immutable commit with byte-identical copies of the new files. Record the input extract and generation method for future updates.
+
 ## Build
 
 From `photo-guide`, with JDK 17 or newer and Android SDK 35/build-tools 35.0.0:

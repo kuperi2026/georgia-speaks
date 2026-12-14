@@ -24,7 +24,19 @@
           <div class="map-tools"><button type="button" class="secondary" id="plus" aria-label="Zoom in">+</button><button type="button" class="secondary" id="minus" aria-label="Zoom out">−</button></div>
         </div>
         <div class="map-foot"><button type="button" class="secondary" id="all"></button><button type="button" class="secondary" id="followMe" hidden></button></div>
-        <p class="legal" id="mapHelp">© OpenStreetMap contributors · ODbL</p>
+        <details class="legal map-credits">
+          <summary id="mapHelp">© OpenStreetMap contributors · ODbL</summary>
+          <h3 id="mapDataTitle">რუკის მონაცემები და ლიცენზია</h3>
+          <p id="mapDataNote">საქართველოს OpenStreetMap-ის ამონაწერი: Geofabrik. რუკის მონაცემები ვრცელდება ODbL 1.0 ლიცენზიით.</p>
+          <dl>
+            <dt>OpenStreetMap</dt><dd><code>https://www.openstreetmap.org/copyright</code></dd>
+            <dt>ODbL 1.0</dt><dd><code>https://opendatacommons.org/licenses/odbl/1-0/</code></dd>
+            <dt>Geofabrik</dt><dd><code>https://download.geofabrik.de/europe/georgia/</code></dd>
+            <dt id="mapDataFiles">ამ ვერსიაში ჩაშენებული მონაცემები</dt>
+            <dd><code>https://raw.githubusercontent.com/kuperi2026/georgia-speaks/5ff82629e5c97d5630d2d980bbd385127fa43e09/photo-guide/preview/geo.js</code></dd>
+            <dd><code>https://raw.githubusercontent.com/kuperi2026/georgia-speaks/5ff82629e5c97d5630d2d980bbd385127fa43e09/photo-guide/preview/highway.js</code></dd>
+          </dl>
+        </details>
       </section>
       <aside class="map-side" aria-label="Selected place">
         <div id="nextInfo" class="trip-card"></div><p id="nearby" class="nearby"></p>

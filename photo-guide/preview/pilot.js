@@ -122,6 +122,9 @@ el('query').oninput=list;
 function render(){
  document.documentElement.lang=lang;el('language').value=lang;
  put('tag',tr('უხმო ფოტოგიდი','Silent photo guide','Фотогид без звука'));put('title',tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги'));
+ put('mapDataTitle',tr('რუკის მონაცემები და ლიცენზია','Map data and license','Данные карты и лицензия'));
+ put('mapDataNote',tr('საქართველოს OpenStreetMap-ის ამონაწერი: Geofabrik. რუკის მონაცემები ვრცელდება ODbL 1.0 ლიცენზიით.','Georgia extract from OpenStreetMap via Geofabrik. Map data is available under ODbL 1.0.','Данные OpenStreetMap по Грузии получены из Geofabrik и доступны на условиях ODbL 1.0.'));
+ put('mapDataFiles',tr('ამ ვერსიაში ჩაშენებული მონაცემები','Data bundled with this version','Данные в этой версии'));
  put('routeBadge',tr('საცდელი მარშრუტი','Pilot route','Пилотный маршрут'));
  put('subtitle',tr('11 ფოტოამბავი','11 photo stories','11 фотоисторий')+' · '+items.filter(p=>!p.ad).length+tr(' ადგილი',' places',' мест')+' · ≈ '+km(finish/1000));
  put('prev',tr('წინა ამბავი','Previous story','Предыдущая история'));put('next',tr('შემდეგი ამბავი','Next story','Следующая история'));put('goMap',tr('რუკა','Map','Карта'));put('goList',tr('გაჩერებები','Stops','Остановки'));put('mapTitle',tr('მარშრუტის რუკა','Route map','Карта маршрута'));put('all',tr('მთელი გზა','Full route','Весь маршрут'));
