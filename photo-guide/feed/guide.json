@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
     "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
-    "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583"
+    "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583",
+    "b80a33b4b4821deb9dffa3c8d121e32bc2c080c74203ab424e99881605d39a5e"
   ],
   "stories": [
     {
@@ -26,6 +27,45 @@
         "ka": "რომელი ორი მდინარე ერთდება მცხეთასთან?",
         "en": "Which two rivers meet at Mtskheta?",
         "ru": "Какие реки сливаются у Мцхеты?"
+      }
+    },
+    {
+      "id": "pasanauri",
+      "photo": "b80a33b4b4821deb9dffa3c8d121e32bc2c080c74203ab424e99881605d39a5e",
+      "credit": "Yasuhiro Kojima · 16 March 2019 · resized to 960 px · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://commons.wikimedia.org/wiki/File:Gudamakari%27s_Aragvi_in_Pasanauri.jpg",
+      "question": {
+        "ka": "ძველ რუკაზე საფოსტო სადგურებს შორის მანძილს ვერსებით წერდნენ. რამდენი კილომეტრია ერთი ვერსი?",
+        "en": "An old road map gives the distance between post stations in versts. How many kilometres is one verst?",
+        "ru": "На старой карте расстояния между почтовыми станциями указаны в вёрстах. Сколько километров в одной версте?"
+      },
+      "story": {
+        "ka": "ფასანაურში შავი და თეთრი არაგვი ერთმანეთს ერთვის. ზოგჯერ შესართავთან ორი ფერი გვერდიგვერდ მიედინება. განსხვავება წყალში მოხვედრილ ნატანზეცაა დამოკიდებული. ფოტოზე 1870-იანი წლების ფასანაურია. შეხედეთ ქუჩის სიგანეს და წარმოიდგინეთ, როგორ გადაადგილდებოდნენ აქ მგზავრები ავტომობილების გამოჩენამდე.\n\nფასანაური ორ ხედში: ძველი ფოტო 1870-იანი წლებით თარიღდება. 2019 წლის ფოტოზე შესართავთან გუდამაყრის შავი არაგვი ჩანს. ეს ერთი დაბის ორი განსხვავებული ხედია. ერთი ვერსი დაახლოებით 1,07 კილომეტრია.",
+        "en": "Remember the rivers I asked you to watch for? Here at Pasanauri, the White Aragvi meets the Black Aragvi. Sometimes a seam runs along the water where the different colours travel side by side. Rain and the sediment carried by the streams can make the dividing line stronger, or almost invisible.\n\nThere is another reason Georgians know the name of this town. Ask a group of friends where to eat the best khinkali and you may get a lively debate. Pasanauri is likely to come up.\n\nIf you order some, wait a little for the steam to settle. Pick one up by its pleated top. Take a tiny bite at the side and sip the broth inside. Now you know why your neighbour was watching that first bite with a smile.\n\nFrom here, our road follows the White Aragvi towards the high slopes of Gudauri.\n\nTwo views of Pasanauri: the cover is catalogued to the 1870s. The 2019 photo shows the Black Aragvi from Gudamakari near the confluence. These are different viewpoints in the same settlement. One verst is about 1.07 kilometres.",
+        "ru": "В Пасанаури встречаются Чёрная и Белая Арагви. Иногда цвет их воды действительно различается, хотя это зависит от состояния рек. Пасанаури также славится хинкали. Если остановитесь на обед, возьмите хинкали за верхушку, надкусите сбоку и сначала попробуйте бульон. Потом уже можно откусить тесто и начинку.\n\nДва вида Пасанаури: архивный снимок на обложке датирован 1870-ми годами. На фотографии 2019 года — Чёрная Арагви из долины Гудамакари неподалёку от слияния рек. Это разные ракурсы одного посёлка. Одна верста — около 1,07 км."
+      }
+    },
+    {
+      "id": "panorama",
+      "brief": {
+        "ka": "ფოტოს ნიშნული გაჩერების მითითება არ არის. ზამთარში გუდაური–კობის მონაკვეთი შეიძლება მხოლოდ ზვავდამცავი გვირაბებით და გაუჩერებლად გაიაროთ. დაიცავით საგზაო ნიშნები და გამგზავრებამდე გადაამოწმეთ გზების დეპარტამენტის ინფორმაცია: georoad.gov.ge. ხეობის ზემოთ ბეტონის ნახევარწრე და ფერადი მოზაიკაა. ეს მონუმენტი საბჭოთა ეპოქიდან შემორჩა. მოზაიკა იმ დროის პოლიტიკურ ამბავსაც ყვება და ადგილობრივი კულტურის ელემენტებსაც აჩვენებს. თუ უსაფრთხოდ და ნებადართულ ადგილას გაჩერდებით, ხეობასაც გადახედეთ. იქიდან კარგად ჩანს, რატომ იყო ამ მთებში გზის გაყვანა ასეთი რთული.",
+        "en": "A photo marker is not a place to pull over. In winter, Gudauri–Kobi may be limited to non-stop traffic through the avalanche tunnels. Follow road signs and check the Roads Department before driving: georoad.gov.ge. Above the gorge stands a semicircle of concrete and bright mosaic. It dates from the Soviet era. The artwork tells a political story as well as a cultural one, and the setting tells a different story altogether: look down and you can see why this narrow mountain corridor was difficult to cross.",
+        "ru": "Фотометка не указывает место для остановки. Зимой на участке Гудаури — Коби может действовать только безостановочный проезд через противолавинные тоннели. Следуйте дорожным знакам и проверяйте сообщения Департамента автодорог перед поездкой: georoad.gov.ge. Над ущельем виден полукруглый монумент с яркой мозаикой. Он сохранился с советских времён. Мозаика рассказывает и о политике той эпохи, и о культуре региона. Если получится остановиться в разрешённом месте, взгляните вниз. Оттуда хорошо видно, почему провести дорогу через эти горы было непросто."
+      }
+    },
+    {
+      "id": "pass",
+      "brief": {
+        "ka": "ფოტოს ნიშნული გაჩერების მითითება არ არის. ზამთარში გუდაური–კობის მონაკვეთი შეიძლება მხოლოდ ზვავდამცავი გვირაბებით და გაუჩერებლად გაიაროთ. დაიცავით საგზაო ნიშნები და გამგზავრებამდე გადაამოწმეთ გზების დეპარტამენტის ინფორმაცია: georoad.gov.ge. ჯვრის უღელტეხილი საქართველოს სამხედრო გზის ერთ-ერთი ყველაზე მაღალი მონაკვეთია. აქ წყალგამყოფს ვკვეთთ: ორივე მხარეს მდინარეები საბოლოოდ კასპიის ზღვისკენ მიდიან, მაგრამ სხვადასხვა გზით. მთაში ტრასა სწორხაზოვნად ვერ მიდის. ის მიჰყვება ხეობებსა და ფერდობებს და იქ გადადის ქედზე, სადაც რელიეფი ამის საშუალებას აძლევს.",
+        "en": "A photo marker is not a place to pull over. In winter, Gudauri–Kobi may be limited to non-stop traffic through the avalanche tunnels. Follow road signs and check the Roads Department before driving: georoad.gov.ge. This is the high crossing of the Georgian Military Highway. The pass marks a divide: water on one side ultimately flows toward the Caspian, and on the other side toward the same sea by a different river system. Here in the mountains, the route follows what the terrain permits, not a straight line.",
+        "ru": "Фотометка не указывает место для остановки. Зимой на участке Гудаури — Коби может действовать только безостановочный проезд через противолавинные тоннели. Следуйте дорожным знакам и проверяйте сообщения Департамента автодорог перед поездкой: georoad.gov.ge. Крестовый перевал — один из самых высоких участков Военно-Грузинской дороги. Здесь мы пересекаем водораздел. Реки по обе стороны в конце концов текут к Каспийскому морю, но разными путями. В горах дорога не идёт по прямой: она следует за долинами и склонами и пересекает хребет там, где это позволяет рельеф."
+      }
+    },
+    {
+      "id": "kobi",
+      "brief": {
+        "ka": "ფოტოს ნიშნული გაჩერების მითითება არ არის. ზამთარში გუდაური–კობის მონაკვეთი შეიძლება მხოლოდ ზვავდამცავი გვირაბებით და გაუჩერებლად გაიაროთ. დაიცავით საგზაო ნიშნები და გამგზავრებამდე გადაამოწმეთ გზების დეპარტამენტის ინფორმაცია: georoad.gov.ge. უღელტეხილსა და კობს შორის ზოგან ღია ან ჟანგისფერი კლდეები მოჩანს. მინერალებით მდიდარი წყალი ქანზე კალციუმის კარბონატის თხელ ფენებს ტოვებს. დროთა განმავლობაში ამ ფენებისგან ტრავერტინი წარმოიქმნება. ერთი შეხედვით ქვა უძრავია, მაგრამ მისი ზედაპირი გამდინარე წყლის ნელ მუშაობას გვიჩვენებს.",
+        "en": "A photo marker is not a place to pull over. In winter, Gudauri–Kobi may be limited to non-stop traffic through the avalanche tunnels. Follow road signs and check the Roads Department before driving: georoad.gov.ge. Between the pass and Kobi, look for patches of pale or rusty rock. In places around this valley, mineral-rich water leaves layers of calcium carbonate behind. Over time the layers build into travertine. The stone looks fixed, but it is the slow work of flowing water.",
+        "ru": "Фотометка не указывает место для остановки. Зимой на участке Гудаури — Коби может действовать только безостановочный проезд через противолавинные тоннели. Следуйте дорожным знакам и проверяйте сообщения Департамента автодорог перед поездкой: georoad.gov.ge. Между перевалом и Коби местами видны светлые или ржавые скалы. Вода, богатая минералами, оставляет на камне тонкие слои карбоната кальция. Со временем из них образуется травертин. Кажется, будто скала всегда была такой, но её поверхность — результат медленной работы текущей воды."
       }
     }
   ],
@@ -55,7 +95,7 @@
     {
       "index": 0,
       "title": "Route plan: Old Tbilisi on foot",
-      "en": "Start on the Metekhi side of the river, then cross toward Abanotubani. Continue to the Narikala district and the Botanical Garden if its entrance and paths are open. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths."
+      "en": "Start at Metekhi and cross toward Abanotubani. Look up at Narikala from the bath district; do not rely on entering the fortress during restoration. Treat the ridge as an optional viewpoint and follow signs on site. The Botanical Garden is a separate stop via Botanikuri Street; check entry before heading up. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths."
     },
     {
       "index": 3,
