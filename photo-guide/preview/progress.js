@@ -65,7 +65,31 @@ function clearRoad(keepDirection=false){
 function meter(n){
  return n>=1000?(n/1000).toFixed(2)+tr(' კმ',' km',' км'):Math.round(n)+tr(' მ',' m',' м')
 }
+// These are markers on the known pilot road, not entrances or parking pins.
+function nearbyRoadStory(m){
+ const j=chapterAt(m),r=remaining(m);
+ if(m>=marks[j]-15&&m<=marks[j]+110)return {stop:j,phase:'here'};
+ if(r.j===10)return null;
+ if(r.left<=420)return {stop:r.next,phase:'near'};
+ if(r.eta<=5)return {stop:r.next,phase:'soon',mins:Math.max(1,Math.ceil(r.eta))};
+ return null
+}
+function driveStory(){
+ const card=el('roadStory'), preview=live&&loc&&displayM!==null&&!direction?.reversing?nearbyRoadStory(displayM):null;
+ card.hidden=!preview;
+ if(!preview){delete card.dataset.stop;return}
+ const {stop,phase,mins:minutes}=preview,s=S[stop],title=s.name[lang],brief=s.brief[lang]||'';
+ const intro=brief.match(/^.+?[.!?](?=\s|$)/u)?.[0]||brief;
+ const label=phase==='here'?tr('ამ ნიშნულთან ხარ','At this landmark','Вы у этой отметки'):phase==='near'?tr('უახლოვდები','Approaching','Вы приближаетесь'):tr('წინ · ≈ ','Ahead · ≈ ','Впереди · ≈ ')+min(minutes);
+ const set=(id,value)=>{if(el(id).textContent!==value)put(id,value)};
+ card.dataset.stop=String(stop);
+ set('roadStoryTitle',title);set('roadStoryIntro',intro);set('roadStoryState',label);
+ set('roadStoryOpen',tr('ამბის წაკითხვა','Read the story','Читать историю'));
+ const image=el('roadStoryPhoto'),url=photo(stop);
+ if(image.getAttribute('src')!==url)image.src=url;
+}
 function driveInfo(){
+ driveStory();
  const box=el('nextInfo'),panel=el('roadLive');box.hidden=live;
  if(live&&(!loc||displayM===null)){
   panel.hidden=false;

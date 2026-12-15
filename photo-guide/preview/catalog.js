@@ -8,6 +8,13 @@ const L={
  ru:{drive:'Тбилиси–Казбеги',nation:'Исследуйте Грузию',provisional:'Регионы · для карт нужен интернет',route:'Полный маршрут Тбилиси — Казбеги',routeNote:'59 мест и дополнительных остановок',modes:{drive:'По дороге',branch:'Дополнительная поездка',visit:'Остановка',hike:'Пешком',manual:'Вручную',city:'Прогулка по городу'}}
 };
 const kaz=E('kazbegi-catalog'),national=E('country-catalog');
+const browseLabels={
+ ka:{region:'აირჩიე მხარე',all:'ყველა მხარე',planning:'წასაკითხი გეგმები · არა GPS ნავიგაცია'},
+ en:{region:'Choose a region',all:'All regions',planning:'Read-only plans · not GPS navigation'},
+ ru:{region:'Выберите регион',all:'Все регионы',planning:'Маршруты для чтения · без GPS-навигации'}
+};
+let selectedRegion='';
+
 const tabIds={map:'goMap',stops:'goList',country:'tab-country'};
 const paneIds={map:'mapPane',stops:'stopPane',country:'country-catalog'};
 let activeView='map';
@@ -49,8 +56,23 @@ function render(){
   }
  }
  add(national,'h2',i.nation);add(national,'p',i.provisional,'small');
+ const labels=browseLabels[lang]||browseLabels.en;
+ const picker=add(national,'div',null,'region-picker');
+ const pickerLabel=add(picker,'label',labels.region);pickerLabel.htmlFor='regionPicker';
+ const select=add(picker,'select');select.id='regionPicker';
+ add(select,'option',labels.all).value='';
+ for(const region of window.NATIONAL_ROUTES)add(select,'option',region.name[lang]).value=region.id;
+ select.value=selectedRegion;
+ add(picker,'small',labels.planning);
+ select.onchange=()=>{
+  selectedRegion=select.value;
+  for(const box of national.querySelectorAll(':scope > details')){
+   box.hidden=!!selectedRegion&&box.id!=='country-'+selectedRegion;
+   if(selectedRegion&&!box.hidden)box.open=true;
+  }
+ };
  let reg=0;for(const group of window.NATIONAL_ROUTES){
-  const box=add(national,'details');box.id='country-'+group.id;box.open=wasOpen.has(box.id);
+  const box=add(national,'details');box.id='country-'+group.id;box.hidden=!!selectedRegion&&selectedRegion!==group.id;box.open=selectedRegion===group.id||wasOpen.has(box.id);
   add(box,'summary',group.name[lang]);add(box,'p',group.intro[lang],'small');
   const list=add(box,'ul',null,'catalog-list');
   for(const place of group.places){

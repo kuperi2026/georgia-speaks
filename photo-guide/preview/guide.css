@@ -10,3 +10,20 @@
 .map-credits dt{font-weight:650;margin-top:.6rem}
 .map-credits dd{margin:.1rem 0 .35rem}
 .map-credits code{overflow-wrap:anywhere;user-select:text;-webkit-user-select:text;color:#234b40}
+
+
+/* Keep the passenger card readable without a popup or a forced tab switch. */
+.road-story{display:grid;grid-template-columns:minmax(0,1fr) clamp(66px,20%,96px);gap:.65rem;padding:.7rem;margin:.55rem 0 .7rem;border:1px solid #c8d9cf;border-radius:15px;background:#f0f5ef;color:#123f36}
+.road-story[hidden]{display:none}
+.road-story-copy{min-width:0}
+.road-story .eyebrow{font-weight:750;margin:0 0 .25rem}
+.road-story h3{font-size:1.03rem;line-height:1.22;margin:0 0 .25rem}
+.road-story p:not(.eyebrow){font-size:.86rem;line-height:1.42;margin:0 0 .4rem;overflow-wrap:anywhere}
+.road-story .secondary{min-height:44px;padding:.25rem .7rem}
+.road-story img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;align-self:start}
+
+.region-picker{display:grid;gap:.35rem;padding:.7rem 0 .9rem;color:#123f36}
+.region-picker label{font-size:.88rem;font-weight:730}
+.region-picker select{width:100%;max-width:24rem;min-height:44px;padding:.4rem .6rem;border:1px solid #b5c7bf;border-radius:11px;background:#fff;color:#123f36}
+.region-picker small{color:#405850}
+#country-catalog > details[hidden]{display:none}

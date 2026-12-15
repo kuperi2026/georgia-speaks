@@ -29,6 +29,13 @@ const reverse={...roadDirection(null,0,1000,10),reversing:true};
 assert(roadDirection(reverse,90,22000,10).reversing,'gap resets evidence, not the last confident direction');
 assert.strictEqual(roadDirection(reverse,90,1000,10),reverse,'a duplicate fix does not count');
 console.log('PASS: forward, U-turn and recovery, slow reverse, jitter, rough fixes, stale evidence');
+assert.equal(nearbyRoadStory(marks[1]-8000),null);
+assert.equal(nearbyRoadStory(marks[1]-2500).phase,'soon');
+assert.equal(nearbyRoadStory(marks[1]-300).phase,'near');
+assert.equal(nearbyRoadStory(marks[1]).phase,'here');
+assert.equal(nearbyRoadStory(marks[1]+80).stop,1);
+assert.equal(nearbyRoadStory(marks[1]+180),null);
+assert.equal(nearbyRoadStory(finish-100).stop,10);
 console.log('route metres',marks.map(Math.round))
 let start=marks[5]-6000;
 console.log([0,10,20,30,40,50].map(d=>remaining(project(atRoad(start+d))).left))

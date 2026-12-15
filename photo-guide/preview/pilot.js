@@ -119,6 +119,11 @@ el('plus').onclick=()=>{zoom=Math.min(600,zoom*2);draw()};el('minus').onclick=()
 el('prev').onclick=()=>jump(index-1);el('next').onclick=()=>jump(index+1);el('gps').onclick=toggleGPS;
 el('followMe').onclick=()=>{follow=true;if(loc){center=displayM===null?loc:atRoad(displayM);zoom=90;draw()}};
 el('query').oninput=list;
+el('roadStoryOpen').onclick=()=>{
+ const stop=el('roadStory').dataset.stop;
+ if(stop===undefined)return;
+ jump(Number(stop));el('full').open=true;el('storyOpen').focus({preventScroll:true});
+};
 function render(){
  document.documentElement.lang=lang;el('language').value=lang;
  put('tag',tr('უხმო ფოტოგიდი','Silent photo guide','Фотогид без звука'));put('title',tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги'));

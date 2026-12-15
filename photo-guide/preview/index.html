@@ -20,6 +20,15 @@
         <div class="map-head"><h2 id="mapTitle"></h2><button type="button" class="primary" id="gps" aria-pressed="false"></button></div>
         <p role="status" id="status" class="small"></p>
         <div hidden id="roadLive"></div>
+        <section id="roadStory" class="road-story" aria-labelledby="roadStoryTitle" hidden>
+          <div class="road-story-copy">
+            <p id="roadStoryState" class="eyebrow"></p>
+            <h3 id="roadStoryTitle"></h3>
+            <p id="roadStoryIntro"></p>
+            <button type="button" class="secondary" id="roadStoryOpen"></button>
+          </div>
+          <img id="roadStoryPhoto" alt="" width="96" height="96" decoding="async">
+        </section>
         <div class="map-wrap"><canvas id="canvas" width="960" height="730" aria-describedby="mapHelp"></canvas>
           <div class="map-tools"><button type="button" class="secondary" id="plus" aria-label="Zoom in">+</button><button type="button" class="secondary" id="minus" aria-label="Zoom out">−</button></div>
         </div>
