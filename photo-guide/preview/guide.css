@@ -27,3 +27,21 @@
 .region-picker select{width:100%;max-width:24rem;min-height:44px;padding:.4rem .6rem;border:1px solid #b5c7bf;border-radius:11px;background:#fff;color:#123f36}
 .region-picker small{color:#405850}
 #country-catalog > details[hidden]{display:none}
+
+/* Three distinct levels: region, direction, then routes and information. */
+.geo-heading{margin:.85rem 0 .48rem;font-size:.86rem;color:#244d40;font-weight:760;letter-spacing:.01em}
+.geo-direction{margin:.45rem 0;border:1px solid #cad9ce;border-radius:13px;background:#f1f5ef;padding:.05rem .55rem .16rem}
+.geo-direction > summary{padding:.64rem .25rem;font-weight:740;cursor:pointer;color:#123f36}
+.geo-direction .geo-route,.geo-direction .geo-info{padding:.6rem .65rem;margin:.4rem 0;background:#fff;border:1px solid #d9e1db;border-radius:10px;min-width:0;overflow-wrap:anywhere}
+.geo-direction .geo-info summary{font-weight:700;cursor:pointer}
+.geo-route h4,.geo-route h5{margin:.25rem 0 .35rem;font-size:.95rem;color:#123f36}
+.geo-route p,.geo-route ol,.geo-story{margin:.35rem 0;font-size:.88rem;line-height:1.45}
+.geo-route ol{padding-inline-start:1.3rem}
+.geo-story{white-space:pre-line}.geo-story-title{display:block;margin:.55rem 0 .2rem}
+.geo-info img{width:100%;height:auto;border-radius:8px}.geo-info a{display:inline-block;margin-top:.45rem}
+.geo-tag{font-weight:720;color:#466259}.geo-gps{border-inline-start:4px solid #296c55!important}
+#roadPlanBack{margin:.45rem 0;min-height:44px}
+
+#shortRouteInfo{margin-top:.55rem}#shortRouteInfo[hidden]{display:none}
+#shortRouteInfo > summary{font-weight:740;cursor:pointer}#shortRouteInfo h3{font-size:.9rem;margin:.65rem .1rem .25rem}
+#shortRouteInfo button{width:100%;text-align:start;display:block}

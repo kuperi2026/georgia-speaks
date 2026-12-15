@@ -36,6 +36,14 @@ assert.equal(nearbyRoadStory(marks[1]).phase,'here');
 assert.equal(nearbyRoadStory(marks[1]+80).stop,1);
 assert.equal(nearbyRoadStory(marks[1]+180),null);
 assert.equal(nearbyRoadStory(finish-100).stop,10);
+assert(Math.abs(remaining(5000,1).end-(marks[1]-5000))<.01);
+assert(remaining(10000,1).end<remaining(5000,1).end);
+assert.equal(remaining(marks[1],1).next,1);
+assert.equal(remaining(marks[1],1).endTime,0);
+roadPlan='mtskheta';
+assert.equal(nearbyRoadStory(marks[1]+80).stop,1);
+assert.equal(nearbyRoadStory(marks[1]+180),null);
+roadPlan='full';
 console.log('route metres',marks.map(Math.round))
 let start=marks[5]-6000;
 console.log([0,10,20,30,40,50].map(d=>remaining(project(atRoad(start+d))).left))

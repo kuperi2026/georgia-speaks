@@ -9,15 +9,24 @@ const L={
 };
 const kaz=E('kazbegi-catalog'),national=E('country-catalog');
 const browseLabels={
- ka:{region:'აირჩიე მხარე',all:'ყველა მხარე',planning:'წასაკითხი გეგმები · არა GPS ნავიგაცია'},
- en:{region:'Choose a region',all:'All regions',planning:'Read-only plans · not GPS navigation'},
- ru:{region:'Выберите регион',all:'Все регионы',planning:'Маршруты для чтения · без GPS-навигации'}
+ ka:{region:'აირჩიე მხარე',all:'ყველა მხარე',planning:'აირჩიე მიმართულება. GPS ხელმისაწვდომია მხოლოდ მონიშნულ მარშრუტებზე.',directions:'მიმართულებები',routes:'მარშრუტები',cards:'საინფორმაციო ბარათები',map:'რუკაზე ნახვა',planned:'წასაკითხი გეგმა',gps:'GPS · საცდელი',short:'თბილისი → მცხეთა',outbound:'თბილისიდან მცხეთისკენ',open:'მარშრუტის გახსნა',arrival:'მცხეთის გზის ნიშნულამდე. ეს არ არის ჯვრის მონასტრის შესასვლელი.'},
+ en:{region:'Choose a region',all:'All regions',planning:'Pick a direction. GPS is available only on marked routes.',directions:'Directions',routes:'Routes',cards:'Information cards',map:'View on map',planned:'Read-only plan',gps:'GPS · Pilot',short:'Tbilisi → Mtskheta',outbound:'From Tbilisi towards Mtskheta',open:'Open route',arrival:'Ends at the Mtskheta roadside marker, not at the entrance to Jvari Monastery.'},
+ ru:{region:'Выберите регион',all:'Все регионы',planning:'Выберите направление. GPS доступен только на отмеченных маршрутах.',directions:'Направления',routes:'Маршруты',cards:'Информационные карточки',map:'На карте',planned:'План для чтения',gps:'GPS · Пилотный',short:'Тбилиси → Мцхета',outbound:'Из Тбилиси в сторону Мцхеты',open:'Открыть маршрут',arrival:'До дорожной отметки у Мцхеты, не до входа в монастырь Джвари.'}
 };
 let selectedRegion='';
 
 const tabIds={map:'goMap',stops:'goList',country:'tab-country'};
 const paneIds={map:'mapPane',stops:'stopPane',country:'country-catalog'};
 let activeView='map';
+function paintGuideHeading(){
+ if(activeView==='country'){
+  put('title',tr('საქართველოს მხარეები','Explore Georgia by region','Регионы Грузии'));
+  put('routeBadge',tr('საქართველოს ფოტოგიდი','Georgia photo guide','Фотогид по Грузии'));
+  put('subtitle',tr('მიმართულებები, მარშრუტები და ფოტოამბები','Directions, routes and photo stories','Направления, маршруты и фотоистории'));
+ }else routeHeading()
+}
+window.paintGuideHeading=paintGuideHeading;
+
 function openView(name){
  if(!Object.hasOwn(paneIds,name))return;
  const changed=activeView!==name;activeView=name;
@@ -25,7 +34,7 @@ function openView(name){
   E(paneIds[key]).hidden=key!==name;
   E(tabIds[key]).setAttribute('aria-pressed',String(key===name));
  }
- if(name==='map')draw();
+ paintGuideHeading();if(name==='map')draw();
  if(changed)window.scrollTo({top:0,behavior:'instant'});
 }
 window.openGuideView=openView;
@@ -34,6 +43,25 @@ function add(parent,tag,text,klass){let node=document.createElement(tag);if(klas
 function maplink(li,name,url){
  const a=add(li,'a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
  if(typeof window.TourAndroid?.openMap==='function')a.onclick=e=>{e.preventDefault();window.TourAndroid.openMap(url);};
+}
+function infoCard(parent,place,story,lang,labels){
+ const card=add(parent,'details',null,'geo-info');
+ add(card,'summary',place.name[lang]);
+ if(story){
+  add(card,'strong',story.title,'geo-story-title');
+  const body=story.story[lang]||story.story.en;
+  if(body){const p=add(card,'p',body,'geo-story');if(!story.story[lang])p.lang='en'}
+  if(story.feedImage){const im=add(card,'img');im.src=story.feedImage;im.alt='';im.loading='lazy';add(card,'small',story.credit,'legal')}
+ }
+ const href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.query);
+ maplink(card,labels.map,href);
+}
+function nativeRoute(parent,labels){
+ const card=add(parent,'div',null,'geo-route geo-gps');
+ add(card,'small',labels.gps,'geo-tag');
+ add(card,'h4',labels.short);add(card,'p',labels.arrival);
+ const button=add(card,'button',labels.open,'secondary');
+ button.type='button';button.onclick=()=>selectRoadPlan('mtskheta')
 }
 function render(){
  const lang=E('language').value, i=L[lang]||L.en;
@@ -72,13 +100,32 @@ function render(){
   }
  };
  let reg=0;for(const group of window.NATIONAL_ROUTES){
-  const box=add(national,'details');box.id='country-'+group.id;box.hidden=!!selectedRegion&&selectedRegion!==group.id;box.open=selectedRegion===group.id||wasOpen.has(box.id);
+  const box=add(national,'details');box.id='country-'+group.id;box.hidden=!!selectedRegion&&selectedRegion!==group.id;
+  box.open=selectedRegion===group.id||wasOpen.has(box.id);
   add(box,'summary',group.name[lang]);add(box,'p',group.intro[lang],'small');
-  const list=add(box,'ul',null,'catalog-list');
-  for(const place of group.places){
-   const li=add(list,'li'),url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.query);
-   maplink(li,place.name[lang],url);
-   const story=REG[reg++];if(story){const d=add(li,'details');add(d,'summary',story.title+' · EN');add(d,'p',story.story.en);if(story.feedImage){const im=add(d,'img');im.src=story.feedImage;im.style.width='100%';add(d,'small',story.credit,'legal')}}
+  const stories=group.places.map(()=>REG[reg++]);
+  const dirs=window.guideDirectory.forRegion(group.id);
+  if(!dirs.length)continue;
+  add(box,'h3',labels.directions,'geo-heading');
+  for(const dir of dirs){
+   const pane=add(box,'details',null,'geo-direction');pane.id='dir-'+group.id+'-'+dir.id;pane.open=wasOpen.has(pane.id);
+   add(pane,'summary',dir.name[lang]);
+   add(pane,'h4',labels.routes,'geo-heading');
+   for(const route of dir.routes){
+    const card=add(pane,'div',null,'geo-route');
+    add(card,'small',labels.planned,'geo-tag');add(card,'h5',route.name[lang]);
+    if(route.stops.length>1){const steps=add(card,'ol');for(const i of route.stops)add(steps,'li',group.places[i].name[lang]);}
+   }
+   if(group.id==='mtskheta-mtianeti'&&dir.cards.includes(0))nativeRoute(pane,labels);
+   add(pane,'h4',labels.cards,'geo-heading');
+   for(const i of dir.cards)infoCard(pane,group.places[i],stories[i],lang,labels);
+  }
+  if(group.id==='tbilisi'){
+   const pane=add(box,'details',null,'geo-direction');pane.id='dir-tbilisi-mtskheta-link';pane.open=wasOpen.has(pane.id);
+   add(pane,'summary',labels.outbound);add(pane,'h4',labels.routes,'geo-heading');nativeRoute(pane,labels);
+   const next=window.NATIONAL_ROUTES.find(x=>x.id==='mtskheta-mtianeti');
+   add(pane,'h4',labels.cards,'geo-heading');
+   infoCard(pane,next.places[0],REG[group.places.length],lang,labels)
   }
  }
 }

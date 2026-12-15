@@ -44,6 +44,7 @@
   items.splice(0,items.length,...pins.map((p,j)=>({...p,xy:points[j],j})));
   addPartners([...partners,...data.partners]);
   if(chosen>=items.length)chosen=0;
+  window.guideDirectory?.apply(data.directory);
   revision=data.revision;
   render();el('full').open=open;el('browse').scrollLeft=oldScroll;
   if(window.renderCatalog)window.renderCatalog();

@@ -27,6 +27,34 @@ function show(n,scroll=false){
 }
 function jump(j){show(j,true);if(!live)choose(anchors[j],false)}
 function showPinOnMap(j){window.openGuideView?.('map');choose(j,true);el('pin').scrollIntoView({block:'nearest'});}
+function selectRoadPlan(id){
+ if(id!=='full'&&id!=='mtskheta')return;
+ if(id!==roadPlan){
+  roadPlan=id;clearRoad();follow=true;
+  center=atRoad(marks[routeEnd()]/2);zoom=id==='mtskheta'?5:1;
+  index=0;chosen=0;
+  if(live&&loc)moveRoad(loc);
+ }
+ window.openGuideView?.('map');render();draw()
+}
+function renderShortRouteCards(){
+ const short=roadPlan==='mtskheta',d=el('shortRouteInfo');d.hidden=!short;
+ if(!short)return;
+ put('shortRouteHeading',tr('რა ვნახოთ გზად და მცხეთაში','What to see on the way and in Mtskheta','Что посмотреть по пути и в Мцхете'));
+ const box=el('shortRouteCards');box.replaceChildren();
+ const sections=[
+  [tr('თბილისში · გამგზავრებამდე','In Tbilisi · before departure','В Тбилиси · перед выездом'),[0,1,2,3]],
+  [tr('გზად და მცხეთაში','On the way and in Mtskheta','По дороге и в Мцхете'),[4,7,8]],
+  [tr('ცალკე გადასახვევები · GPS ტურის გარეთ','Optional detours · outside this GPS tour','Отдельные поездки · вне этого GPS-маршрута'),[5,6,9,10,11]]
+ ];
+ for(const [label,indices] of sections){
+  const h=document.createElement('h3');h.textContent=label;box.append(h);
+  for(const j of indices){
+   const b=document.createElement('button');b.type='button';b.className='poi';
+   b.textContent=title(items[j]);b.onclick=()=>showPinOnMap(j);box.append(b)
+  }
+ }
+}
 function gpsText(){
  put('gps',live?tr('GPS-ის გათიშვა','Stop GPS','Отключить GPS'):tr('GPS-ის ჩართვა','Start GPS','Включить GPS'));
  el('gps').setAttribute('aria-pressed',String(live));el('followMe').hidden=!live;
@@ -119,19 +147,27 @@ el('plus').onclick=()=>{zoom=Math.min(600,zoom*2);draw()};el('minus').onclick=()
 el('prev').onclick=()=>jump(index-1);el('next').onclick=()=>jump(index+1);el('gps').onclick=toggleGPS;
 el('followMe').onclick=()=>{follow=true;if(loc){center=displayM===null?loc:atRoad(displayM);zoom=90;draw()}};
 el('query').oninput=list;
+el('roadPlanBack').onclick=()=>selectRoadPlan('full');
 el('roadStoryOpen').onclick=()=>{
  const stop=el('roadStory').dataset.stop;
  if(stop===undefined)return;
  jump(Number(stop));el('full').open=true;el('storyOpen').focus({preventScroll:true});
 };
-function render(){
- document.documentElement.lang=lang;el('language').value=lang;
- put('tag',tr('უხმო ფოტოგიდი','Silent photo guide','Фотогид без звука'));put('title',tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги'));
+function routeHeading(){
+ put('title',routeName());
  put('mapDataTitle',tr('რუკის მონაცემები და ლიცენზია','Map data and license','Данные карты и лицензия'));
  put('mapDataNote',tr('საქართველოს OpenStreetMap-ის ამონაწერი: Geofabrik. რუკის მონაცემები ვრცელდება ODbL 1.0 ლიცენზიით.','Georgia extract from OpenStreetMap via Geofabrik. Map data is available under ODbL 1.0.','Данные OpenStreetMap по Грузии получены из Geofabrik и доступны на условиях ODbL 1.0.'));
  put('mapDataFiles',tr('ამ ვერსიაში ჩაშენებული მონაცემები','Data bundled with this version','Данные в этой версии'));
  put('routeBadge',tr('საცდელი მარშრუტი','Pilot route','Пилотный маршрут'));
- put('subtitle',tr('11 ფოტოამბავი','11 photo stories','11 фотоисторий')+' · '+items.filter(p=>!p.ad).length+tr(' ადგილი',' places',' мест')+' · ≈ '+km(finish/1000));
+ el('roadPlanBack').hidden=roadPlan==='full';
+ put('roadPlanBack',tr('თბილისი–ყაზბეგის სრული გზა','Full Tbilisi–Kazbegi route','Полный маршрут Тбилиси — Казбеги'));
+ put('subtitle',(roadPlan==='mtskheta'?tr('2 ფოტოამბავი','2 photo stories','2 фотоистории'):tr('11 ფოტოამბავი','11 photo stories','11 фотоисторий')+' · '+items.filter(p=>!p.ad).length+tr(' ადგილი',' places',' мест'))+' · ≈ '+km(marks[routeEnd()]/1000));
+}
+function render(){
+ document.documentElement.lang=lang;el('language').value=lang;
+ put('tag',tr('უხმო ფოტოგიდი','Silent photo guide','Фотогид без звука'));
+ if(window.paintGuideHeading)window.paintGuideHeading();else routeHeading();
+ renderShortRouteCards();
  put('prev',tr('წინა ამბავი','Previous story','Предыдущая история'));put('next',tr('შემდეგი ამბავი','Next story','Следующая история'));put('goMap',tr('რუკა','Map','Карта'));put('goList',tr('გაჩერებები','Stops','Остановки'));put('mapTitle',tr('მარშრუტის რუკა','Route map','Карта маршрута'));put('all',tr('მთელი გზა','Full route','Весь маршрут'));
  put('followMe',tr('ჩემი მდებარეობა','My location','Моё местоположение'));put('storyOpen',tr('ისტორიის წაკითხვა','Read the story','Читать историю'));put('quizTitle',tr('შეკითხვა','Question','Вопрос'));put('searchLabel',tr('ადგილის ძიება','Search for a place','Поиск места'));
  el('query').placeholder=tr('მოძებნე ადგილი','Find a place','Поиск места');show(index);gpsText();choose(chosen,false);list()

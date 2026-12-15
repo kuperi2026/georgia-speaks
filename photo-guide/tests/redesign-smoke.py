@@ -109,6 +109,61 @@ with sync_playwright() as pw:
     page.evaluate("sendFix([41.761,44.99],10)")
     expect(page.locator("#roadStory")).to_be_hidden()
     page.close()
+    page=open_guide(browser,320)
+    page.locator("#language").select_option("en")
+    page.locator("#tab-country").click()
+    page.locator("#regionPicker").select_option("kakheti")
+    expect(page.locator("#title")).to_have_text("Explore Georgia by region")
+    d=page.locator("#dir-kakheti-telavi")
+    d.locator("summary").first.click()
+    expect(d.locator(".geo-route")).to_contain_text("Telavi → Alaverdi Cathedral")
+    expect(d.locator(".geo-info").first).to_contain_text("Telavi")
+    assert page.locator("#country-kakheti > .geo-direction").count()==3
+    assert page.locator("#dir-kakheti-lagodekhi .geo-info").count()==1
+    assert page.evaluate("""window.NATIONAL_ROUTES.every(g=>{
+      const d=window.guideDirectory.forRegion(g.id);
+      return d.flatMap(x=>x.cards).length===g.places.length&&new Set(d.flatMap(x=>x.cards)).size===g.places.length
+    })""")
+    page.evaluate("""(()=>{
+      const groups=window.guideDirectory.forRegion('kakheti');
+      const alt={id:'second',name:{ka:'მეორე გეგმა',en:'Second plan',ru:'Второй план'},stops:[1,0]};
+      const change={kakheti:groups.map((x,i)=>i===0?{...x,routes:[...x.routes,alt]}:x)};
+      const base=window.BUNDLED_GUIDE||{schema:1,stories:[],regions:[],places:[],partners:[]};
+      window.TourAndroid={guideData:()=>JSON.stringify({...base,revision:1000,directory:change})};
+      window.syncGuide();
+    })()""")
+    expect(d.locator(".geo-route")).to_have_count(2)
+    expect(d.locator(".geo-route").last).to_contain_text("Second plan")
+    page.evaluate("""const fresh=JSON.parse(window.TourAndroid.guideData());window.TourAndroid.guideData=()=>JSON.stringify({...fresh,revision:1001,directory:{kakheti:[{id:'bad'}]}});window.syncGuide()""")
+    expect(d.locator(".geo-route")).to_have_count(1)
+    page.locator("#regionPicker").select_option("abkhazia")
+    assert page.locator("#country-abkhazia .geo-route").count()==0
+    page.locator("#regionPicker").select_option("tbilisi")
+    page.locator("#dir-tbilisi-mtskheta-link summary").first.click()
+    page.locator("#dir-tbilisi-mtskheta-link .geo-gps button").click()
+    expect(page.locator("#title")).to_have_text("Tbilisi → Mtskheta")
+    expect(page.locator("#mapPane")).to_be_visible()
+    assert page.evaluate("watches===0")
+    page.locator("#shortRouteHeading").click()
+    expect(page.locator("#shortRouteCards")).to_contain_text("Optional detours")
+    expect(page.locator("#shortRouteCards")).to_contain_text("Svetitskhoveli")
+    page.locator("#gps").click()
+    page.evaluate("sendFix(atRoad(marks[1]-1500),10)")
+    expect(page.locator("#roadLive")).to_contain_text("1.50 km")
+    page.evaluate("travelAt=0;sendFix(atRoad(marks[1]-300),10)")
+    expect(page.locator("#roadLive")).to_contain_text("300 m")
+    expect(page.locator("#roadStoryState")).to_have_text("Approaching")
+    expect(page.locator("#roadStoryTitle")).to_have_text("Mtskheta")
+    expect(page.locator("#roadLive")).not_to_contain_text("Gergeti")
+    page.evaluate("travelAt=0;sendFix(atRoad(marks[1]),10)")
+    expect(page.locator("#roadLive")).to_contain_text("Mtskheta · Final landmark")
+    page.evaluate("travelAt=0;sendFix(atRoad(marks[1]+500),10)")
+    expect(page.locator("#roadLive")).to_contain_text("Off route")
+    page.locator("#roadPlanBack").click()
+    expect(page.locator("#title")).to_have_text("Tbilisi – Kazbegi")
+    assert page.evaluate("document.documentElement.scrollWidth===innerWidth")
+    page.close()
+    print("PASS: directions separate route plans from places, feed can add another plan, and the Mtskheta GPS option ends at Mtskheta.")
     print("PASS: optional GPS shows the right silent preview on approach and arrival, opens its full text, and safely clears off-route.")
     print("PASS: Android bridge replay suppresses ETA after a U-turn, preserves the map and browsing, recovers on northbound travel.")
     print("PASS: 320/390/1280 layouts, tabs, search and Jvari map pin, no automatic GPS, browsing without stopping GPS, distance and off-route state.")

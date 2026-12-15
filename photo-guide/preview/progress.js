@@ -33,10 +33,13 @@ function project(point,previous=null,seconds=0){
 function chapterAt(m){
  let j=0;while(j<10&&m>=marks[j+1]-15)j++;return j
 }
-function remaining(m){
- const j=chapterAt(m),next=Math.min(j+1,10),left=Math.max(0,marks[next]-m);
- const eta=j===10?0:mins[next]*left/(marks[next]-marks[j]);
- return {j,next,left,eta,end:Math.max(0,finish-m),endTime:eta+mins.slice(next+1).reduce((a,b)=>a+b,0)}
+let roadPlan='full';
+const routeEnd=()=>roadPlan==='mtskheta'?1:10;
+const routeName=()=>roadPlan==='mtskheta'?tr('თბილისი → მცხეთა','Tbilisi → Mtskheta','Тбилиси → Мцхета'):tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги');
+function remaining(m,end=10){
+ const j=Math.min(chapterAt(m),end),next=Math.min(j+1,end),left=Math.max(0,marks[next]-m);
+ const eta=j===end?0:mins[next]*left/(marks[next]-marks[j]);
+ return {j,next,left,eta,end:Math.max(0,marks[end]-m),endTime:eta+mins.slice(next+1,end+1).reduce((a,b)=>a+b,0)}
 }
 // Use route metres, not compass bearing (the highway doubles back at hairpins).
 // Hold the current direction through noise or a short GPS gap. Only a sequence
@@ -67,9 +70,9 @@ function meter(n){
 }
 // These are markers on the known pilot road, not entrances or parking pins.
 function nearbyRoadStory(m){
- const j=chapterAt(m),r=remaining(m);
+ const end=routeEnd(),r=remaining(m,end),j=r.j;
  if(m>=marks[j]-15&&m<=marks[j]+110)return {stop:j,phase:'here'};
- if(r.j===10)return null;
+ if(j===end)return null;
  if(r.left<=420)return {stop:r.next,phase:'near'};
  if(r.eta<=5)return {stop:r.next,phase:'soon',mins:Math.max(1,Math.ceil(r.eta))};
  return null
@@ -105,17 +108,19 @@ function driveInfo(){
   panel.textContent=box.textContent=tr('მარშრუტის საპირისპირო მიმართულებით მოძრაობ','Traveling opposite the selected route','Вы движетесь в обратном направлении');
   return
  }
- const m=live?displayM:marks[index],r=remaining(m);
- const dest=r.j===10?tr('გერგეტი · ბოლო გაჩერება','Gergeti · Final stop','Гергети · Конечная остановка'):S[r.next].name[lang]+' · '+meter(r.left)+' · ≈ '+min(r.eta);
- const label=live?tr('GPS · შემდეგი გაჩერება','GPS · Next stop','GPS · Следующая остановка'):tr('გეგმით · შემდეგი გაჩერება','Planned · Next stop','По плану · Далее');
- let text='<small>'+(r.j===10?'100%':label)+'</small><br><b>'+dest+'</b><br><progress max="'+finish+'" value="'+m+'"></progress>';
- if(r.j<10)text+='<small>'+tr('გერგეტამდე','To Gergeti','До Гергети')+' · '+meter(r.end)+' · ≈ '+min(r.endTime)+'</small>';
+ const goal=routeEnd(),endM=marks[goal],m=Math.min(live?displayM:marks[index],endM),r=remaining(m,goal);
+ const arrived=r.j===goal&&r.end<=15;
+ const dest=arrived?S[goal].name[lang]+' · '+tr('ბოლო ნიშნული','Final landmark','Последняя отметка'):S[r.next].name[lang]+' · '+meter(r.left)+' · ≈ '+min(r.eta);
+ const label=live?tr('GPS · შემდეგი ნიშნული','GPS · Next landmark','GPS · Следующая отметка'):tr('გეგმით · შემდეგი ნიშნული','Planned · Next landmark','По плану · Следующая отметка');
+ let text='<small>'+(arrived?'100%':label)+'</small><br><b>'+dest+'</b><br><progress max="'+endM+'" value="'+m+'"></progress>';
+ if(!arrived&&goal===10)text+='<small>'+tr('გერგეტამდე','To Gergeti','До Гергети')+' · '+meter(r.end)+' · ≈ '+min(r.endTime)+'</small>';
+ if(goal===1&&live)text+='<small>'+tr('მარშრუტის საწყისიდან','From route start','От начала маршрута')+' · '+meter(m)+'</small>';
  box.innerHTML=text;panel.hidden=!live;if(live)panel.innerHTML=text
 }
 function moveRoad(raw,accuracy,fixTime){
  const now=performance.now(),delay=travelAt?(now-travelAt)/1000:30;
  let target=project(raw,roadM,delay);
- if(target===null){clearRoad(true);if(follow)center=raw;return}
+ if(target===null||target>marks[routeEnd()]+110){clearRoad(true);if(follow)center=raw;return}
  direction=roadDirection(direction,target,fixTime,accuracy);
  if(roadM!==null&&delay<20&&target<roadM&&target>roadM-12)target=roadM;
  if(roadM!==null&&Math.abs(target-roadM)<3)target=roadM;
@@ -123,7 +128,7 @@ function moveRoad(raw,accuracy,fixTime){
  if(follow)zoom=Math.max(zoom,60);
  function paint(m){
   displayM=m;if(follow)center=atRoad(m);
-  const chapter=chapterAt(m);
+  const chapter=Math.min(chapterAt(m),routeEnd());
   if(!direction?.reversing&&index!==chapter&&el('stopPane').hidden){show(chapter,false);if(follow)choose(anchors[chapter],false)}
   driveInfo()
  }
@@ -138,7 +143,7 @@ function moveRoad(raw,accuracy,fixTime){
  motion=requestAnimationFrame(step)
 }
 function paintRoad(ctx,xy){
- const m=loc?displayM:null;
+ const m=loc&&displayM!==null?Math.min(displayM,marks[routeEnd()]):null;
  const split=m===null?0:chain.findIndex(v=>v>=m);
  function trace(start,end,color,before,after){
   ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=4.5;
@@ -148,5 +153,5 @@ function paintRoad(ctx,xy){
  }
  const current=m===null?null:atRoad(m);
  if(current)trace(0,split,'#899995',null,current);
- trace(split,highway.length,'#1362bc',current,null)
+ trace(split,roadPlan==='full'?highway.length:waypoints[routeEnd()]+1,'#1362bc',current,null)
 }
