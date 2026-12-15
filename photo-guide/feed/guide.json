@@ -1,12 +1,13 @@
 {
   "schema": 1,
-  "revision": 6,
+  "revision": 7,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
     "62de0b49a3e2d58f14a46d1246af398837d2decc433ea3c7ed465a0f1c399841",
     "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583",
-    "b80a33b4b4821deb9dffa3c8d121e32bc2c080c74203ab424e99881605d39a5e"
+    "b80a33b4b4821deb9dffa3c8d121e32bc2c080c74203ab424e99881605d39a5e",
+    "5c47c59e10f55acf70789915ef5052066efe9d21d8d745126933de11bae33a36"
   ],
   "stories": [
     {
@@ -158,6 +159,13 @@
       "index": 10,
       "title": "Sighnaghi: read the skyline from the wall",
       "en": "Start by picking a tower you can see from town. Follow the visible line of the old wall with your eyes, then turn toward the open Alazani Valley. In a photo, the towers and the rooftops can look almost level, but a walk along the ridge makes the slope clearer. For younger explorers: would you put the lookout towers on the ridge or on the valley floor?"
+    },
+    {
+      "index": 11,
+      "title": "ლაგოდეხი: 600 მ ბუნების ბილიკი · Lagodekhi nature walk",
+      "en": "ლაგოდეხი ოჯახთან ერთად. დაიწყე ვიზიტორთა ცენტრიდან (ვაშლოვანის ქ. 197). მის გვერდით 600-მეტრიანი შემეცნებითი ბილიკია. ადგილზე ჰკითხე რეინჯერს, ღიაა თუ არა ბილიკი და როგორია საფარი.\n\nწასაკითხი ამბავი: სანამ ბილიკზე გახვალ, ფოტოს დააკვირდი. რომელს ამჩნევ პირველად, შვლის ყურებს თუ ბეწვის ლაქებს? ტყეში ზოგჯერ ჯერ ფოთლების შრიალს გაიგონებ და მერე დაინახავ, რამ გაამოძრავა. ცოტა ხნით გაჩუმდი და მოუსმინე. ცხოველს ნუ მიუახლოვდები. ნინოსხევის ჩანჩქერი გურგენიანიდან იწყება; ეს ცალკე, უფრო გრძელი ლაშქრობაა.\n\nLagodekhi with children. Start at the visitor centre (197 Vashlovani Street). The 600 m Nature Interpretation Path begins beside it. Ask a ranger about current trail conditions and the surface before setting out.\n\nRead aloud: Which do you notice first in the photo, the roe deer’s ears or the spots on its coat? Pause on the marked path and see how many different sounds you can pick out. Keep your distance from wildlife. Ninoskhevi waterfall starts at Gurgeniani; it is a separate, longer hike, not an extension of this walk.",
+      "photo": "5c47c59e10f55acf70789915ef5052066efe9d21d8d745126933de11bae33a36",
+      "credit": "Vacheraindeli · 7 August 2015 · resized to 960 px · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://commons.wikimedia.org/wiki/Special:PermanentLink/1279785077"
     }
   ]
 }
