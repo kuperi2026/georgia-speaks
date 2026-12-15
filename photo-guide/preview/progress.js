@@ -35,7 +35,7 @@ function chapterAt(m){
 }
 let roadPlan='full';
 const routeEnd=()=>roadPlan==='mtskheta'?1:10;
-const routeName=()=>roadPlan==='mtskheta'?tr('თბილისი → მცხეთა','Tbilisi → Mtskheta','Тбилиси → Мцхета'):tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги');
+const routeName=()=>roadPlan==='western'?tr('ქუთაისი → მარტვილი','Kutaisi → Martvili','Кутаиси → Мартвили'):roadPlan==='mtskheta'?tr('თბილისი → მცხეთა','Tbilisi → Mtskheta','Тбилиси → Мцхета'):tr('თბილისი – ყაზბეგი','Tbilisi – Kazbegi','Тбилиси – Казбеги');
 function remaining(m,end=10){
  const j=Math.min(chapterAt(m),end),next=Math.min(j+1,end),left=Math.max(0,marks[next]-m);
  const eta=j===end?0:mins[next]*left/(marks[next]-marks[j]);
@@ -63,7 +63,8 @@ function roadDirection(state,m,t,accuracy){
 let roadM=null,displayM=null,motion=0,travelAt=0,direction=null;
 function clearRoad(keepDirection=false){
  cancelAnimationFrame(motion);roadM=displayM=null;travelAt=0;
- direction=keepDirection&&direction?.reversing?{reversing:true}:null
+ direction=keepDirection&&direction?.reversing?{reversing:true}:null;
+ window.WesternJourney?.reset(keepDirection)
 }
 function meter(n){
  return n>=1000?(n/1000).toFixed(2)+tr(' კმ',' km',' км'):Math.round(n)+tr(' მ',' m',' м')
@@ -81,6 +82,10 @@ function driveStory(){
  const card=el('roadStory'), preview=live&&loc&&displayM!==null&&!direction?.reversing?nearbyRoadStory(displayM):null;
  card.hidden=!preview;
  if(!preview){delete card.dataset.stop;return}
+ if(card.dataset.stop!==String(preview.stop)||card.dataset.lang!==lang){
+  el('roadStoryDetail').hidden=true;el('roadStoryOpen').setAttribute('aria-expanded','false')
+ }
+ card.dataset.lang=lang;
  const {stop,phase,mins:minutes}=preview,s=S[stop],title=s.name[lang],brief=s.brief[lang]||'';
  const sentences=brief.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/gu)||[];
  let intro=sentences[0]?.trim()||brief;
@@ -91,11 +96,13 @@ function driveStory(){
  const set=(id,value)=>{if(el(id).textContent!==value)put(id,value)};
  card.dataset.stop=String(stop);
  set('roadStoryTitle',title);set('roadStoryIntro',intro);set('roadStoryState',label);
- set('roadStoryOpen',tr('ამბის წაკითხვა','Read the story','Читать историю'));
+ set('roadStoryOpen',el('roadStoryDetail').hidden?tr('ამბის წაკითხვა','Read the story','Читать историю'):tr('ამბის დახურვა','Close story','Закрыть историю'));
  const image=el('roadStoryPhoto'),url=photo(stop);
  if(image.getAttribute('src')!==url)image.src=url;
 }
 function driveInfo(){
+ window.WesternJourney?.render();
+ if(roadPlan==='western')return;
  driveStory();
  const box=el('nextInfo'),panel=el('roadLive');box.hidden=live;
  if(live&&(!loc||displayM===null)){
@@ -118,6 +125,7 @@ function driveInfo(){
  box.innerHTML=text;panel.hidden=!live;if(live)panel.innerHTML=text
 }
 function moveRoad(raw,accuracy,fixTime){
+ if(roadPlan==='western'){window.WesternJourney?.fix(raw,accuracy,fixTime);return}
  const now=performance.now(),delay=travelAt?(now-travelAt)/1000:30;
  let target=project(raw,roadM,delay);
  if(target===null||target>marks[routeEnd()]+110){clearRoad(true);if(follow)center=raw;return}

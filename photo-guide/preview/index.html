@@ -26,15 +26,38 @@
             <p id="roadStoryState" class="eyebrow"></p>
             <h3 id="roadStoryTitle"></h3>
             <p id="roadStoryIntro"></p>
-            <button type="button" class="secondary" id="roadStoryOpen"></button>
+            <button type="button" class="secondary" id="roadStoryOpen" aria-expanded="false" aria-controls="roadStoryDetail"></button>
           </div>
           <img id="roadStoryPhoto" alt="" width="96" height="96" decoding="async">
+          <p id="roadStoryDetail" class="inline-story" hidden></p>
         </section>
-        <div class="map-wrap"><canvas id="canvas" width="960" height="730" aria-describedby="mapHelp"></canvas>
+        <section id="westernJourney" hidden>
+          <svg id="journeyMap" viewBox="0 0 400 260" role="img" aria-labelledby="journeyMapLabel">
+            <title id="journeyMapLabel"></title>
+            <path id="journeyLine"></path><path id="journeyDone"></path>
+            <g id="journeyMarkers"></g>
+            <circle id="journeyDot" r="6" style="display:none"></circle>
+          </svg>
+          <p class="legal" id="journeyAttribution"></p>
+          <section id="journeyNow" class="journey-story" aria-labelledby="journeyStoryTitle" hidden>
+            <p id="journeyPhase" class="eyebrow"></p>
+            <h3 id="journeyStoryTitle"></h3>
+            <p id="journeyTeaser"></p>
+            <button type="button" id="journeyRead" class="secondary" aria-expanded="false" aria-controls="journeyFull"></button>
+          </section>
+          <section id="journeyFull" class="journey-story" hidden>
+            <h3 id="journeyFullTitle"></h3><p id="journeyDetails"></p>
+          </section>
+          <details class="journey-list">
+            <summary id="journeyListTitle"></summary>
+            <div id="journeyList"></div>
+          </details>
+        </section>
+        <div class="map-wrap" id="eastMapWrap"><canvas id="canvas" width="960" height="730" aria-describedby="mapHelp"></canvas>
           <div class="map-tools"><button type="button" class="secondary" id="plus" aria-label="Zoom in">+</button><button type="button" class="secondary" id="minus" aria-label="Zoom out">−</button></div>
         </div>
-        <div class="map-foot"><button type="button" class="secondary" id="all"></button><button type="button" class="secondary" id="followMe" hidden></button></div>
-        <details class="legal map-credits">
+        <div class="map-foot" id="eastMapTools"><button type="button" class="secondary" id="all"></button><button type="button" class="secondary" id="followMe" hidden></button></div>
+        <details class="legal map-credits" id="eastMapCredits">
           <summary id="mapHelp">© OpenStreetMap contributors · ODbL</summary>
           <h3 id="mapDataTitle">რუკის მონაცემები და ლიცენზია</h3>
           <p id="mapDataNote">საქართველოს OpenStreetMap-ის ამონაწერი: Geofabrik. რუკის მონაცემები ვრცელდება ODbL 1.0 ლიცენზიით.</p>
@@ -48,7 +71,7 @@
           </dl>
         </details>
       </section>
-      <aside class="map-side" aria-label="Selected place">
+      <aside class="map-side" id="eastMapSide" aria-label="Selected place">
         <div id="nextInfo" class="trip-card"></div><p id="nearby" class="nearby"></p>
         <div class="card pin-card" id="pin"></div>
         <details class="card" id="shortRouteInfo" hidden>
@@ -72,4 +95,4 @@
   </section>
   <section id="country-catalog" class="catalog" hidden></section>
 <details class="card legal"><summary>ფოტოები და წყაროები · Credits</summary><p>Wikimedia Commons · resized for display. Images shown under the original licenses linked below. Archive photograph of Pasanauri, 1870s. Map extract © OpenStreetMap contributors via Geofabrik, ODbL 1.0. Editorial references: Georgia Travel, UNESCO World Heritage Centre (708), Agency of Protected Areas of Georgia.</p><ul><li>Alexey Komarov · https://creativecommons.org/licenses/by-sa/4.0/<br>https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg</li><li>Jelger Groeneveld · https://creativecommons.org/licenses/by/2.0/<br>https://commons.wikimedia.org/wiki/File:View_to_Mtskheta_from_Jvari.jpg</li><li>Dmitry Gerasimov · Public domain<br>https://commons.wikimedia.org/wiki/File:Zhinvali_reservoir.jpg</li><li>Vadim Tolbatov · https://creativecommons.org/licenses/by-sa/3.0/<br>https://commons.wikimedia.org/wiki/File:Georgian_Fortress_Ananuri.jpg</li><li>George Kennan · Public domain<br>https://commons.wikimedia.org/wiki/File:Passanauri_1870s_%28A%29.jpg</li><li>Андрей Бобровский · https://creativecommons.org/licenses/by/3.0/<br>https://commons.wikimedia.org/wiki/File:%D0%93%D1%83%D0%B4%D0%B0%D1%83%D1%80%D0%B8_-_panoramio_%2848%29.jpg</li><li>Supanut Arunoprayote · https://creativecommons.org/licenses/by/4.0/<br>https://commons.wikimedia.org/wiki/File:Russia%E2%80%93Georgia_Friendship_Monument_09.23.jpg</li><li>Alexxx1979 · https://creativecommons.org/licenses/by-sa/4.0/<br>https://commons.wikimedia.org/wiki/File:Georgian_Military_Road_Krestovy_pass_IMG_8682_1920.jpg</li><li>Gill M L · https://creativecommons.org/licenses/by-sa/2.0/<br>https://commons.wikimedia.org/wiki/File:Georgia_-_Jvari_Overpass_Travertine_Natural_Monument_%2801%29.jpg</li><li>Supanut Arunoprayote · https://creativecommons.org/licenses/by/4.0/<br>https://commons.wikimedia.org/wiki/File:View_of_Stepantsminda_09.23.jpg</li><li>Supanut Arunoprayote · https://creativecommons.org/licenses/by/4.0/<br>https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church_09.23.jpg</li><li>Levan Gokadze · https://creativecommons.org/licenses/by-sa/2.0/<br>https://commons.wikimedia.org/wiki/File:Jinvali%2C_Georgia_%E2%80%94_Zhinvali_Reservoir.jpg</li><li>Levan Gokadze · https://creativecommons.org/licenses/by-sa/2.0/<br>https://commons.wikimedia.org/wiki/File:Khevi%2C_Georgia_%E2%80%94_Gergeti_Trinity_Church.jpg</li></ul></details></main>
-<script src="stops.js"></script><script src="nationwide.js"></script><script src="directions.js"></script><script src="kazbegi-catalog.js"></script><script src="regions.js"></script><script src="geo.js"></script><script src="partners.js"></script><script src="highway.js"></script><script src="progress.js"></script><script src="pilot.js"></script><script src="catalog.js"></script><script src="sync.js"></script></body></html>
+<script src="stops.js"></script><script src="nationwide.js"></script><script src="directions.js"></script><script src="kazbegi-catalog.js"></script><script src="regions.js"></script><script src="geo.js"></script><script src="partners.js"></script><script src="highway.js"></script><script src="progress.js"></script><script src="journey-progress.js"></script><script src="western-data.js"></script><script src="pilot.js"></script><script src="western-journey.js"></script><script src="catalog.js"></script><script src="sync.js"></script></body></html>

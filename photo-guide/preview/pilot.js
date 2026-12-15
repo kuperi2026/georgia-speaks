@@ -28,7 +28,7 @@ function show(n,scroll=false){
 function jump(j){show(j,true);if(!live)choose(anchors[j],false)}
 function showPinOnMap(j){window.openGuideView?.('map');choose(j,true);el('pin').scrollIntoView({block:'nearest'});}
 function selectRoadPlan(id){
- if(id!=='full'&&id!=='mtskheta')return;
+ if(!['full','mtskheta','western'].includes(id)||id==='western'&&!window.WesternJourney)return;
  if(id!==roadPlan){
   roadPlan=id;clearRoad();follow=true;
   center=atRoad(marks[routeEnd()]/2);zoom=id==='mtskheta'?5:1;
@@ -135,7 +135,7 @@ function list(){
  let search=el('query').value.toLowerCase().trim();el('places').replaceChildren();
  let a=items.filter(p=>[p.name,p.mapName,type(p)].join(' ').toLowerCase().includes(search));if(loc)a.sort((a,b)=>gap(loc,a.xy)-gap(loc,b.xy));
  for(let p of a){let b=document.createElement('button');b.className='poi'+(p.ad?' ad':'');b.textContent=(p.ad?ad()+' · ':p.j+1+'. ')+title(p);let sub=document.createElement('span');sub.textContent=type(p)+(loc?' · '+km(gap(loc,p.xy))+tr(' პირდაპირ',' direct',' по прямой'):'');b.append(sub);b.onclick=()=>showPinOnMap(p.j);el('places').append(b)}
- if(loc){let near=items.filter(p=>!p.ad).sort((a,b)=>gap(loc,a.xy)-gap(loc,b.xy))[0];put('nearby',tr('ახლოს · ','Nearby · ','Рядом · ')+title(near)+' · '+km(gap(loc,near.xy))+tr(' პირდაპირ',' direct',' по прямой'))}else put('nearby','');
+ if(loc&&roadPlan!=='western'){let near=items.filter(p=>!p.ad).sort((a,b)=>gap(loc,a.xy)-gap(loc,b.xy))[0];put('nearby',tr('ახლოს · ','Nearby · ','Рядом · ')+title(near)+' · '+km(gap(loc,near.xy))+tr(' პირდაპირ',' direct',' по прямой'))}else put('nearby','');
  if(!a.length)put('places',tr('ვერ მოიძებნა','No matches','Нет результатов'))
 }
 let drag=null;
@@ -147,11 +147,13 @@ el('plus').onclick=()=>{zoom=Math.min(600,zoom*2);draw()};el('minus').onclick=()
 el('prev').onclick=()=>jump(index-1);el('next').onclick=()=>jump(index+1);el('gps').onclick=toggleGPS;
 el('followMe').onclick=()=>{follow=true;if(loc){center=displayM===null?loc:atRoad(displayM);zoom=90;draw()}};
 el('query').oninput=list;
-el('roadPlanBack').onclick=()=>selectRoadPlan('full');
+el('roadPlanBack').onclick=()=>{if(roadPlan==='western')window.openGuideView?.('country');else selectRoadPlan('full')};
 el('roadStoryOpen').onclick=()=>{
  const stop=el('roadStory').dataset.stop;
  if(stop===undefined)return;
- jump(Number(stop));el('full').open=true;el('storyOpen').focus({preventScroll:true});
+ const detail=el('roadStoryDetail');detail.hidden=!detail.hidden;
+ if(!detail.hidden)put('roadStoryDetail',S[Number(stop)].story[lang]||S[Number(stop)].story.en);
+ el('roadStoryOpen').setAttribute('aria-expanded',String(!detail.hidden));driveStory()
 };
 function routeHeading(){
  put('title',routeName());
@@ -160,7 +162,8 @@ function routeHeading(){
  put('mapDataFiles',tr('ამ ვერსიაში ჩაშენებული მონაცემები','Data bundled with this version','Данные в этой версии'));
  put('routeBadge',tr('საცდელი მარშრუტი','Pilot route','Пилотный маршрут'));
  el('roadPlanBack').hidden=roadPlan==='full';
- put('roadPlanBack',tr('თბილისი–ყაზბეგის სრული გზა','Full Tbilisi–Kazbegi route','Полный маршрут Тбилиси — Казбеги'));
+ put('roadPlanBack',roadPlan==='western'?tr('მარშრუტების არჩევა','Choose a route','Выбрать маршрут'):tr('თბილისი–ყაზბეგის სრული გზა','Full Tbilisi–Kazbegi route','Полный маршрут Тбилиси — Казбеги'));
+ if(roadPlan==='western'){put('subtitle',tr('ხონისა და მათხოჯის გავლით · GPS პილოტი','Via Khoni and Matkhoji · GPS pilot','Через Хони и Матходжи · GPS-пилот'));return}
  put('subtitle',(roadPlan==='mtskheta'?tr('2 ფოტოამბავი','2 photo stories','2 фотоистории'):tr('11 ფოტოამბავი','11 photo stories','11 фотоисторий')+' · '+items.filter(p=>!p.ad).length+tr(' ადგილი',' places',' мест'))+' · ≈ '+km(marks[routeEnd()]/1000));
 }
 function render(){

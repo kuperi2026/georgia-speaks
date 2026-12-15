@@ -63,6 +63,14 @@ function nativeRoute(parent,labels){
  const button=add(card,'button',labels.open,'secondary');
  button.type='button';button.onclick=()=>selectRoadPlan('mtskheta')
 }
+function westRoute(parent,labels){
+ const card=add(parent,'div',null,'geo-route geo-gps');
+ add(card,'small',labels.gps,'geo-tag');
+ add(card,'h4',tr('ქუთაისი → მარტვილი','Kutaisi → Martvili','Кутаиси → Мартвили'));
+ add(card,'p',tr('ხონისა და მათხოჯის გავლით. ოკაცე ცალკე გადასახვევია.','Via Khoni and Matkhoji. Okatse is a separate detour.','Через Хони и Матходжи. Окаце — отдельный съезд.'));
+ const button=add(card,'button',labels.open,'secondary');
+ button.type='button';button.onclick=()=>selectRoadPlan('western')
+}
 function render(){
  const lang=E('language').value, i=L[lang]||L.en;
  E('tab-country').textContent=i.nation;
@@ -121,8 +129,14 @@ function render(){
     if(route.stops.length>1){const steps=add(card,'ol');for(const i of route.stops)add(steps,'li',group.places[i].name[lang]);}
    }
    if(group.id==='mtskheta-mtianeti'&&dir.cards.includes(0))nativeRoute(pane,labels);
+   if(group.id==='samegrelo-zemo-svaneti'&&dir.cards.includes(2))westRoute(pane,labels);
    add(pane,'h4',labels.cards,'geo-heading');
    for(const i of dir.cards)infoCard(pane,group.places[i],stories[i],lang,labels);
+  }
+  if(group.id==='imereti'){
+   const pane=add(box,'details',null,'geo-direction');pane.id='dir-imereti-martvili';pane.open=wasOpen.has(pane.id);
+   add(pane,'summary',tr('ქუთაისიდან მარტვილისკენ','From Kutaisi towards Martvili','Из Кутаиси в сторону Мартвили'));
+   add(pane,'h4',labels.routes,'geo-heading');westRoute(pane,labels)
   }
   if(group.id==='tbilisi'){
    const pane=add(box,'details',null,'geo-direction');pane.id='dir-tbilisi-mtskheta-link';pane.open=wasOpen.has(pane.id);

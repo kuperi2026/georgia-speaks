@@ -48,3 +48,15 @@
 
 .geo-route-note{color:#27433a;white-space:pre-line}
 .reference-source{overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+#westernJourney[hidden],#eastMapWrap[hidden],#eastMapTools[hidden],#eastMapCredits[hidden],#eastMapSide[hidden],.journey-story[hidden],.inline-story[hidden]{display:none}
+.inline-story{grid-column:1/-1;white-space:pre-line;margin-top:.4rem}
+#journeyMap{display:block;width:100%;height:auto;background:#edf4ed;border:1px solid #cadacf;border-radius:15px;margin:.65rem 0 .25rem}
+#journeyLine,#journeyDone{fill:none;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+#journeyLine{stroke:#287461}#journeyDone{stroke:#77988f}
+#journeyMarkers circle{fill:#fff;stroke:#214c41;stroke-width:2.4}
+#journeyMarkers text{font-size:12px;font-weight:720;fill:#153d33;paint-order:stroke;stroke:#edf4ed;stroke-width:3px}
+#journeyDot{fill:#2168d8;stroke:white;stroke-width:2.5}
+.journey-story{margin:.55rem 0;padding:.7rem;border:1px solid #bcd1c3;background:#f0f6ef;border-radius:14px;color:#123f36}
+.journey-story h3{margin:.16rem 0 .24rem}.journey-story p{margin:.28rem 0 .6rem;line-height:1.45}
+.journey-story button,.journey-list button{min-height:44px}
+.journey-list summary{font-weight:740;padding:.65rem .2rem;cursor:pointer}
