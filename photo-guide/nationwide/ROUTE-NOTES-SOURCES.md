@@ -39,7 +39,7 @@ These are read-only plans, not checked access or driving instructions. Source li
 
 - kutaisi: [Source 1](https://whc.unesco.org/en/list/710)
 - caves: [Source 1](https://georgia.travel/prometheus-cave), [Source 2](https://georgia.travel/sataplia-cave-and-nature-reserve)
-- okatse: [Source 1](https://georgia.travel/okatse-canyon)
+- okatse: [Georgia Travel](https://georgia.travel/okatse-canyon), [park visitor rules](https://www.nationalparks.ge/ka/site/okatsecanyon/guide), [APA visitor conditions](https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/CanyonofOkatse). The [8 December 2026 weather notice](https://apa.gov.ge/En/Media/InnerNews?newsId=95) was an announced temporary closure, not live status.
 
 ## racha-lechkhumi-kvemo-svaneti
 
