@@ -79,7 +79,11 @@ function driveStory(){
  card.hidden=!preview;
  if(!preview){delete card.dataset.stop;return}
  const {stop,phase,mins:minutes}=preview,s=S[stop],title=s.name[lang],brief=s.brief[lang]||'';
- const intro=brief.match(/^.+?[.!?](?=\s|$)/u)?.[0]||brief;
+ const sentences=brief.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/gu)||[];
+ let intro=sentences[0]?.trim()||brief;
+ // A very short lead such as “Mtskheta is ahead” only repeats the heading.
+ if(intro.length<42&&sentences[1])intro=(intro+' '+sentences[1].trim());
+ if(intro.length>145)intro=intro.slice(0,142).replace(/\s+\S*$/u,'')+'…';
  const label=phase==='here'?tr('ამ ნიშნულთან ხარ','At this landmark','Вы у этой отметки'):phase==='near'?tr('უახლოვდები','Approaching','Вы приближаетесь'):tr('წინ · ≈ ','Ahead · ≈ ','Впереди · ≈ ')+min(minutes);
  const set=(id,value)=>{if(el(id).textContent!==value)put(id,value)};
  card.dataset.stop=String(stop);
