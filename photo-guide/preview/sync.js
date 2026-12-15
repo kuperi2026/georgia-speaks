@@ -24,7 +24,15 @@
   }
   for(const patch of data.regions){
    if(!key(patch.index)||!regions[patch.index])continue;
-   let r=regions[patch.index];if(txt(patch.title))r.title=patch.title;if(txt(patch.en))r.story.en=patch.en;attach(r,patch,data)
+   let r=regions[patch.index];
+   if(txt(patch.title))r.title=patch.title;
+   for(const k of ['ka','en','ru']){
+    // An optional article preserves the original in the split catalog.
+    // Older APKs read the legacy field instead.
+    const body=patch.article?.[k]??patch[k];
+    if(txt(body))r.story[k]=body;
+   }
+   attach(r,patch,data)
   }
   let pins=catalog.flatMap(g=>g.places),points=coords.map(a=>a.slice());
   for(const patch of data.places){

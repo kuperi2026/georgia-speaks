@@ -45,3 +45,6 @@
 #shortRouteInfo{margin-top:.55rem}#shortRouteInfo[hidden]{display:none}
 #shortRouteInfo > summary{font-weight:740;cursor:pointer}#shortRouteInfo h3{font-size:.9rem;margin:.65rem .1rem .25rem}
 #shortRouteInfo button{width:100%;text-align:start;display:block}
+
+.geo-route-note{color:#27433a;white-space:pre-line}
+.reference-source{overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}

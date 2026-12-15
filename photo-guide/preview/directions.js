@@ -48,7 +48,7 @@ defaults.tbilisi.find(x=>x.id==='old-town').routes[0].name=localized('მეტ�
 
 let current=defaults;
 const idOk=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]{0,32}$/.test(s);
-const labelsOk=n=>n&&['ka','en','ru'].every(k=>typeof n[k]==='string'&&n[k].trim().length&&n[k].length<=160);
+const labelsOk=(n,max=160)=>n&&['ka','en','ru'].every(k=>typeof n[k]==='string'&&n[k].trim().length&&n[k].length<=max);
 const labelCopy=n=>localized(n.ka,n.en,n.ru);
 function indicesOk(list,size,allowed=null){
  return Array.isArray(list)&&list.length>0&&list.length<=size&&new Set(list).size===list.length&&list.every(i=>Number.isInteger(i)&&i>=0&&i<size&&(!allowed||allowed.includes(i)));
@@ -68,11 +68,11 @@ function applyDirectory(input){
    names.add(d.id);all.push(...d.cards);
    const routes=new Set();
    return d.routes.every(r=>{
-    if(!r||!idOk(r.id)||routes.has(r.id)||!labelsOk(r.name)||!indicesOk(r.stops,size,d.cards))return false;
+    if(!r||!idOk(r.id)||routes.has(r.id)||!labelsOk(r.name)||(r.note!==undefined&&!labelsOk(r.note,800))||!indicesOk(r.stops,size,d.cards))return false;
     routes.add(r.id);return true
    })
   })||all.length!==size||new Set(all).size!==size)continue;
-  current[g.id]=list.map(d=>({id:d.id,name:labelCopy(d.name),cards:d.cards.slice(),routes:d.routes.map(r=>({id:r.id,name:labelCopy(r.name),stops:r.stops.slice()}))}));
+  current[g.id]=list.map(d=>({id:d.id,name:labelCopy(d.name),cards:d.cards.slice(),routes:d.routes.map(r=>({id:r.id,name:labelCopy(r.name),stops:r.stops.slice(),note:r.note?labelCopy(r.note):null}))}));
  }
 }
 window.guideDirectory={apply:applyDirectory,forRegion:id=>current[id]||[]};

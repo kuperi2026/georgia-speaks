@@ -105,7 +105,10 @@ function render(){
   add(box,'summary',group.name[lang]);add(box,'p',group.intro[lang],'small');
   const stories=group.places.map(()=>REG[reg++]);
   const dirs=window.guideDirectory.forRegion(group.id);
-  if(!dirs.length)continue;
+  if(!dirs.length){
+   if(group.source)add(box,'code',group.source,'reference-source');
+   continue
+  }
   add(box,'h3',labels.directions,'geo-heading');
   for(const dir of dirs){
    const pane=add(box,'details',null,'geo-direction');pane.id='dir-'+group.id+'-'+dir.id;pane.open=wasOpen.has(pane.id);
@@ -114,6 +117,7 @@ function render(){
    for(const route of dir.routes){
     const card=add(pane,'div',null,'geo-route');
     add(card,'small',labels.planned,'geo-tag');add(card,'h5',route.name[lang]);
+    if(route.note?.[lang])add(card,'p',route.note[lang],'geo-route-note');
     if(route.stops.length>1){const steps=add(card,'ol');for(const i of route.stops)add(steps,'li',group.places[i].name[lang]);}
    }
    if(group.id==='mtskheta-mtianeti'&&dir.cards.includes(0))nativeRoute(pane,labels);

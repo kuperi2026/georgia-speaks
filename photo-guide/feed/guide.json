@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 7,
+  "revision": 8,
   "photos": [
     "ae9e0fde3813bc42b36123df3471c637a218d3fca4952b5e4b0831b69d442d94",
     "e9985dcba7a2bba0ec6e9f66b7a96e1c9b99d5a61f7b9ca2862cd9bbbe4e755e",
@@ -96,59 +96,44 @@
     {
       "index": 0,
       "title": "Route plan: Old Tbilisi on foot",
-      "en": "Start at Metekhi and cross toward Abanotubani. Look up at Narikala from the bath district; do not rely on entering the fortress during restoration. Treat the ridge as an optional viewpoint and follow signs on site. The Botanical Garden is a separate stop via Botanikuri Street; check entry before heading up. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths."
+      "en": "ძველი ქალაქი\nმეტეხიდან ხიდით გადადი აბანოთუბანში და ნარიყალას ქვემოდან შეხედე. აბანოების აგურის გუმბათები ქუჩის დონეზე ჩანს.\n\nOld Town\nCross Metekhi Bridge to Abanotubani and look up at Narikala. The baths’ brick domes are visible from the street.\n\nStart at Metekhi and cross toward Abanotubani. Look up at Narikala from the bath district; do not rely on entering the fortress during restoration. Treat the ridge as an optional viewpoint and follow signs on site. The Botanical Garden is a separate stop via Botanikuri Street; check entry before heading up. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths.",
+      "article": {
+        "en": "Start at Metekhi and cross toward Abanotubani. Look up at Narikala from the bath district; do not rely on entering the fortress during restoration. Treat the ridge as an optional viewpoint and follow signs on site. The Botanical Garden is a separate stop via Botanikuri Street; check entry before heading up. This is a city walk, not an automatic GPS tour.\n\nAt this stop: Imagine arriving with a bundle of clean clothes under your arm. The brick domes in the street are the roofs of bath rooms. Down below, naturally warm water runs into pools. The sharp smell of sulfur is often the first sign that you have reached the baths."
+      }
+    },
+    {
+      "index": 2,
+      "title": "Behind the ridge",
+      "article": {
+        "en": "The old city seems to end at the fortress. Just beyond it a different landscape opens up. A stream cuts a deep channel through the botanical garden. Listen for the water and notice how the air changes as the path passes from sun into shade."
+      },
+      "en": "სოლოლაკი და ბოტანიკური ბაღი\nსოლოლაკის ქუჩებში გაისეირნე. თუ ბაღი ღიაა, ბოტანიკურის ქუჩიდან შედი და ნიშნებს ჩანჩქერისკენ გაჰყევი.\n\nSololaki and Botanical Garden\nWalk through Sololaki. If the Botanical Garden is open, use the Botanikuri Street entrance and follow signs for the waterfall.\n\nThe old city seems to end at the fortress. Just beyond it a different landscape opens up. A stream cuts a deep channel through the botanical garden. Listen for the water and notice how the air changes as the path passes from sun into shade."
     },
     {
       "index": 3,
       "title": "Svetitskhoveli in two views · Mtskheta route plan",
-      "en": "Archive view: In this photograph, published in 1900, look for the fan-shaped carving above the tall opening. Then find the 2014 wide view on the Svetitskhoveli map pin. Which picture would you use to sketch the roof and dome? Which helps you see what the stonecarver did? The first shows a detail; the second shows how the building fits together. These are different viewpoints, not an aligned before-and-after. Today’s cathedral dates to the eleventh century and stands on the site of earlier churches.\n\nMtskheta route plan: At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows.",
+      "en": "მცხეთა და ჯვარი\nჯერ სვეტიცხოველი ნახე, შემდეგ ცალკე ასასვლელით ჯვარზე ადი. ზემოდან მტკვრისა და არაგვის შესართავს დაინახავ.\n\nMtskheta and Jvari\nVisit Svetitskhoveli first, then take the separate uphill road to Jvari. From above, look for the meeting of the Mtkvari and Aragvi rivers.\n\nArchive view: In this photograph, published in 1900, look for the fan-shaped carving above the tall opening. Then find the 2014 wide view on the Svetitskhoveli map pin. Which picture would you use to sketch the roof and dome? Which helps you see what the stonecarver did? The first shows a detail; the second shows how the building fits together. These are different viewpoints, not an aligned before-and-after. Today’s cathedral dates to the eleventh century and stands on the site of earlier churches.\n\nMtskheta route plan: At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows.",
       "photo": "400b22892d45152d9cb99d622bf963e5d16b7ea429aed239e34f55cc0bc76583",
-      "credit": "Dimitri Ermakov · published in A. Natroev, 1900 · Public Domain Mark 1.0 · https://creativecommons.org/publicdomain/mark/1.0/ · https://commons.wikimedia.org/wiki/File:Ermakov._Church_of_Mtskheta.jpg"
+      "credit": "Dimitri Ermakov · published in A. Natroev, 1900 · Public Domain Mark 1.0 · https://creativecommons.org/publicdomain/mark/1.0/ · https://commons.wikimedia.org/wiki/File:Ermakov._Church_of_Mtskheta.jpg",
+      "article": {
+        "en": "Archive view: In this photograph, published in 1900, look for the fan-shaped carving above the tall opening. Then find the 2014 wide view on the Svetitskhoveli map pin. Which picture would you use to sketch the roof and dome? Which helps you see what the stonecarver did? The first shows a detail; the second shows how the building fits together. These are different viewpoints, not an aligned before-and-after. Today’s cathedral dates to the eleventh century and stands on the site of earlier churches.\n\nMtskheta route plan: At Mtskheta, visit Svetitskhoveli and Samtavro on foot, with Jvari as a separate stop. For the northbound pilot, follow the Tbilisi–Kazbegi tab through Ananuri and Stepantsminda. Check road conditions before leaving. The road ETA does not include traffic or stops.\n\nAt this stop: The cathedral takes its name from a living pillar. In Georgian Christian tradition a cedar grew above a sacred robe. A pillar cut from the tree rose into the air. Look from the tall cathedral down to the small carved details around its windows."
+      }
+    },
+    {
+      "index": 5,
+      "title": "Reading the walls",
+      "article": {
+        "en": "From across the water, the towers seem to stand on a single line. Look closer and the courtyards separate. A high square tower rises beside the churches. On the church wall itself, look for a carved cross with curling vines spreading around it."
+      },
+      "en": "საქართველოს სამხედრო გზა\nანანური გზად მოინახულე, შემდეგ სტეფანწმინდაში ჩადი და სამებაზე ცალკე ადი. ანანურის გალავნიდან ჟინვალის წყალსაცავს გადახედე.\n\nGeorgian Military Highway\nStop at Ananuri en route to Stepantsminda, then make a separate ascent to Gergeti. Look out over Zhinvali Reservoir from the fortress.\n\nFrom across the water, the towers seem to stand on a single line. Look closer and the courtyards separate. A high square tower rises beside the churches. On the church wall itself, look for a carved cross with curling vines spreading around it."
     },
     {
       "index": 8,
       "title": "Route plan: Three outings in Kakheti",
-      "en": "Start with Telavi and Alaverdi on one outing. Walk the old streets of Sighnaghi separately, then keep a different day for Lagodekhi and check with the park which trails are open. These are planning cards, not GPS tours.\n\nAt this stop: In the centre of the city there is an old plane tree with an enormous trunk. Its bark breaks into patches of grey and cream. Nearby the walls of a royal residence recall the years when kings ruled this part of eastern Georgia."
-    },
-    {
-      "index": 12,
-      "title": "Route plan: Gori and the rock-cut city",
-      "en": "Pair Gori with a visit to Uplistsikhe. Keep the Ateni Valley as a separate branch so you have time for the church and landscape. This is not an active GPS route.\n\nAt this stop: The fortress stands on a rocky hill with streets wrapped around its base. The town gave its name to a very different chapter of history as the birthplace of Joseph Stalin. A visit to the museum raises a question. Whose experiences are missing from the display?"
-    },
-    {
-      "index": 15,
-      "title": "Route plan: Bolnisi and Dmanisi",
-      "en": "Pair Bolnisi Sioni and the Dmanisi Museum-Reserve for a heritage outing. Keep Tsalka Canyon and Algeti as separate nature visits; confirm access before setting out.\n\nAt this stop: Some of the earliest surviving examples of Georgian writing in Georgia come from this basilica. Imagine tracing a single letter with your eyes. Each curve had to be planned before the chisel touched the stone. The script looks quite different from modern street signs."
-    },
-    {
-      "index": 19,
-      "title": "Route plan: From the Borjomi valley to Vardzia",
-      "en": "Plan Borjomi, Akhaltsikhe Castle and Vardzia as a sequence, allowing enough time at each stop. Make Lake Paravani a separate highland outing and check seasonal access before departure.\n\nAt this stop: Look for the shape of this valley on a bottle of mineral water. Long before the name travelled abroad on labels, people came here to drink from the springs. The park grew around a simple ritual, walking up to a source with a cup."
-    },
-    {
-      "index": 23,
-      "title": "Route plan: Kutaisi, Gelati and the caves",
-      "en": "Start with Kutaisi and Gelati. Choose Sataplia or the Tskaltubo area and Prometheus Cave for a nature outing; keep Okatse as a separate option. Check site hours and access.\n\nAt this stop: At the White Bridge, listen for the river rushing over pale rocks. The river runs through the middle of city life. Follow it with your eyes from the balconies over the banks to the bridges where people cross on their way to the market."
-    },
-    {
-      "index": 28,
-      "title": "Route plan: Shaori, Nikortsminda and Ambrolauri",
-      "en": "Group the reservoir, the cathedral and Ambrolauri together. Treat Tsageri and Lentekhi as independent outings rather than quick detours; check mountain-road conditions.\n\nAt this stop: The water here is a reservoir. Along the shore, wooded slopes curve around small inlets. On a still morning the reflected trees appear to extend far below the surface. One ripple is enough to make the whole second forest disappear."
-    },
-    {
-      "index": 33,
-      "title": "Route plan: Two separate trips: Samegrelo and Svaneti",
-      "en": "For Samegrelo, plan Zugdidi, Nokalakevi and Martvili. Plan Mestia and Ushguli as a separate mountain trip and confirm seasonal roads before travelling.\n\nAt this stop: Imagine arriving at the home of the princes of Samegrelo. Beyond the formal rooms of the palace there was a garden filled with plants brought from distant places. The collection continued outside, with living trees in place of objects in glass cases."
-    },
-    {
-      "index": 38,
-      "title": "Route plan: From Ozurgeti to the coast",
-      "en": "Pair Ozurgeti and Shemokmedi; finish at Ureki if it suits your pace. Bakhmaro is a separate mountain outing, subject to seasonal road conditions.\n\nAt this stop: Think of a cup of Georgian tea. Before the leaves reached a pot they grew on the humid hills of western Georgia. Around this town the history of tea is also a history of people picking, sorting and drying a very delicate crop."
-    },
-    {
-      "index": 42,
-      "title": "Route plan: Old Batumi, Gonio and the green hills",
-      "en": "Walk through Old Batumi, then visit Gonio separately. Plan Mtirala and Makhuntseti as individual nature outings and check weather, paths and access first.\n\nAt this stop: A few streets back from the sea, look up at the balconies and the varied shapes of the windows. The port brought merchants and builders from many places. The city grew around the movement of goods, people and ideas across the Black Sea."
+      "en": "თელავი და ალავერდი\nთელავის ცენტრში ბატონის ციხე ნახე, შემდეგ ალავერდში გაემგზავრე. თელავის ციხის გალავანში ძველი სამეფო სასახლე დგას.\n\nTelavi and Alaverdi\nStart at Batonis Tsikhe in central Telavi, then drive to Alaverdi. Inside the fortress walls, look for the former royal palace.\n\nStart with Telavi and Alaverdi on one outing. Walk the old streets of Sighnaghi separately, then keep a different day for Lagodekhi and check with the park which trails are open. These are planning cards, not GPS tours.\n\nAt this stop: In the centre of the city there is an old plane tree with an enormous trunk. Its bark breaks into patches of grey and cream. Nearby the walls of a royal residence recall the years when kings ruled this part of eastern Georgia.",
+      "article": {
+        "en": "Start with Telavi and Alaverdi on one outing. Walk the old streets of Sighnaghi separately, then keep a different day for Lagodekhi and check with the park which trails are open. These are planning cards, not GPS tours.\n\nAt this stop: In the centre of the city there is an old plane tree with an enormous trunk. Its bark breaks into patches of grey and cream. Nearby the walls of a royal residence recall the years when kings ruled this part of eastern Georgia."
+      }
     },
     {
       "index": 9,
@@ -158,14 +143,1130 @@
     {
       "index": 10,
       "title": "Sighnaghi: read the skyline from the wall",
-      "en": "Start by picking a tower you can see from town. Follow the visible line of the old wall with your eyes, then turn toward the open Alazani Valley. In a photo, the towers and the rooftops can look almost level, but a walk along the ridge makes the slope clearer. For younger explorers: would you put the lookout towers on the ridge or on the valley floor?"
+      "en": "სიღნაღი და ალაზნის ხედები\nსიღნაღის ცენტრიდან ფეხით მიდი გალავანთან. თუ ხილვადობა კარგია, კოშკებთან ალაზნის ველი გადაშლილი ჩანს.\n\nSighnaghi and Alazani views\nWalk from central Sighnaghi to the town walls. In clear weather, look out across the Alazani Valley from near the towers.\n\nStart by picking a tower you can see from town. Follow the visible line of the old wall with your eyes, then turn toward the open Alazani Valley. In a photo, the towers and the rooftops can look almost level, but a walk along the ridge makes the slope clearer. For younger explorers: would you put the lookout towers on the ridge or on the valley floor?",
+      "article": {
+        "en": "Start by picking a tower you can see from town. Follow the visible line of the old wall with your eyes, then turn toward the open Alazani Valley. In a photo, the towers and the rooftops can look almost level, but a walk along the ridge makes the slope clearer. For younger explorers: would you put the lookout towers on the ridge or on the valley floor?"
+      }
     },
     {
       "index": 11,
       "title": "ლაგოდეხი: 600 მ ბუნების ბილიკი · Lagodekhi nature walk",
       "en": "ლაგოდეხი ოჯახთან ერთად. დაიწყე ვიზიტორთა ცენტრიდან (ვაშლოვანის ქ. 197). მის გვერდით 600-მეტრიანი შემეცნებითი ბილიკია. ადგილზე ჰკითხე რეინჯერს, ღიაა თუ არა ბილიკი და როგორია საფარი.\n\nწასაკითხი ამბავი: სანამ ბილიკზე გახვალ, ფოტოს დააკვირდი. რომელს ამჩნევ პირველად, შვლის ყურებს თუ ბეწვის ლაქებს? ტყეში ზოგჯერ ჯერ ფოთლების შრიალს გაიგონებ და მერე დაინახავ, რამ გაამოძრავა. ცოტა ხნით გაჩუმდი და მოუსმინე. ცხოველს ნუ მიუახლოვდები. ნინოსხევის ჩანჩქერი გურგენიანიდან იწყება; ეს ცალკე, უფრო გრძელი ლაშქრობაა.\n\nLagodekhi with children. Start at the visitor centre (197 Vashlovani Street). The 600 m Nature Interpretation Path begins beside it. Ask a ranger about current trail conditions and the surface before setting out.\n\nRead aloud: Which do you notice first in the photo, the roe deer’s ears or the spots on its coat? Pause on the marked path and see how many different sounds you can pick out. Keep your distance from wildlife. Ninoskhevi waterfall starts at Gurgeniani; it is a separate, longer hike, not an extension of this walk.",
       "photo": "5c47c59e10f55acf70789915ef5052066efe9d21d8d745126933de11bae33a36",
-      "credit": "Vacheraindeli · 7 August 2015 · resized to 960 px · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://commons.wikimedia.org/wiki/Special:PermanentLink/1279785077"
+      "credit": "Vacheraindeli · 7 August 2015 · resized to 960 px · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://commons.wikimedia.org/wiki/Special:PermanentLink/1279785077",
+      "article": {
+        "en": "ლაგოდეხი ოჯახთან ერთად. დაიწყე ვიზიტორთა ცენტრიდან (ვაშლოვანის ქ. 197). მის გვერდით 600-მეტრიანი შემეცნებითი ბილიკია. ადგილზე ჰკითხე რეინჯერს, ღიაა თუ არა ბილიკი და როგორია საფარი.\n\nწასაკითხი ამბავი: სანამ ბილიკზე გახვალ, ფოტოს დააკვირდი. რომელს ამჩნევ პირველად, შვლის ყურებს თუ ბეწვის ლაქებს? ტყეში ზოგჯერ ჯერ ფოთლების შრიალს გაიგონებ და მერე დაინახავ, რამ გაამოძრავა. ცოტა ხნით გაჩუმდი და მოუსმინე. ცხოველს ნუ მიუახლოვდები. ნინოსხევის ჩანჩქერი გურგენიანიდან იწყება; ეს ცალკე, უფრო გრძელი ლაშქრობაა.\n\nLagodekhi with children. Start at the visitor centre (197 Vashlovani Street). The 600 m Nature Interpretation Path begins beside it. Ask a ranger about current trail conditions and the surface before setting out.\n\nRead aloud: Which do you notice first in the photo, the roe deer’s ears or the spots on its coat? Pause on the marked path and see how many different sounds you can pick out. Keep your distance from wildlife. Ninoskhevi waterfall starts at Gurgeniani; it is a separate, longer hike, not an extension of this walk."
+      }
+    },
+    {
+      "index": 12,
+      "title": "Route plan: Gori and the rock-cut city",
+      "en": "გორი და უფლისციხე\nგორის ციხით დაიწყე, შემდეგ უფლისციხეს ცალკე ესტუმრე. კლდეში ნაკვეთ ქალაქში დარბაზები და გასასვლელები მოძებნე.\n\nGori and Uplistsikhe\nStart at Gori Fortress, then make a separate stop at Uplistsikhe. Look for halls and passages cut directly into the rock.\n\nPair Gori with a visit to Uplistsikhe. Keep the Ateni Valley as a separate branch so you have time for the church and landscape. This is not an active GPS route.\n\nAt this stop: The fortress stands on a rocky hill with streets wrapped around its base. The town gave its name to a very different chapter of history as the birthplace of Joseph Stalin. A visit to the museum raises a question. Whose experiences are missing from the display?",
+      "article": {
+        "en": "Pair Gori with a visit to Uplistsikhe. Keep the Ateni Valley as a separate branch so you have time for the church and landscape. This is not an active GPS route.\n\nAt this stop: The fortress stands on a rocky hill with streets wrapped around its base. The town gave its name to a very different chapter of history as the birthplace of Joseph Stalin. A visit to the museum raises a question. Whose experiences are missing from the display?"
+      }
+    },
+    {
+      "index": 14,
+      "title": "A wall full of voices",
+      "article": {
+        "en": "The church stands in a narrow valley above the river. Its walls have served as a writing surface over many centuries. Look for lines of Georgian letters. Inscriptions like these allow us to hear individual voices from the long history of a building."
+      },
+      "en": "ატენის ხეობა\nგორიდან ატენის ხეობაში გაემგზავრე და სიონთან გაჩერდი. თუ ტაძარი ღიაა, შიგნით ძველ ფრესკებს დააკვირდი.\n\nAteni Valley\nTake the Ateni Valley road from Gori and stop at Sioni. If the church is open, look for its historic frescoes.\n\nThe church stands in a narrow valley above the river. Its walls have served as a writing surface over many centuries. Look for lines of Georgian letters. Inscriptions like these allow us to hear individual voices from the long history of a building."
+    },
+    {
+      "index": 15,
+      "title": "Route plan: Bolnisi and Dmanisi",
+      "en": "ბოლნისი და დმანისი\nბოლნისის სიონით დაიწყე, შემდეგ დმანისის მუზეუმ-ნაკრძალს ეწვიე. სიონის კედლებზე ხარის თავის რელიეფი მოძებნე.\n\nBolnisi and Dmanisi\nVisit Bolnisi Sioni first, then continue to Dmanisi Museum-Reserve. On the cathedral walls, look for the carved head of a bull.\n\nPair Bolnisi Sioni and the Dmanisi Museum-Reserve for a heritage outing. Keep Tsalka Canyon and Algeti as separate nature visits; confirm access before setting out.\n\nAt this stop: Some of the earliest surviving examples of Georgian writing in Georgia come from this basilica. Imagine tracing a single letter with your eyes. Each curve had to be planned before the chisel touched the stone. The script looks quite different from modern street signs.",
+      "article": {
+        "en": "Pair Bolnisi Sioni and the Dmanisi Museum-Reserve for a heritage outing. Keep Tsalka Canyon and Algeti as separate nature visits; confirm access before setting out.\n\nAt this stop: Some of the earliest surviving examples of Georgian writing in Georgia come from this basilica. Imagine tracing a single letter with your eyes. Each curve had to be planned before the chisel touched the stone. The script looks quite different from modern street signs."
+      }
+    },
+    {
+      "index": 17,
+      "title": "The river below",
+      "article": {
+        "en": "The striking thing about a canyon is the difference in scale. Your eyes take in the gap between the cliffs in an instant. The river below has worked on the rock over an immense stretch of time. Listen for its sound coming up from the gorge."
+      },
+      "en": "წალკის კანიონი\nდაშბაშიდან კანიონს ცალკე ეწვიე და ბილიკის გახსნილობა წინასწარ გადაამოწმე. დაშვებულ ბილიკზე კლდის კედლებიდან ჩამომავალ წყალს დააკვირდი.\n\nTsalka Canyon\nPlan a separate visit to the canyon from Dashbashi and check trail access first. On the open trail, look for waterfalls spilling down the rock walls.\n\nThe striking thing about a canyon is the difference in scale. Your eyes take in the gap between the cliffs in an instant. The river below has worked on the rock over an immense stretch of time. Listen for its sound coming up from the gorge."
+    },
+    {
+      "index": 18,
+      "title": "Where forests meet",
+      "article": {
+        "en": "In the hills around Manglisi, dark conifers grow beside broad leaved trees. In autumn the difference becomes easy to see. Patches of evergreen stand out among the changing colours. The forest follows the folds of the upper river valley."
+      },
+      "en": "მანგლისი და ალგეთი\nმანგლისში ალგეთის პარკის ვიზიტორთა ცენტრიდან დაიწყე და ღია ბილიკი აირჩიე. ტყეში ნაძვისა და სოჭის გარჩევა სცადე.\n\nManglisi and Algeti\nStart at Algeti’s visitor centre in Manglisi and choose an open trail. In the forest, try telling spruce from fir.\n\nIn the hills around Manglisi, dark conifers grow beside broad leaved trees. In autumn the difference becomes easy to see. Patches of evergreen stand out among the changing colours. The forest follows the folds of the upper river valley."
+    },
+    {
+      "index": 19,
+      "title": "Route plan: From the Borjomi valley to Vardzia",
+      "en": "ბორჯომის ხეობა\nბორჯომის ცენტრალურ პარკში ბორჯომულას ნაპირს გაუყევი და მინერალური წყლის პავილიონთან შეჩერდი. თუ წყლის გასინჯვა გინდა, აქ წყაროდან მოდინებულს დააგემოვნებ.\n\nBorjomi Valley\nFollow the Borjomula through Borjomi Central Park to the mineral-water pavilion. If you want to try Borjomi water, this is where you can taste it straight from the spring.\n\nPlan Borjomi, Akhaltsikhe Castle and Vardzia as a sequence, allowing enough time at each stop. Make Lake Paravani a separate highland outing and check seasonal access before departure.\n\nAt this stop: Look for the shape of this valley on a bottle of mineral water. Long before the name travelled abroad on labels, people came here to drink from the springs. The park grew around a simple ritual, walking up to a source with a cup.",
+      "article": {
+        "en": "Plan Borjomi, Akhaltsikhe Castle and Vardzia as a sequence, allowing enough time at each stop. Make Lake Paravani a separate highland outing and check seasonal access before departure.\n\nAt this stop: Look for the shape of this valley on a bottle of mineral water. Long before the name travelled abroad on labels, people came here to drink from the springs. The park grew around a simple ritual, walking up to a source with a cup."
+      }
+    },
+    {
+      "index": 20,
+      "title": "A skyline inside the walls",
+      "article": {
+        "en": "Try reading the skyline from left to right. Towers, walls and a rounded dome share this hill above town. The complex has been extensively restored. Its mixture of forms recalls the different communities and rulers who shaped this part of southern Georgia."
+      },
+      "en": "ახალციხე და ვარძია\nახალციხის ციხის შემდეგ ვარძიის კლდეში ნაკვეთ მონასტერს ეწვიე. თუ ღვთისმშობლის მიძინების ტაძარი ღიაა, ფრესკებზე გიორგი III და თამარ მეფე მოძებნე.\n\nAkhaltsikhe and Vardzia\nVisit Akhaltsikhe Castle first, then the rock-cut monastery at Vardzia. If the Church of the Dormition is open, look for the fresco portraits of Giorgi III and Queen Tamar.\n\nTry reading the skyline from left to right. Towers, walls and a rounded dome share this hill above town. The complex has been extensively restored. Its mixture of forms recalls the different communities and rulers who shaped this part of southern Georgia."
+    },
+    {
+      "index": 22,
+      "title": "A wide sky",
+      "article": {
+        "en": "After the narrow valleys, the high plateau feels almost like a different country. Here the eye can travel a long way over water before reaching a mountain. Watch a cloud shadow move across the lake. It gives the wind a visible shape."
+      },
+      "en": "ჯავახეთის ტბები\nჯავახეთის ზეგანზე ფარავნის ტბასთან გაჩერდი და ნაპირს გადახედე. ეს ფართობით საქართველოს უდიდესი ტბაა; გაიხედე წყლის მიღმა, შორეული მთებისკენ.\n\nLakes of Javakheti\nMake Lake Paravani your stop on the Javakheti Plateau. It is Georgia’s largest lake by surface area; look across the open water to the mountains beyond.\n\nAfter the narrow valleys, the high plateau feels almost like a different country. Here the eye can travel a long way over water before reaching a mountain. Watch a cloud shadow move across the lake. It gives the wind a visible shape."
+    },
+    {
+      "index": 23,
+      "title": "Route plan: Kutaisi, Gelati and the caves",
+      "en": "ქუთაისი და გელათი\nქუთაისის ცენტრიდან გელათის მონასტერში გაემგზავრე. თუ მთავარ ტაძარში შესვლა შესაძლებელია, საკურთხევლის თავზე შუა საუკუნეების მოზაიკას დააკვირდი.\n\nKutaisi and Gelati\nExplore central Kutaisi, then head to Gelati Monastery. If the main church is open to visitors, look for the medieval mosaic above the altar.\n\nStart with Kutaisi and Gelati. Choose Sataplia or the Tskaltubo area and Prometheus Cave for a nature outing; keep Okatse as a separate option. Check site hours and access.\n\nAt this stop: At the White Bridge, listen for the river rushing over pale rocks. The river runs through the middle of city life. Follow it with your eyes from the balconies over the banks to the bridges where people cross on their way to the market.",
+      "article": {
+        "en": "Start with Kutaisi and Gelati. Choose Sataplia or the Tskaltubo area and Prometheus Cave for a nature outing; keep Okatse as a separate option. Check site hours and access.\n\nAt this stop: At the White Bridge, listen for the river rushing over pale rocks. The river runs through the middle of city life. Follow it with your eyes from the balconies over the banks to the bridges where people cross on their way to the market."
+      }
+    },
+    {
+      "index": 25,
+      "title": "A drop at a time",
+      "article": {
+        "en": "A drop of water reaches the ceiling of a cave and leaves a little mineral behind. Another drop falls and adds to a mound on the floor. Over time the two shapes can grow towards one another and meet in a single column."
+      },
+      "en": "წყალტუბოს მიდამოები\nწყალტუბოს მიდამოებში ჯერ პრომეთეს მღვიმე ნახე, შემდეგ სათაფლიის ნაკრძალში გადადი. სათაფლიაში მღვიმის გარდა კლდეზე შემორჩენილ დინოზავრის ნაკვალევსაც დააკვირდი.\n\nAround Tskaltubo\nVisit Prometheus Cave near Tskaltubo, then continue to Sataplia Nature Reserve. At Sataplia, look for the dinosaur footprints preserved in rock as well as the cave itself.\n\nA drop of water reaches the ceiling of a cave and leaves a little mineral behind. Another drop falls and adds to a mound on the floor. Over time the two shapes can grow towards one another and meet in a single column."
+    },
+    {
+      "index": 27,
+      "title": "A view into the treetops",
+      "article": {
+        "en": "From above the gorge the forest looks like a continuous green surface. Look for a break between the crowns of the trees. The gap reveals how far the rock drops towards the water below. The river is often easier to hear than to see."
+      },
+      "en": "ოკაცეს ხეობა\nოკაცესთვის ზედა გორდის ვიზიტორთა ცენტრიდან დაიწყე და ბილიკის მდგომარეობა ადგილზე გადაამოწმე. თუ დაკიდებული ბილიკი ღიაა, იქიდან მდინარის მიხვეულ-მოხვეულ კალაპოტს ზემოდან დაინახავ.\n\nOkatse Valley\nStart at the visitor centre in Zeda Gordi and check trail conditions before heading into Okatse Canyon. If the suspended walkway is open, look down for the river winding through the gorge.\n\nFrom above the gorge the forest looks like a continuous green surface. Look for a break between the crowns of the trees. The gap reveals how far the rock drops towards the water below. The river is often easier to hear than to see."
+    },
+    {
+      "index": 28,
+      "title": "Route plan: Shaori, Nikortsminda and Ambrolauri",
+      "en": "შაორი და ქვემო რაჭა\nშაორის წყალსაცავიდან ნიკორწმინდის გავლით ამბროლაურისკენ განაგრძე გზა. ნიკორწმინდის ტაძრის ფასადზე ქვის რელიეფებს დააკვირდი.\n\nShaori and Lower Racha\nGo from Shaori Reservoir to Ambrolauri by way of Nikortsminda. At Nikortsminda Cathedral, pause to look at the carved reliefs on the stone façade.\n\nGroup the reservoir, the cathedral and Ambrolauri together. Treat Tsageri and Lentekhi as independent outings rather than quick detours; check mountain-road conditions.\n\nAt this stop: The water here is a reservoir. Along the shore, wooded slopes curve around small inlets. On a still morning the reflected trees appear to extend far below the surface. One ripple is enough to make the whole second forest disappear.",
+      "article": {
+        "en": "Group the reservoir, the cathedral and Ambrolauri together. Treat Tsageri and Lentekhi as independent outings rather than quick detours; check mountain-road conditions.\n\nAt this stop: The water here is a reservoir. Along the shore, wooded slopes curve around small inlets. On a still morning the reflected trees appear to extend far below the surface. One ripple is enough to make the whole second forest disappear."
+      }
+    },
+    {
+      "index": 31,
+      "title": "A town beside the gorge",
+      "article": {
+        "en": "The river through this town is the Tskhenistsqali. Its Georgian name brings together the words for horse and water. Listen for that name again farther up the valley. It connects this small town in Lechkhumi with the mountains of Lower Svaneti."
+      },
+      "en": "ლეჩხუმი\nლეჩხუმის გასვლა ცაგერიდან დაგეგმე; თუ ბილიკის პირობები ხელს გიწყობს, საირმის სვეტებსაც მოინახულებ. რელიეფზე კლდის წაგრძელებული სვეტების მწკრივი მოძებნე.\n\nLechkhumi\nUse Tsageri as your base for Lechkhumi, with an optional walk to the Sairme Pillars if conditions allow. Look for the row of narrow rock columns along the slope.\n\nThe river through this town is the Tskhenistsqali. Its Georgian name brings together the words for horse and water. Listen for that name again farther up the valley. It connects this small town in Lechkhumi with the mountains of Lower Svaneti."
+    },
+    {
+      "index": 32,
+      "title": "Lower Svaneti",
+      "article": {
+        "en": "The word lower can be misleading. This is still mountain country. Look at the narrow strip of land available for houses beside the river. The steep slopes on either side explain why so much of the settlement follows the valley floor."
+      },
+      "en": "ქვემო სვანეთი\nქვემო სვანეთის გასვლა ლენტეხის ცენტრიდან დაიწყე და მხარეთმცოდნეობის მუზეუმიც შეიტანე გეგმაში. თუ ექსპოზიცია ღიაა, დააკვირდი შუა საუკუნეების სპილენძის დოქებსა და ხის საყოფაცხოვრებო ნივთებს.\n\nLower Svaneti\nStart in central Lentekhi and include the local history museum on your Lower Svaneti visit. If the exhibition is open, look for medieval copper jugs and everyday wooden objects.\n\nThe word lower can be misleading. This is still mountain country. Look at the narrow strip of land available for houses beside the river. The steep slopes on either side explain why so much of the settlement follows the valley floor."
+    },
+    {
+      "index": 33,
+      "title": "Route plan: Two separate trips: Samegrelo and Svaneti",
+      "en": "ზუგდიდი\nზუგდიდში დადიანების სასახლეები და ბოტანიკური ბაღი ერთ გასეირნებად დაგეგმე. სასახლეების შემდეგ ბაღის ხეივნებში გაისეირნე — ბაღი დადიანების რეზიდენციის ნაწილი იყო.\n\nZugdidi\nPair the Dadiani Palace complex with the botanical garden in Zugdidi. After the palaces, walk the garden paths; the grounds once formed part of the Dadiani residence.\n\nFor Samegrelo, plan Zugdidi, Nokalakevi and Martvili. Plan Mestia and Ushguli as a separate mountain trip and confirm seasonal roads before travelling.\n\nAt this stop: Imagine arriving at the home of the princes of Samegrelo. Beyond the formal rooms of the palace there was a garden filled with plants brought from distant places. The collection continued outside, with living trees in place of objects in glass cases.",
+      "article": {
+        "en": "For Samegrelo, plan Zugdidi, Nokalakevi and Martvili. Plan Mestia and Ushguli as a separate mountain trip and confirm seasonal roads before travelling.\n\nAt this stop: Imagine arriving at the home of the princes of Samegrelo. Beyond the formal rooms of the palace there was a garden filled with plants brought from distant places. The collection continued outside, with living trees in place of objects in glass cases."
+      }
+    },
+    {
+      "index": 34,
+      "title": "The bend in the river",
+      "article": {
+        "en": "Look at the way the river bends around the ancient settlement. Water protected much of the site. Where the land opened out, builders raised massive walls. Reading the shape of the bank helps explain the shape of the old city."
+      },
+      "en": "ნოქალაქევი და მარტვილი\nნოქალაქევის მუზეუმ-ნაკრძალიდან მარტვილის კანიონისკენ გაემართე. ჯერ უძველესი ქალაქის გალავანს დააკვირდი, კანიონში კი, თუ ბილიკი ღიაა, მდინარე აბაშის წყალს კლდეებს შორის გადახედე.\n\nNokalakevi and Martvili\nStart at the Nokalakevi Museum-Reserve, then continue to Martvili Canyon. Look for the ancient city walls first and, if the canyon path is open, the Abasha River between the cliffs.\n\nLook at the way the river bends around the ancient settlement. Water protected much of the site. Where the land opened out, builders raised massive walls. Reading the shape of the bank helps explain the shape of the old city."
+    },
+    {
+      "index": 36,
+      "title": "A tower beside a home",
+      "article": {
+        "en": "Look for the connection between a stone tower and the house beside it. In Svan villages a family could take shelter in its tower. Against the mountains the towers look small. Compare one with the doorway of the house below."
+      },
+      "en": "ზემო სვანეთი\nზემო სვანეთის ტური მესტიიდან დაიწყე და უშგული ცალკე გასვლად დაგეგმე — გამგზავრებამდე გადაამოწმე გზის პირობები. უშგულის სოფელ ჩაჟაშში დააკვირდი, როგორ დგას ქვის კოშკები საცხოვრებელი სახლების გვერდით.\n\nUpper Svaneti\nStart Upper Svaneti in Mestia and plan Ushguli as a separate trip; check road conditions before setting out. In Chazhashi, look for stone towers standing beside the houses.\n\nLook for the connection between a stone tower and the house beside it. In Svan villages a family could take shelter in its tower. Against the mountains the towers look small. Compare one with the doorway of the house below."
+    },
+    {
+      "index": 38,
+      "title": "Route plan: From Ozurgeti to the coast",
+      "en": "ოზურგეთი და შემოქმედი\nჯერ ოზურგეთის ცენტრში გაისეირნე, შემდეგ შემოქმედის მონასტერში გადადი. სამონასტრო კომპლექსში ერთმანეთს შეადარე ძველი ბაზილიკა და უფრო გვიან აშენებული გუმბათიანი ტაძარი.\n\nOzurgeti and Shemokmedi\nBegin with a walk in central Ozurgeti, then head to Shemokmedi Monastery. At the complex, compare the older basilica with the later domed church.\n\nPair Ozurgeti and Shemokmedi; finish at Ureki if it suits your pace. Bakhmaro is a separate mountain outing, subject to seasonal road conditions.\n\nAt this stop: Think of a cup of Georgian tea. Before the leaves reached a pot they grew on the humid hills of western Georgia. Around this town the history of tea is also a history of people picking, sorting and drying a very delicate crop.",
+      "article": {
+        "en": "Pair Ozurgeti and Shemokmedi; finish at Ureki if it suits your pace. Bakhmaro is a separate mountain outing, subject to seasonal road conditions.\n\nAt this stop: Think of a cup of Georgian tea. Before the leaves reached a pot they grew on the humid hills of western Georgia. Around this town the history of tea is also a history of people picking, sorting and drying a very delicate crop."
+      }
+    },
+    {
+      "index": 40,
+      "title": "A dark shoreline",
+      "article": {
+        "en": "The sand on this part of the Black Sea coast is unusually dark. It contains magnetic minerals. Look at the thin lines left as a wave draws back. The grains settle into bands, making a new pattern with every wash of water."
+      },
+      "en": "გურიის სანაპირო\nგურიის სანაპიროს ეს გასვლა ურეკში, ზღვის ნაპირზე გასეირნებით დაიწყე. წყლის პირას დააკვირდი მუქ, მაგნეტიტის შემცველ ქვიშას.\n\nGuria coast\nMake Ureki the stop for a walk on the Guria coast. Near the waterline, look for the dark sand that contains magnetite.\n\nThe sand on this part of the Black Sea coast is unusually dark. It contains magnetic minerals. Look at the thin lines left as a wave draws back. The grains settle into bands, making a new pattern with every wash of water."
+    },
+    {
+      "index": 41,
+      "title": "Above the clouds",
+      "article": {
+        "en": "Wooden summer houses spread across a high mountain basin. Moist air rises from the direction of the Black Sea. When low cloud fills the folds of the hills, the houses can look like little islands floating in a white sea."
+      },
+      "en": "მთიანი გურია\nბახმარო ცალკე მთის გასვლად დაგეგმე. გამგზავრებამდე გზა და ამინდი გადაამოწმე. კარგ ხილვადობაში დააკვირდი ქედებს: საკორნიას „მზის ჩასავალსაც“ უწოდებენ.\n\nMountain Guria\nPlan Bakhmaro as a separate mountain outing and check road and weather conditions. On a clear day, look for Sakornia, a ridge known locally as the sunset mountain.\n\nWooden summer houses spread across a high mountain basin. Moist air rises from the direction of the Black Sea. When low cloud fills the folds of the hills, the houses can look like little islands floating in a white sea."
+    },
+    {
+      "index": 42,
+      "title": "Route plan: Old Batumi, Gonio and the green hills",
+      "en": "ბათუმი და გონიო\nძველი ბათუმის ქუჩებში გასეირნების შემდეგ სანაპიროს გასწვრივ გონიოს ციხისკენ გაემართე. მიახლოებისას დააკვირდი გალავნის კოშკებს — გონიო რომაული აფსაროსის ადგილზეა.\n\nBatumi and Gonio\nWalk through Old Batumi, then follow the coast to Gonio Fortress. As you approach, look for the towers in the walls of the former Roman stronghold of Apsaros.\n\nWalk through Old Batumi, then visit Gonio separately. Plan Mtirala and Makhuntseti as individual nature outings and check weather, paths and access first.\n\nAt this stop: A few streets back from the sea, look up at the balconies and the varied shapes of the windows. The port brought merchants and builders from many places. The city grew around the movement of goods, people and ideas across the Black Sea.",
+      "article": {
+        "en": "Walk through Old Batumi, then visit Gonio separately. Plan Mtirala and Makhuntseti as individual nature outings and check weather, paths and access first.\n\nAt this stop: A few streets back from the sea, look up at the balconies and the varied shapes of the windows. The port brought merchants and builders from many places. The city grew around the movement of goods, people and ideas across the Black Sea."
+      }
+    },
+    {
+      "index": 44,
+      "title": "The weeping mountain",
+      "article": {
+        "en": "The Georgian name means weeping. Moist air from the sea rises against the hills and falls as rain. Look at the different surfaces that hold the water, from moss on a trunk to the smooth tip of a leaf where a drop hangs for a moment."
+      },
+      "en": "მტირალას ტყეები\nმტირალას ვიზიტორთა ცენტრში გაარკვიე, ღიაა თუ არა წაბლნარის ბილიკი. თუ ღიაა, ჩაქვისწყლის ხეობაში სუროთი დაფარულ კლდესთან ჩანჩქერი მოძებნე.\n\nMtirala forests\nAsk at the Mtirala visitor centre whether the Tsablnari trail is open. If it is, look for the waterfall by the ivy-covered cliff in the Chakvistsqali gorge.\n\nThe Georgian name means weeping. Moist air from the sea rises against the hills and falls as rain. Look at the different surfaces that hold the water, from moss on a trunk to the smooth tip of a leaf where a drop hangs for a moment."
+    },
+    {
+      "index": 45,
+      "title": "The voice of falling water",
+      "article": {
+        "en": "Listen for two sounds. There is the steady rush of water coming down the cliff and the sharper splash where it lands. Nearby an old stone arch bridge tells another story about water in these valleys, the challenge of getting across it."
+      },
+      "en": "აჭარისწყლის ხეობა\nაჭარისწყლის ხეობაში მახუნცეთის ჩანჩქერსა და ახლომდებარე ხიდს ერთ გასვლად დაგეგმე. ხიდს გვერდიდან შეხედე: მდინარეს ერთი ქვის თაღი გადაჰკვეთს.\n\nAcharistsqali Valley\nIn the Acharistsqali Valley, pair Makhuntseti Waterfall with the nearby bridge. View the bridge from the side to see its single stone arch over the river.\n\nListen for two sounds. There is the steady rush of water coming down the cliff and the sharper splash where it lands. Nearby an old stone arch bridge tells another story about water in these valleys, the challenge of getting across it."
     }
-  ]
+  ],
+  "directory": {
+    "tbilisi": [
+      {
+        "id": "old-town",
+        "name": {
+          "ka": "ძველი ქალაქი",
+          "en": "Old Town",
+          "ru": "Старый город"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "მეტეხი → აბანოთუბანი → ნარიყალას ხედი",
+              "en": "Metekhi → Abanotubani → Narikala view",
+              "ru": "Метехи → Абанотубани → вид на Нарикалу"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "მეტეხიდან ხიდით გადადი აბანოთუბანში და ნარიყალას ქვემოდან შეხედე. აბანოების აგურის გუმბათები ქუჩის დონეზე ჩანს.",
+              "en": "Cross Metekhi Bridge to Abanotubani and look up at Narikala. The baths’ brick domes are visible from the street.",
+              "ru": "Перейдите по мосту Метехи в Абанотубани и взгляните на Нарикалу снизу. Кирпичные купола бань видны с улицы."
+            }
+          }
+        ]
+      },
+      {
+        "id": "botanical",
+        "name": {
+          "ka": "სოლოლაკი და ბოტანიკური ბაღი",
+          "en": "Sololaki and Botanical Garden",
+          "ru": "Сололаки и ботанический сад"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ბოტანიკური ბაღი",
+              "en": "National Botanical Garden",
+              "ru": "Национальный ботанический сад"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "სოლოლაკის ქუჩებში გაისეირნე. თუ ბაღი ღიაა, ბოტანიკურის ქუჩიდან შედი და ნიშნებს ჩანჩქერისკენ გაჰყევი.",
+              "en": "Walk through Sololaki. If the Botanical Garden is open, use the Botanikuri Street entrance and follow signs for the waterfall.",
+              "ru": "Прогуляйтесь по Сололаки. Если сад открыт, войдите с Ботанической улицы и следуйте указателям к водопаду."
+            }
+          }
+        ]
+      }
+    ],
+    "mtskheta-mtianeti": [
+      {
+        "id": "mtskheta",
+        "name": {
+          "ka": "მცხეთა და ჯვარი",
+          "en": "Mtskheta and Jvari",
+          "ru": "Мцхета и Джвари"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "სვეტიცხოველი → ჯვრის მონასტერი",
+              "en": "Svetitskhoveli Cathedral → Jvari Monastery",
+              "ru": "Собор Светицховели → Монастырь Джвари"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "ჯერ სვეტიცხოველი ნახე, შემდეგ ცალკე ასასვლელით ჯვარზე ადი. ზემოდან მტკვრისა და არაგვის შესართავს დაინახავ.",
+              "en": "Visit Svetitskhoveli first, then take the separate uphill road to Jvari. From above, look for the meeting of the Mtkvari and Aragvi rivers.",
+              "ru": "Сначала посетите Светицховели, затем поднимитесь к Джвари по отдельной дороге. Сверху видно слияние Куры и Арагви."
+            }
+          }
+        ]
+      },
+      {
+        "id": "highway",
+        "name": {
+          "ka": "საქართველოს სამხედრო გზა",
+          "en": "Georgian Military Highway",
+          "ru": "Военно-Грузинская дорога"
+        },
+        "cards": [
+          2,
+          3,
+          4
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ანანურის ციხე → სტეფანწმინდა → გერგეტის სამება",
+              "en": "Ananuri Fortress → Stepantsminda → Gergeti Trinity Church",
+              "ru": "Крепость Ананури → Степанцминда → Троицкая церковь в Гергети"
+            },
+            "stops": [
+              2,
+              3,
+              4
+            ],
+            "note": {
+              "ka": "ანანური გზად მოინახულე, შემდეგ სტეფანწმინდაში ჩადი და სამებაზე ცალკე ადი. ანანურის გალავნიდან ჟინვალის წყალსაცავს გადახედე.",
+              "en": "Stop at Ananuri en route to Stepantsminda, then make a separate ascent to Gergeti. Look out over Zhinvali Reservoir from the fortress.",
+              "ru": "По пути в Степанцминду остановитесь в Ананури, а подъём в Гергети запланируйте отдельно. Из крепости открывается вид на Жинвальское водохранилище."
+            }
+          }
+        ]
+      }
+    ],
+    "kakheti": [
+      {
+        "id": "telavi",
+        "name": {
+          "ka": "თელავი და ალავერდი",
+          "en": "Telavi and Alaverdi",
+          "ru": "Телави и Алаверди"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "თელავი → ალავერდი",
+              "en": "Telavi → Alaverdi Cathedral",
+              "ru": "Телави → Собор Алаверди"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "თელავის ცენტრში ბატონის ციხე ნახე, შემდეგ ალავერდში გაემგზავრე. თელავის ციხის გალავანში ძველი სამეფო სასახლე დგას.",
+              "en": "Start at Batonis Tsikhe in central Telavi, then drive to Alaverdi. Inside the fortress walls, look for the former royal palace.",
+              "ru": "Начните с крепости Батонис-цихе в центре Телави, затем отправляйтесь в Алаверди. За крепостными стенами найдите бывший царский дворец."
+            }
+          }
+        ]
+      },
+      {
+        "id": "sighnaghi",
+        "name": {
+          "ka": "სიღნაღი და ალაზნის ხედები",
+          "en": "Sighnaghi and Alazani views",
+          "ru": "Сигнахи и виды на Алазанскую долину"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "სიღნაღი",
+              "en": "Sighnaghi",
+              "ru": "Сигнахи"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "სიღნაღის ცენტრიდან ფეხით მიდი გალავანთან. თუ ხილვადობა კარგია, კოშკებთან ალაზნის ველი გადაშლილი ჩანს.",
+              "en": "Walk from central Sighnaghi to the town walls. In clear weather, look out across the Alazani Valley from near the towers.",
+              "ru": "Из центра Сигнахи пройдите пешком к городской стене. В ясную погоду у башен открывается вид на Алазанскую долину."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lagodekhi",
+        "name": {
+          "ka": "ლაგოდეხის ბუნება",
+          "en": "Nature in Lagodekhi",
+          "ru": "Природа Лагодехи"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ვიზიტორთა ცენტრი → ბუნების ბილიკი",
+              "en": "Visitor Centre → Nature Interpretation Path",
+              "ru": "Визит-центр → познавательная тропа"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "ვიზიტორთა ცენტრთან 600-მეტრიანი ბილიკია. რეინჯერს ჰკითხე, ღიაა თუ არა; თუ დასაშვებია, პატარა გასეირნება აქ დაიწყე. ნინოსხევის ჩანჩქერი ცალკე ლაშქრობაა.",
+              "en": "Ask at the visitor centre whether the 600 m learning path next to it is open. Start there for a short family walk. Ninoskhevi waterfall is a separate hike.",
+              "ru": "Уточните в визит-центре, открыта ли соседняя 600-метровая познавательная тропа. Это вариант для короткой семейной прогулки; водопад Ниносхеви требует отдельного похода."
+            }
+          }
+        ]
+      }
+    ],
+    "shida-kartli": [
+      {
+        "id": "gori",
+        "name": {
+          "ka": "გორი და უფლისციხე",
+          "en": "Gori and Uplistsikhe",
+          "ru": "Гори и Уплисцихе"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "გორი → უფლისციხე",
+              "en": "Gori → Uplistsikhe Cave Town",
+              "ru": "Гори → Пещерный город Уплисцихе"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "გორის ციხით დაიწყე, შემდეგ უფლისციხეს ცალკე ესტუმრე. კლდეში ნაკვეთ ქალაქში დარბაზები და გასასვლელები მოძებნე.",
+              "en": "Start at Gori Fortress, then make a separate stop at Uplistsikhe. Look for halls and passages cut directly into the rock.",
+              "ru": "Начните с крепости Гори, затем отдельно посетите Уплисцихе. Обратите внимание на залы и проходы, высеченные прямо в скале."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ateni",
+        "name": {
+          "ka": "ატენის ხეობა",
+          "en": "Ateni Valley",
+          "ru": "Долина Атени"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ატენის სიონი",
+              "en": "Ateni Sioni Church",
+              "ru": "Атенский Сион"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "გორიდან ატენის ხეობაში გაემგზავრე და სიონთან გაჩერდი. თუ ტაძარი ღიაა, შიგნით ძველ ფრესკებს დააკვირდი.",
+              "en": "Take the Ateni Valley road from Gori and stop at Sioni. If the church is open, look for its historic frescoes.",
+              "ru": "Из Гори поезжайте в долину Атени и остановитесь у Сиона. Если храм открыт, обратите внимание на старинные фрески."
+            }
+          }
+        ]
+      }
+    ],
+    "kvemo-kartli": [
+      {
+        "id": "bolnisi",
+        "name": {
+          "ka": "ბოლნისი და დმანისი",
+          "en": "Bolnisi and Dmanisi",
+          "ru": "Болниси и Дманиси"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ბოლნისის სიონი → დმანისის მუზეუმ-ნაკრძალი",
+              "en": "Bolnisi Sioni Cathedral → Dmanisi Museum-Reserve",
+              "ru": "Болнисский Сион → Дманисский музей-заповедник"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "ბოლნისის სიონით დაიწყე, შემდეგ დმანისის მუზეუმ-ნაკრძალს ეწვიე. სიონის კედლებზე ხარის თავის რელიეფი მოძებნე.",
+              "en": "Visit Bolnisi Sioni first, then continue to Dmanisi Museum-Reserve. On the cathedral walls, look for the carved head of a bull.",
+              "ru": "Начните с Болнисского Сиона, затем отправляйтесь в музей-заповедник Дманиси. На стенах собора найдите рельеф с головой быка."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tsalka",
+        "name": {
+          "ka": "წალკის კანიონი",
+          "en": "Tsalka Canyon",
+          "ru": "Цалкский каньон"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "წალკის კანიონი",
+              "en": "Tsalka Canyon",
+              "ru": "Цалкский каньон"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "დაშბაშიდან კანიონს ცალკე ეწვიე და ბილიკის გახსნილობა წინასწარ გადაამოწმე. დაშვებულ ბილიკზე კლდის კედლებიდან ჩამომავალ წყალს დააკვირდი.",
+              "en": "Plan a separate visit to the canyon from Dashbashi and check trail access first. On the open trail, look for waterfalls spilling down the rock walls.",
+              "ru": "Запланируйте отдельную поездку в каньон от Дашбаши и заранее проверьте доступ к тропе. На открытом участке поищите водопады на скальных стенах."
+            }
+          }
+        ]
+      },
+      {
+        "id": "algeti",
+        "name": {
+          "ka": "მანგლისი და ალგეთი",
+          "en": "Manglisi and Algeti",
+          "ru": "Манглиси и Алгети"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ალგეთის ეროვნული პარკი",
+              "en": "Algeti National Park",
+              "ru": "Алгетский национальный парк"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "მანგლისში ალგეთის პარკის ვიზიტორთა ცენტრიდან დაიწყე და ღია ბილიკი აირჩიე. ტყეში ნაძვისა და სოჭის გარჩევა სცადე.",
+              "en": "Start at Algeti’s visitor centre in Manglisi and choose an open trail. In the forest, try telling spruce from fir.",
+              "ru": "Начните с визит-центра парка Алгети в Манглиси и выберите открытую тропу. В лесу попробуйте отличить ель от пихты."
+            }
+          }
+        ]
+      }
+    ],
+    "samtskhe-javakheti": [
+      {
+        "id": "borjomi",
+        "name": {
+          "ka": "ბორჯომის ხეობა",
+          "en": "Borjomi Valley",
+          "ru": "Боржомское ущелье"
+        },
+        "cards": [
+          0
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ბორჯომი",
+              "en": "Borjomi",
+              "ru": "Боржоми"
+            },
+            "stops": [
+              0
+            ],
+            "note": {
+              "ka": "ბორჯომის ცენტრალურ პარკში ბორჯომულას ნაპირს გაუყევი და მინერალური წყლის პავილიონთან შეჩერდი. თუ წყლის გასინჯვა გინდა, აქ წყაროდან მოდინებულს დააგემოვნებ.",
+              "en": "Follow the Borjomula through Borjomi Central Park to the mineral-water pavilion. If you want to try Borjomi water, this is where you can taste it straight from the spring.",
+              "ru": "Пройдите по Центральному парку Боржоми вдоль Боржомулы до павильона минеральной воды. Здесь можно попробовать боржомскую воду прямо из источника."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vardzia",
+        "name": {
+          "ka": "ახალციხე და ვარძია",
+          "en": "Akhaltsikhe and Vardzia",
+          "ru": "Ахалцихе и Вардзия"
+        },
+        "cards": [
+          1,
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ახალციხის ციხე (რაბათი) → ვარძია",
+              "en": "Akhaltsikhe Castle (Rabati) → Vardzia Cave Monastery",
+              "ru": "Крепость Рабат, Ахалцихе → Пещерный монастырь Вардзия"
+            },
+            "stops": [
+              1,
+              2
+            ],
+            "note": {
+              "ka": "ახალციხის ციხის შემდეგ ვარძიის კლდეში ნაკვეთ მონასტერს ეწვიე. თუ ღვთისმშობლის მიძინების ტაძარი ღიაა, ფრესკებზე გიორგი III და თამარ მეფე მოძებნე.",
+              "en": "Visit Akhaltsikhe Castle first, then the rock-cut monastery at Vardzia. If the Church of the Dormition is open, look for the fresco portraits of Giorgi III and Queen Tamar.",
+              "ru": "Сначала посетите Ахалцихскую крепость, а затем вырубленный в скале монастырь Вардзия. Если Успенская церковь открыта, найдите на фресках Георгия III и царицу Тамару."
+            }
+          }
+        ]
+      },
+      {
+        "id": "paravani",
+        "name": {
+          "ka": "ჯავახეთის ტბები",
+          "en": "Lakes of Javakheti",
+          "ru": "Озёра Джавахети"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ფარავნის ტბა",
+              "en": "Lake Paravani",
+              "ru": "Озеро Паравани"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "ჯავახეთის ზეგანზე ფარავნის ტბასთან გაჩერდი და ნაპირს გადახედე. ეს ფართობით საქართველოს უდიდესი ტბაა; გაიხედე წყლის მიღმა, შორეული მთებისკენ.",
+              "en": "Make Lake Paravani your stop on the Javakheti Plateau. It is Georgia’s largest lake by surface area; look across the open water to the mountains beyond.",
+              "ru": "Сделайте остановку на озере Паравани на Джавахетском плато. Это самое большое озеро Грузии по площади; взгляните на горы за открытой водной гладью."
+            }
+          }
+        ]
+      }
+    ],
+    "imereti": [
+      {
+        "id": "kutaisi",
+        "name": {
+          "ka": "ქუთაისი და გელათი",
+          "en": "Kutaisi and Gelati",
+          "ru": "Кутаиси и Гелати"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ქუთაისი → გელათის მონასტერი",
+              "en": "Kutaisi → Gelati Monastery",
+              "ru": "Кутаиси → Монастырь Гелати"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "ქუთაისის ცენტრიდან გელათის მონასტერში გაემგზავრე. თუ მთავარ ტაძარში შესვლა შესაძლებელია, საკურთხევლის თავზე შუა საუკუნეების მოზაიკას დააკვირდი.",
+              "en": "Explore central Kutaisi, then head to Gelati Monastery. If the main church is open to visitors, look for the medieval mosaic above the altar.",
+              "ru": "Начните с центра Кутаиси, затем отправьтесь в Гелатский монастырь. Если главный храм открыт, обратите внимание на средневековую мозаику над алтарём."
+            }
+          }
+        ]
+      },
+      {
+        "id": "caves",
+        "name": {
+          "ka": "წყალტუბოს მიდამოები",
+          "en": "Around Tskaltubo",
+          "ru": "Окрестности Цхалтубо"
+        },
+        "cards": [
+          2,
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "პრომეთეს მღვიმე → სათაფლიის ნაკრძალი",
+              "en": "Prometheus Cave → Sataplia Nature Reserve",
+              "ru": "Пещера Прометея → Заповедник Сатаплия"
+            },
+            "stops": [
+              2,
+              3
+            ],
+            "note": {
+              "ka": "წყალტუბოს მიდამოებში ჯერ პრომეთეს მღვიმე ნახე, შემდეგ სათაფლიის ნაკრძალში გადადი. სათაფლიაში მღვიმის გარდა კლდეზე შემორჩენილ დინოზავრის ნაკვალევსაც დააკვირდი.",
+              "en": "Visit Prometheus Cave near Tskaltubo, then continue to Sataplia Nature Reserve. At Sataplia, look for the dinosaur footprints preserved in rock as well as the cave itself.",
+              "ru": "Посетите пещеру Прометея под Цхалтубо, затем отправьтесь в заповедник Сатаплия. Кроме самой пещеры, найдите сохранившиеся в породе следы динозавров."
+            }
+          }
+        ]
+      },
+      {
+        "id": "okatse",
+        "name": {
+          "ka": "ოკაცეს ხეობა",
+          "en": "Okatse Valley",
+          "ru": "Ущелье Окаце"
+        },
+        "cards": [
+          4
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ოკაცეს კანიონი",
+              "en": "Okatse Canyon",
+              "ru": "Каньон Окаце"
+            },
+            "stops": [
+              4
+            ],
+            "note": {
+              "ka": "ოკაცესთვის ზედა გორდის ვიზიტორთა ცენტრიდან დაიწყე და ბილიკის მდგომარეობა ადგილზე გადაამოწმე. თუ დაკიდებული ბილიკი ღიაა, იქიდან მდინარის მიხვეულ-მოხვეულ კალაპოტს ზემოდან დაინახავ.",
+              "en": "Start at the visitor centre in Zeda Gordi and check trail conditions before heading into Okatse Canyon. If the suspended walkway is open, look down for the river winding through the gorge.",
+              "ru": "Начните с визит-центра в Зеда-Горди и уточните состояние тропы. Если подвесная дорожка открыта, посмотрите на извилистое русло реки на дне ущелья."
+            }
+          }
+        ]
+      }
+    ],
+    "racha-lechkhumi-kvemo-svaneti": [
+      {
+        "id": "racha",
+        "name": {
+          "ka": "შაორი და ქვემო რაჭა",
+          "en": "Shaori and Lower Racha",
+          "ru": "Шаори и Нижняя Рача"
+        },
+        "cards": [
+          0,
+          1,
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "შაორის წყალსაცავი → ნიკორწმინდის ტაძარი → ამბროლაური",
+              "en": "Shaori Reservoir → Nikortsminda Cathedral → Ambrolauri",
+              "ru": "Шаорское водохранилище → Собор Никорцминда → Амбролаури"
+            },
+            "stops": [
+              0,
+              1,
+              2
+            ],
+            "note": {
+              "ka": "შაორის წყალსაცავიდან ნიკორწმინდის გავლით ამბროლაურისკენ განაგრძე გზა. ნიკორწმინდის ტაძრის ფასადზე ქვის რელიეფებს დააკვირდი.",
+              "en": "Go from Shaori Reservoir to Ambrolauri by way of Nikortsminda. At Nikortsminda Cathedral, pause to look at the carved reliefs on the stone façade.",
+              "ru": "Поезжайте от Шаорского водохранилища в Амбролаури через Никорцминду. У Никорцминдского собора рассмотрите каменные рельефы на фасаде."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lechkhumi",
+        "name": {
+          "ka": "ლეჩხუმი",
+          "en": "Lechkhumi",
+          "ru": "Лечхуми"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ცაგერი",
+              "en": "Tsageri",
+              "ru": "Цагери"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "ლეჩხუმის გასვლა ცაგერიდან დაგეგმე; თუ ბილიკის პირობები ხელს გიწყობს, საირმის სვეტებსაც მოინახულებ. რელიეფზე კლდის წაგრძელებული სვეტების მწკრივი მოძებნე.",
+              "en": "Use Tsageri as your base for Lechkhumi, with an optional walk to the Sairme Pillars if conditions allow. Look for the row of narrow rock columns along the slope.",
+              "ru": "Начните знакомство с Лечхуми в Цагери и при подходящих условиях прогуляйтесь к Сайрмским столбам. На склоне виден ряд вытянутых каменных столбов."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lower-svaneti",
+        "name": {
+          "ka": "ქვემო სვანეთი",
+          "en": "Lower Svaneti",
+          "ru": "Нижняя Сванетия"
+        },
+        "cards": [
+          4
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ლენტეხი",
+              "en": "Lentekhi",
+              "ru": "Лентехи"
+            },
+            "stops": [
+              4
+            ],
+            "note": {
+              "ka": "ქვემო სვანეთის გასვლა ლენტეხის ცენტრიდან დაიწყე და მხარეთმცოდნეობის მუზეუმიც შეიტანე გეგმაში. თუ ექსპოზიცია ღიაა, დააკვირდი შუა საუკუნეების სპილენძის დოქებსა და ხის საყოფაცხოვრებო ნივთებს.",
+              "en": "Start in central Lentekhi and include the local history museum on your Lower Svaneti visit. If the exhibition is open, look for medieval copper jugs and everyday wooden objects.",
+              "ru": "Начните поездку по Нижней Сванетии с центра Лентехи и включите в план краеведческий музей. Если экспозиция открыта, посмотрите на средневековые медные кувшины и деревянные предметы быта."
+            }
+          }
+        ]
+      }
+    ],
+    "samegrelo-zemo-svaneti": [
+      {
+        "id": "zugdidi",
+        "name": {
+          "ka": "ზუგდიდი",
+          "en": "Zugdidi",
+          "ru": "Зугдиди"
+        },
+        "cards": [
+          0
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "დადიანების სასახლე",
+              "en": "Dadiani Palace, Zugdidi",
+              "ru": "Дворец Дадиани, Зугдиди"
+            },
+            "stops": [
+              0
+            ],
+            "note": {
+              "ka": "ზუგდიდში დადიანების სასახლეები და ბოტანიკური ბაღი ერთ გასეირნებად დაგეგმე. სასახლეების შემდეგ ბაღის ხეივნებში გაისეირნე — ბაღი დადიანების რეზიდენციის ნაწილი იყო.",
+              "en": "Pair the Dadiani Palace complex with the botanical garden in Zugdidi. After the palaces, walk the garden paths; the grounds once formed part of the Dadiani residence.",
+              "ru": "В Зугдиди объедините дворцовый комплекс Дадиани и ботанический сад в одну прогулку. После дворцов пройдитесь по аллеям сада, который когда-то был частью резиденции Дадиани."
+            }
+          }
+        ]
+      },
+      {
+        "id": "martvili",
+        "name": {
+          "ka": "ნოქალაქევი და მარტვილი",
+          "en": "Nokalakevi and Martvili",
+          "ru": "Нокалакеви и Мартвили"
+        },
+        "cards": [
+          1,
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ნოქალაქევი → მარტვილის კანიონი",
+              "en": "Nokalakevi Museum-Reserve → Martvili Canyon",
+              "ru": "Музей-заповедник Нокалакеви → Каньон Мартвили"
+            },
+            "stops": [
+              1,
+              2
+            ],
+            "note": {
+              "ka": "ნოქალაქევის მუზეუმ-ნაკრძალიდან მარტვილის კანიონისკენ გაემართე. ჯერ უძველესი ქალაქის გალავანს დააკვირდი, კანიონში კი, თუ ბილიკი ღიაა, მდინარე აბაშის წყალს კლდეებს შორის გადახედე.",
+              "en": "Start at the Nokalakevi Museum-Reserve, then continue to Martvili Canyon. Look for the ancient city walls first and, if the canyon path is open, the Abasha River between the cliffs.",
+              "ru": "Начните с музея-заповедника Нокалакеви, затем отправьтесь в каньон Мартвили. Сначала рассмотрите стены древнего города, а если тропа открыта, взгляните на реку Абаша между скалами."
+            }
+          }
+        ]
+      },
+      {
+        "id": "upper-svaneti",
+        "name": {
+          "ka": "ზემო სვანეთი",
+          "en": "Upper Svaneti",
+          "ru": "Верхняя Сванетия"
+        },
+        "cards": [
+          3,
+          4
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "მესტია → უშგული",
+              "en": "Mestia → Ushguli",
+              "ru": "Местиа → Ушгули"
+            },
+            "stops": [
+              3,
+              4
+            ],
+            "note": {
+              "ka": "ზემო სვანეთის ტური მესტიიდან დაიწყე და უშგული ცალკე გასვლად დაგეგმე — გამგზავრებამდე გადაამოწმე გზის პირობები. უშგულის სოფელ ჩაჟაშში დააკვირდი, როგორ დგას ქვის კოშკები საცხოვრებელი სახლების გვერდით.",
+              "en": "Start Upper Svaneti in Mestia and plan Ushguli as a separate trip; check road conditions before setting out. In Chazhashi, look for stone towers standing beside the houses.",
+              "ru": "Начните поездку по Верхней Сванетии с Местии, а Ушгули запланируйте отдельно и проверьте состояние дороги. В Чажаши обратите внимание, как каменные башни соседствуют с жилыми домами."
+            }
+          }
+        ]
+      }
+    ],
+    "guria": [
+      {
+        "id": "ozurgeti",
+        "name": {
+          "ka": "ოზურგეთი და შემოქმედი",
+          "en": "Ozurgeti and Shemokmedi",
+          "ru": "Озургети и Шемокмеди"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ოზურგეთი → შემოქმედის მონასტერი",
+              "en": "Ozurgeti → Shemokmedi Monastery",
+              "ru": "Озургети → Монастырь Шемокмеди"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "ჯერ ოზურგეთის ცენტრში გაისეირნე, შემდეგ შემოქმედის მონასტერში გადადი. სამონასტრო კომპლექსში ერთმანეთს შეადარე ძველი ბაზილიკა და უფრო გვიან აშენებული გუმბათიანი ტაძარი.",
+              "en": "Begin with a walk in central Ozurgeti, then head to Shemokmedi Monastery. At the complex, compare the older basilica with the later domed church.",
+              "ru": "Сначала прогуляйтесь по центру Озургети, затем отправьтесь в монастырь Шемокмеди. Сравните более раннюю базилику и построенный позже купольный храм."
+            }
+          }
+        ]
+      },
+      {
+        "id": "coast",
+        "name": {
+          "ka": "გურიის სანაპირო",
+          "en": "Guria coast",
+          "ru": "Побережье Гурии"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ურეკი",
+              "en": "Ureki",
+              "ru": "Уреки"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "გურიის სანაპიროს ეს გასვლა ურეკში, ზღვის ნაპირზე გასეირნებით დაიწყე. წყლის პირას დააკვირდი მუქ, მაგნეტიტის შემცველ ქვიშას.",
+              "en": "Make Ureki the stop for a walk on the Guria coast. Near the waterline, look for the dark sand that contains magnetite.",
+              "ru": "Для прогулки по побережью Гурии остановитесь в Уреки. У воды обратите внимание на тёмный песок с магнетитом."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mountains",
+        "name": {
+          "ka": "მთიანი გურია",
+          "en": "Mountain Guria",
+          "ru": "Горная Гурия"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ბახმარო",
+              "en": "Bakhmaro",
+              "ru": "Бахмаро"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "ბახმარო ცალკე მთის გასვლად დაგეგმე. გამგზავრებამდე გზა და ამინდი გადაამოწმე. კარგ ხილვადობაში დააკვირდი ქედებს: საკორნიას „მზის ჩასავალსაც“ უწოდებენ.",
+              "en": "Plan Bakhmaro as a separate mountain outing and check road and weather conditions. On a clear day, look for Sakornia, a ridge known locally as the sunset mountain.",
+              "ru": "Запланируйте Бахмаро как отдельную горную поездку и проверьте дорогу и погоду. В ясный день обратите внимание на хребет Сакорния, который называют горой заката."
+            }
+          }
+        ]
+      }
+    ],
+    "adjara": [
+      {
+        "id": "coast",
+        "name": {
+          "ka": "ბათუმი და გონიო",
+          "en": "Batumi and Gonio",
+          "ru": "Батуми и Гонио"
+        },
+        "cards": [
+          0,
+          1
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "ძველი ბათუმი → გონიოს ციხე",
+              "en": "Old Batumi → Gonio-Apsaros Fortress",
+              "ru": "Старый Батуми → Крепость Гонио-Апсарос"
+            },
+            "stops": [
+              0,
+              1
+            ],
+            "note": {
+              "ka": "ძველი ბათუმის ქუჩებში გასეირნების შემდეგ სანაპიროს გასწვრივ გონიოს ციხისკენ გაემართე. მიახლოებისას დააკვირდი გალავნის კოშკებს — გონიო რომაული აფსაროსის ადგილზეა.",
+              "en": "Walk through Old Batumi, then follow the coast to Gonio Fortress. As you approach, look for the towers in the walls of the former Roman stronghold of Apsaros.",
+              "ru": "Прогуляйтесь по Старому Батуми, затем отправьтесь вдоль побережья к крепости Гонио. При подходе обратите внимание на башни в стенах бывшей римской крепости Апсарос."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mtirala",
+        "name": {
+          "ka": "მტირალას ტყეები",
+          "en": "Mtirala forests",
+          "ru": "Леса Мтиралы"
+        },
+        "cards": [
+          2
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "მტირალას ეროვნული პარკი",
+              "en": "Mtirala National Park",
+              "ru": "Национальный парк Мтирала"
+            },
+            "stops": [
+              2
+            ],
+            "note": {
+              "ka": "მტირალას ვიზიტორთა ცენტრში გაარკვიე, ღიაა თუ არა წაბლნარის ბილიკი. თუ ღიაა, ჩაქვისწყლის ხეობაში სუროთი დაფარულ კლდესთან ჩანჩქერი მოძებნე.",
+              "en": "Ask at the Mtirala visitor centre whether the Tsablnari trail is open. If it is, look for the waterfall by the ivy-covered cliff in the Chakvistsqali gorge.",
+              "ru": "Уточните в визит-центре Мтиралы, открыта ли тропа Цаблнари. Если она открыта, найдите водопад у увитой плющом скалы в ущелье Чаквисцкали."
+            }
+          }
+        ]
+      },
+      {
+        "id": "upper-adjara",
+        "name": {
+          "ka": "აჭარისწყლის ხეობა",
+          "en": "Acharistsqali Valley",
+          "ru": "Долина Аджарисцкали"
+        },
+        "cards": [
+          3
+        ],
+        "routes": [
+          {
+            "id": "main",
+            "name": {
+              "ka": "მახუნცეთის ჩანჩქერი",
+              "en": "Makhuntseti Waterfall",
+              "ru": "Водопад Махунцети"
+            },
+            "stops": [
+              3
+            ],
+            "note": {
+              "ka": "აჭარისწყლის ხეობაში მახუნცეთის ჩანჩქერსა და ახლომდებარე ხიდს ერთ გასვლად დაგეგმე. ხიდს გვერდიდან შეხედე: მდინარეს ერთი ქვის თაღი გადაჰკვეთს.",
+              "en": "In the Acharistsqali Valley, pair Makhuntseti Waterfall with the nearby bridge. View the bridge from the side to see its single stone arch over the river.",
+              "ru": "В долине Аджарисцкали объедините водопад Махунцети с осмотром соседнего моста. Посмотрите на мост сбоку: реку пересекает одна каменная арка."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

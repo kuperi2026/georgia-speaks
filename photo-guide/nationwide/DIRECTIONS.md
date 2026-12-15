@@ -15,7 +15,7 @@ The direction-capable renderer accepts optional `directory` in the existing cumu
 - `id`: stable lowercase ID, unique within the region.
 - `name`: all three current names, keyed `ka`, `en`, `ru`.
 - `cards`: existing region-local place indices. A region override must group each existing place exactly once.
-- `routes`: one or more objects, each with unique `id`, localized `name`, and an ordered `stops` list of indices already in that direction's `cards`.
+- `routes`: one or more objects, each with unique `id`, localized `name`, an optional `note` in `ka`, `en`, and `ru` (up to 800 characters each), and an ordered `stops` list of indices already in that direction's `cards`.
 
 Example for Kakheti (real updates must include the other two directions as well):
 
@@ -24,3 +24,5 @@ Example for Kakheti (real updates must include the other two directions as well)
 ```
 
 Bump the feed revision for each change. Old APKs continue rendering the previous flat catalog and ignore `directory`. The new renderer falls back to bundled directions on invalid input. Current feed can regroup existing places and add read-only plans; it cannot publish new executable code, change map geometry, create a GPS route, or put travel instructions in a reference-only region. New offline map datasets and additional language UI are separate work.
+
+For a whole-directory refresh, prepare a reviewed JSON mapping region IDs → direction IDs → `{ka,en,ru}` route notes, then run `node tools/build-direction-feed.cjs path-to-notes.json NEXT_REVISION` from `photo-guide`. The script validates coverage, preserves existing article text/photographs, and makes short KA/EN route notes visible inside current APKs that do not yet have the new hierarchy. New APKs show the three-language route note beside the itinerary, separate from the original article. Review the diff before publishing.
